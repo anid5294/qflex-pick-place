@@ -1,4 +1,4 @@
-"""Adapter to upstream RSL-RL 2.3.3; actor warm-start, not historical PPO resume.
+"""Actor initialization adapter for RSL-RL 2.3.3.
 
 No simulator imports. Observations are normalized with frozen checkpoint buffers
 before entering upstream storage. PPO always stores raw Gaussian samples; only
@@ -137,7 +137,7 @@ class AcquisitionPPO:
             result[name+'_state_dict']=state
         if self.geometry10:
             result['observation_schema'] = dict(GEOMETRY_CONTRACT)
-        # This is a warm-start candidate; historical checkpoint iter500 is not reused.
+        # Initialize a fresh optimizer for the imported actor.
         result.update(optimizer_state_dict=self.alg.optimizer.state_dict(),iter=1,
                       infos={'migration':'actor+critic warm-start; fresh Adam; frozen normalization',
                              'optimizer_format':'rsl_rl_2.3.3_combined_actor_critic',

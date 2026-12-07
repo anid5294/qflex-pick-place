@@ -13,9 +13,8 @@ Everything the environment needs to know about the robot lives in :data:`ROBOT`:
 * ``wrist_cameras``: cameras rigidly attached to robot links.
 * ``stance_offset``/``stance_yaw_deg``: where the robot stands relative to the target apple.
 
-The default is the teammate's robot from harvest_isaac: a Unitree G1 (29 DoF) with Dex3
-three-finger hands and a fixed pelvis, using her 43-joint ``g1_29body_dex3_43d_v1`` action
-order. To use your own robot:
+The default robot is a Unitree G1 with 29 body joints, Dex3 hands, and a fixed
+pelvis. Its full joint order is ``g1_29body_dex3_43d_v1``. To use your own robot:
 
 1. Put the USD in ``harvest_rl/assets/`` (or point ``usd_path`` anywhere).
    URDF/MJCF can be used directly via ``sim_utils.UrdfFileCfg`` / ``sim_utils.MjcfFileCfg``
@@ -93,7 +92,7 @@ def _pitch_xyzw(degrees: float) -> tuple[float, float, float, float]:
 
 
 # ---------------------------------------------------------------------------------------
-# Unitree G1 29-DoF + Dex3 hands, fixed pelvis (from harvest_isaac)
+# Unitree G1 29-DoF + Dex3 hands, fixed pelvis
 # ---------------------------------------------------------------------------------------
 
 G1_USD = ASSET_DIR / "robot_g1_placeholder" / "g1_29dof_with_dex3_base_fix.usd"
@@ -120,7 +119,7 @@ _G1_LEFT_HAND_LINKS = [
 ]
 _G1_RIGHT_HAND_LINKS = [name.replace("left_", "right_", 1) for name in _G1_LEFT_HAND_LINKS]
 
-# Home pose from harvest_isaac (left arm raised slightly toward the tree, legs slightly bent).
+# Robot home pose (left arm raised slightly toward the tree, legs slightly bent).
 # Joints not listed start at 0. Patterns must not overlap (no catch-all ".*").
 _G1_HOME_JOINT_POS = {
     "left_hip_pitch_joint": -0.05,
@@ -160,7 +159,7 @@ G1_DEX3 = RobotSpec(
         ),
         init_state=ArticulationCfg.InitialStateCfg(joint_pos=_G1_HOME_JOINT_POS, joint_vel={".*": 0.0}),
         soft_joint_pos_limit_factor=0.9,
-        # PD gains from harvest_isaac.
+        # Robot PD gains.
         actuators={
             "legs": ImplicitActuatorCfg(
                 joint_names_expr=[".*_hip_.*_joint", ".*_knee_joint", ".*_ankle_.*_joint"],

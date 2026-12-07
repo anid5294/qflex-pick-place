@@ -7,7 +7,7 @@ def read(path):return json.loads(Path(path).read_text())
 def mapped_path(path,maps,*,require_file=True):
     from ..case_manifest import mapped_path as existing_mapper
     if require_file:return existing_mapper(path,maps)
-    # Directory/output bindings cannot use M0's existing-file provenance check.
+    # Directory and output bindings require explicit path checks.
     source=Path(path)
     if not source.is_absolute():raise ValueError('Absolute pilot path required')
     matches=[]
@@ -90,7 +90,7 @@ def load_packet(path,authorization=None):
     for row,baseline_ref in zip(anchors,p['anchor_baseline_reports']):
         c=mapped_object(row['initialization_contract'],maps)
         if sha(c['spec_path'])!=c['spec_sha256']:raise ValueError('Changed anchor source spec')
-        # Plain evaluator CLI must resolve the EXACT configured historical case.
+        # Resolve the configured case before evaluation.
         from ..orchard_cases import load_orchard_case
         explicit=load_orchard_case(c['spec_path'],c['tree_pool'],**c['frozen_adapter_request'])
         cli=load_orchard_case(c['spec_path'],c['tree_pool'],target_asset='seed42')

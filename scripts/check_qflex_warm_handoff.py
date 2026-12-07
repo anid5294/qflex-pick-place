@@ -1,4 +1,4 @@
-"""Verify the v5 warm handoff on CPU using a trusted local Qflex checkpoint."""
+"""Validate Qflex actor import, paired run settings, and frozen evaluation inputs."""
 
 import argparse
 import json

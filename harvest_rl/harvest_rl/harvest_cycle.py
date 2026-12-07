@@ -254,7 +254,7 @@ class HarvestCycle:
         self.failures += 1
         self.phase = Phase.REVIEW
         self._event("attempt_failed", reason=reason, cumulative_failures=self.failures)
-        # Intentionally no automatic recovery/retry or clearing of counters.
+        # Failure counters persist across episode boundaries.
 
     def exclude(self, target_id, *, evidence_reference):
         if self.phase != Phase.SELECT or self.status[target_id] != FruitStatus.AVAILABLE or not evidence_reference:

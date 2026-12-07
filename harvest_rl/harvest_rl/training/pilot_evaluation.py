@@ -306,7 +306,7 @@ def require_recovery_continuation_claim(review):
 
 
 def validate_recovery_contact_audit(review,case_id):
-    """One measured404prefix, not an admission or stopped1002 continuation."""
+    """Validate a measured policy prefix against the configured review."""
     required=dict(validation_only=True,eligibility_claim=False,training_authorized=False,
                   original_policy_only=True,max_attempts=1,record_video=False,enable_cameras=False,
                   trace_required=True,native_contact_audit=True,prior_recovery_full_task_failures=1)

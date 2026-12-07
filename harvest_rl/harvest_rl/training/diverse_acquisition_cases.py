@@ -177,7 +177,7 @@ WORKING_SUBSET_REVIEW='user_prioritize_working_trees_five_hour_cycle_20261030'
 
 
 def propose_working_subset(parent, selected_ids, exclusions):
- """Explicit user-directed reduction; preserve every source case and failure.
+ """Select a bounded subset while preserving source cases and failure records.
 
  This proposes geometry/configuration only. Existing independent case/population
  admission remains mandatory; a selection never labels a case eligible.

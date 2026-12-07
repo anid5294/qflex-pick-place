@@ -2,7 +2,7 @@
 import argparse
 import hashlib
 import json
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 import shutil
 import sys
 
@@ -14,7 +14,6 @@ from qflex_full_task import OBSERVATION_CONTRACT, REWARD_CONTRACT
 from qflex_reset_variation import load_bank, digest
 from train_qflex_full_task import verify_native_case
 
-LEGACY = "/home/vlakbnn/anikad/qflex_case_admission_20261205/"
 MANIFEST = "plan/test_tree_expansion_v5/comparison_manifest_v5.json"
 BANK = "plan/test_tree_expansion_v5/bank.json"
 
@@ -36,13 +35,14 @@ def relocate(output):
     documents = {name: json.loads(data) for name, data in original.items()
                  if name.endswith(".json")}
     source_manifest = documents[MANIFEST]
+    source_root = str(PurePosixPath(source_manifest["reset_variation"]["path"]).parents[2]) + "/"
     if hashlib.sha256(original[BANK]).hexdigest() != source_manifest["reset_variation"]["sha256"]:
         raise ValueError("Original reset bank changed")
     runtime = source_manifest["reset_variation"]["runtime_sources"]
     path_map = {}
     hash_map = {}
     for old_path, checksum in runtime.items():
-        local = ROOT / old_path.removeprefix(LEGACY)
+        local = ROOT / old_path.removeprefix(source_root)
         actual = hashlib.sha256(local.read_bytes()).hexdigest()
         if local.name not in ("train_qflex_full_task.py", "eval_qflex_full_task.py") and actual != checksum:
             raise ValueError("Physical reset source changed: " + str(local))
@@ -59,7 +59,7 @@ def relocate(output):
                 return path_map[value]
             if value in hash_map:
                 return hash_map[value]
-            return value.replace(LEGACY, str(output) + "/")
+            return value.replace(source_root, str(output) + "/")
         return value
 
     # Recompute file and canonical case/scenario digests until dependent documents

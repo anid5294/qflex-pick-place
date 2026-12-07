@@ -43,7 +43,7 @@ def validate_review(review,check_files=True):
   if path.is_absolute() or '..' in path.parts:raise ValueError('Invalid preserved history path')
   C.checked(PARENT/path,h)
  C.checked(PARENT/'continuation4/audit_outcome.json',PRIOR_OUTCOME_SHA)
- # Validate earlier histories through the exact immutable helper used by attempt4.
+ # Validate prior records with the shared integrity checks.
  old=load(PARENT/'continuation4/harvest_rl/harvest_rl/training/basket_fix_validation.py','_preserved_fourth_prefix_gate')
  old.validate_review(C.read_json(PARENT/'continuation4/review.json'))
  prior=C.read_json(PARENT/'continuation4/audit_outcome.json')

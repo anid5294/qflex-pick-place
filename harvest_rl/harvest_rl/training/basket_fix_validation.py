@@ -1,5 +1,5 @@
 """One explicitly reviewed basket-case diagnostic; no training/admission authority."""
-import argparse,copy,importlib.util,json
+import argparse,copy,importlib.util,json,os
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
 
@@ -8,7 +8,7 @@ def load(path,name):
 P=load(HERE/'pilot_evaluation.py','_basket_validation_parent')
 C=P.C
 CASE='recovery_404_basket_clearance_v1'
-PARENT=Path('/home/vlakbnn/anikad/harvest_rl_validation_20261022/policy_recovery404_contact_audit_20261029')
+PARENT=Path(os.environ.get('QFLEX_REVIEW_ROOT', HERE.parents[2] / 'outputs' / 'reviews' / 'basket'))
 SPEC_SHA='f51bc4cd992fa051222d133a77e6fd35e6d3489c91e53bf074a3f074674d614e'
 THIRD_SHA='3b9c72ce5d9d30ee9e2a65735f67926cf6ad92b35b44c1eea624a52d74b5db84'
 THIRD_FILES='18e46dbd9750e087a6c397cf809da48d425e08af5a02f3523a147a65d2aa6168'

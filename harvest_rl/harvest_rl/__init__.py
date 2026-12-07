@@ -1,12 +1,7 @@
-"""Orchard apple-harvesting environment for Isaac Lab 3.0.
+"""Gymnasium registration for orchard simulation tasks.
 
-Importing this package registers two Gym tasks (import it only after the simulator has been
-launched with ``AppLauncher``, like any Isaac Lab task package):
-
-* ``Harvest-Orchard-v0``: replica of harvest_isaac's OrchardBench pick task (1 env, cameras,
-  43-D action, 129-D observation). Needs ``--enable_cameras`` (or a window).
-* ``Harvest-Orchard-RL-v0``: same task for RL (many envs, no cameras, state observation).
-"""
+Import after creating the Isaac application. Harvest-Orchard-v0 provides camera
+observations. Harvest-Orchard-RL-v0 provides state observations for training."""
 
 import gymnasium as gym
 

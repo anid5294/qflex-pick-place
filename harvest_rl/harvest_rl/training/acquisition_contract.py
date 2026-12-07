@@ -26,7 +26,7 @@ def validate_smoke_manifest(manifest, root):
     if canonical.get('reset') != 42001:
         raise ValueError('Unapproved canonical reset')
     orchard = next(c for c in cases if c['kind'] == 'orchard')
-    # First smoke uses a previously demonstrated case, not a new 1002 reproduction.
+    # Bind collection to an explicitly selected case.
     if orchard.get('layout') != 1001 or orchard.get('reset') != 201001:
         raise ValueError('Unapproved smoke case; expected development1001/reset201001')
     for case in cases:

@@ -43,7 +43,7 @@ BASKET_INNER_SIZE = (0.32, 0.28)
 BASKET_WALL_HEIGHT = 0.10
 BASKET_COLOR = (0.06, 0.25, 0.65)
 
-# harvest_isaac's fixed external camera for the OrchardBench tree ("cam_left_high").
+# Fixed external camera for the OrchardBench tree ("cam_left_high").
 CAMERA_EYE = (3.4, 4.0, 3.2)
 CAMERA_TARGET = (0.0, -0.15, 1.2)
 CAMERA_PROFILE = "orchardbench_single_tree_three_view_v1"
@@ -117,7 +117,7 @@ def _look_at_xyzw(eye, target):
 
 
 def external_camera_cfg() -> CameraCfg:
-    """harvest_isaac's ``camera_cfg``: 640x480 RGB + depth at 30 Hz from a fixed viewpoint."""
+    """Camera configuration with 640x480 RGB + depth at 30 Hz from a fixed viewpoint."""
     return CameraCfg(
         prim_path="{ENV_REGEX_NS}/Camera",
         update_period=1.0 / 30.0,
@@ -315,7 +315,7 @@ class OrchardEnvCfg(DirectRLEnvCfg):
             + [f"{{ENV_REGEX_NS}}/Robot/{name}" for name in spec.contact_bodies],
         )
         if self.cameras:
-            # Keeps harvest_isaac's feature key "cam_left_high" for the fixed external camera.
+            # Uses the feature key "cam_left_high" for the fixed external camera.
             self.scene.cam_left_high = external_camera_cfg()
             for cam in spec.wrist_cameras:
                 setattr(self.scene, cam.name,

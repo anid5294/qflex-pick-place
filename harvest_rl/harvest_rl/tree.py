@@ -1,15 +1,8 @@
-"""Read the OrchardBench tree description (tree.json) without starting the simulator.
+"""Load bundled OrchardBench geometry and fruit parameters.
 
-The tree geometry and the fruit/stem parameters in ``tree.json`` were exported by the
-teammate's harvest_isaac pipeline (OrchardBench seed 42). Her ``tree.usda`` contains the wood
-colliders, leaves and 39 visual-only apples; it deliberately leaves out fruit 28, which this
-environment spawns as a physical apple hanging on a breakable stem.
-
-Apples are the YCB ``013_apple`` scan at its real size (about 7.5 cm across), built by
-``scripts/build_ycb_apple.py``: ``tree_ycb.usda`` is her tree with the 39 visual apples swapped
-for it, and the physical apple uses ``ycb_013_apple/apple_physics.usda``. Each apple hangs from
-its tree.json stem anchor, so its centre is lower than tree.json's (smaller) sphere centre.
-"""
+The default scene contains static tree geometry and visual fruit. The environment
+creates the selected apple as a rigid body with a breakable stem. YCB apple
+visuals use the scale and physical parameters defined by the scene assets."""
 
 from __future__ import annotations
 
@@ -21,7 +14,7 @@ from pathlib import Path
 ASSET_DIR = Path(__file__).resolve().parent / "assets"
 TREE_DIR = ASSET_DIR / "tree_orchardbench_seed42"
 TREE_USD = TREE_DIR / "isaac" / "tree_ycb.usda"
-"""Her tree with YCB visual apples. Her original sphere-apple version is ``tree.usda``."""
+"""Tree scene with YCB visual apples; tree.usda uses sphere visuals."""
 TREE_JSON = TREE_DIR / "tree.json"
 TREE_MANIFEST = TREE_DIR / "isaac" / "manifest.json"
 APPLE_DIR = ASSET_DIR / "ycb_013_apple"

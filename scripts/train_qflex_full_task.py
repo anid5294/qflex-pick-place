@@ -273,7 +273,7 @@ def execute(manifest, binding, config, output, *, actor_checkpoint=None):
         (output / "RESULT.json").write_text(json.dumps(summary, indent=2, allow_nan=False) + "\n")
         return summary
     except Exception as error:
-        # Kit shutdown may exit the process before the outer worker can report.
+        # Persist worker faults before simulator shutdown.
         (output / "FAULT.json").write_text(json.dumps(dict(
             status="infrastructure_or_integrity_fault", error_type=type(error).__name__,
             error=str(error), traceback=traceback.format_exc(), automatic_retry=False),

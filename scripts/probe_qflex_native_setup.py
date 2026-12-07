@@ -1,8 +1,6 @@
-"""Single-use native setup probe for a candidate Qflex full-task case.
+"""Check candidate scene initialization, target identity, and contact reporting.
 
-This does not admit a case: no grasp, detachment, carry or deposit is attempted.
-It writes only under a new output directory and never retries automatically.
-"""
+Each run writes a new output directory and records setup evidence."""
 from __future__ import annotations
 
 import argparse
@@ -21,7 +19,6 @@ import traceback
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "harvest_rl"))
 sys.path.insert(0, str(ROOT / "harvest_rl/harvest_rl/training"))
-LOCK = Path("/home/vlakbnn/anikad/harvest_rl_validation_20261022/.harvest_simulation.lock")
 
 
 def sha(path):
@@ -139,7 +136,9 @@ def main(argv=None):
     log = args.output.with_name(args.output.name + ".supervisor.log")
     if args.output.exists() or claim.exists() or log.exists():
         raise FileExistsError("Single-use probe output already exists")
-    with LOCK.open("a") as lock:
+    manifest = json.loads(args.manifest.read_text())
+    lock_path = Path(manifest["runtime_lock_path"])
+    with lock_path.open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         if competing_trials():
             raise RuntimeError("Competing simulator trial; no launch")
@@ -150,7 +149,7 @@ def main(argv=None):
         with claim.open("x") as stream:
             stream.write(json.dumps(dict(status="claimed", case_id=args.case_id,
                 automatic_retry=False, wall_seconds=args.wall_seconds,
-                lock_path=str(LOCK))) + "\n")
+                lock_path=str(lock_path))) + "\n")
         command = [sys.executable, "-B", str(Path(__file__).resolve()),
             "--manifest", str(args.manifest), "--case-id", args.case_id,
             "--output", str(args.output), "--wall-seconds", str(args.wall_seconds),

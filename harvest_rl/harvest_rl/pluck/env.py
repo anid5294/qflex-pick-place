@@ -1,4 +1,4 @@
-"""Grip-pluck-hold task: the reward the user specified, on the randomized apple env.
+"""Grip, detach, and hold reward for the randomized apple environment.
 
 reach  = w_reach * (prev - curr fingertip-to-apple distance), until the first grasp
 grasp  = w_grasp once, when thumb, index and middle all touch the apple on the stem

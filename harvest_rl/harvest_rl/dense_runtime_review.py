@@ -98,7 +98,7 @@ def runtime_context(review, review_path, *, authorization=None):
              parent_ledger_sha256=sha(parent_path),parent_ledger=str(parent_path))
 
 def _human_cleared_attempt4(review, authorization):
- """Single Nov3 user-cleared integrated diagnostic, never a generic retry."""
+ """Validate a scoped integrated contact review."""
  c=review['continuation'];group=Path(c['group_root']).resolve()
  def hashed(ref):
   if sha(ref['path'])!=ref['sha256']:raise ValueError('Changed human-reviewed history/proposal')
@@ -146,7 +146,7 @@ def _human_cleared_attempt4(review, authorization):
   human_review_clearance=True,proposal_sha256=c['proposal']['sha256'])
 
 def _camera_cleared_attempt5(review, authorization):
- """One explicitly approved camera-adjacency validation; no sixth attempt."""
+ """Validate a camera-adjacency contact review."""
  import copy
  c=review['continuation'];ref=c['camera_proposal']
  if sha(ref['path'])!=ref['sha256']:raise ValueError('Changed camera review proposal')
@@ -189,7 +189,7 @@ def _camera_cleared_attempt5(review, authorization):
   human_review_clearance=True,camera_proposal_sha256=ref['sha256'])
 
 def _hand_island_cleared_attempt6(review, authorization):
- """Single user-approved complete hand-assembly correction; no seventh retry."""
+ """Validate a complete hand-assembly contact review."""
  import copy
  c=review['continuation'];ref=c['hand_island_proposal']
  if sha(ref['path'])!=ref['sha256']:raise ValueError('Changed hand-island review proposal')

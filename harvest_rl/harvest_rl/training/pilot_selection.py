@@ -129,7 +129,7 @@ def verify_matched_screen(binding, baseline_reports, candidate_reports, candidat
     """Verify four matched measured reports; return recording eligibility only.
 
     This does not authorize a recording, launch, promotion or reliability claim.
-    Initialization is checked from raw M0 measurements, never cached pass flags.
+    Initialization is checked against raw measured reset values.
     """
     import copy
     import importlib.util

@@ -59,7 +59,7 @@ def expand_geometry_checkpoint(payload):
             weight = state['mlp.0.weight']
             state['mlp.0.weight'] = torch.cat((weight, weight.new_zeros((512, 10))), dim=1)
     result['observation_schema'] = deepcopy(GEOMETRY_CONTRACT)
-    # Historical optimizer moments cannot describe the expanded parameters.
+    # Expanded parameter shapes require new optimizer state.
     result.pop('optimizer_state_dict', None)
     geometry_checkpoint_contract(result)
     return result

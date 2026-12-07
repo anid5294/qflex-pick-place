@@ -71,7 +71,7 @@ class AcquisitionQflex:
     def act(self, observations, *, deterministic=False):
         obs=self.observation(observations)
         a=self.algorithm
-        # Upstream public deterministic wrapper has jnp.random.key typo.
+        # Use the flow network deterministic evaluation entry point.
         result=(a._get_deterministic_action(a.get_policy_params(),a.get_policy_state(),obs)
                 if deterministic else a.get_action(self._key(),obs))
         result=array(result)

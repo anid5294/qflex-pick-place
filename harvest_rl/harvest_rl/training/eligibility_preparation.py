@@ -45,9 +45,8 @@ def _angle(a,b):
 def audit_observed_trace(contract, reference, trace_reference):
     """Verify a hash-bound completed original-policy trace against native reset.
 
-    The comparison tolerance1e-5 is inherited from M0. It is not a walking,
-    balance or collision threshold. Cannot audit recovery404 from an unrelated
-    older report plus its newer initialization-only capture.
+    Compare the configured trace and reset measurements with a tolerance of 1e-5.
+    Require matching source records and case identities.
     """
     alias=A.prepare_initialization_alias(contract,reference)
     report=A._artifact(reference['report'])

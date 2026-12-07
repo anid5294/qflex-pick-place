@@ -1,8 +1,6 @@
-"""Pure one-continuation accounting for the already stopped sensor diagnostic.
+"""Calibration evidence validation and cumulative failure accounting.
 
-No simulator imports or authorization creation. Exact failed bytes are preserved
-in the SAME group's cumulative ledger. Attempt3 is a separately reviewed,
-hash-pinned fixture correction, never an implicit retry or new output budget.
+Continuation records bind fixture parameters and preceding ledger hashes.
 """
 from __future__ import annotations
 
@@ -124,7 +122,7 @@ def result_errors(ledger):
 
 
 def _fixture_correction_errors(ledger):
-    """Exactly attempt3 atop the exact reviewed two-failure cumulative record."""
+    """Validate a calibration continuation against its preceding failure records."""
     errors = []
     try:
         history = ledger['attempt_history']

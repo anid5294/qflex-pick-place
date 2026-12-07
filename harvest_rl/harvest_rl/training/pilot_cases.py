@@ -115,7 +115,7 @@ def require_runtime_cases(binding, admission_path, *, training_protocol=None):
     """Require reviewed native eligibility + sensor + measured init for every case.
 
     No code path creates admission. Evidence paths must be absolute and hashed;
-    measurement acceptance reuses M0's 1e-5 contract, not a claimed boolean.
+    measurement comparisons use a tolerance of 1e-5.
     """
     unsigned = {k: v for k, v in binding.items() if k != "binding_sha256"}
     if C.digest(unsigned) != binding["binding_sha256"]:

@@ -1,109 +1,117 @@
-# Qflex orchard pick and place
+# Qflex Pick and Place
 
-Shared cold and IK actor warm-start experiment scaffold. One fixed-base G1 controls
-its seven left-arm and seven left-hand joints from reset through verified target
-apple placement in the mounted basket.
+Train and evaluate Qflex policies for picking a target apple from a tree and
+placing it in a mounted basket. The simulated Unitree G1 has a fixed base. The
+policy controls seven left-arm joints and seven left-hand joints throughout the
+episode.
 
-The repository supports actor development and software validation. A native collision-path smoke passed for reward v2 and
-the final-sample collector. Four controls ended on a recorded collision with zero
-placements and zero updates. The saved replay matches the measured terminal
-observation. Before scored training, verify a representative positive physical
-deposit. The collector records measured
-terminal next observations and their terminal masks. CPU regressions cover
-success, collision, deadline, budget cutoff and unavailable basket verification. Reward weights are provisional.
+The repository supports cold initialization and actor initialization from an
+IK teacher. Both conditions share observations, actions, reward, scene requests,
+reset variation, training budgets, and evaluation logic.
 
-## CPU checks
+## Requirements
 
-Use Python 3.12 and a private environment.
+- Python 3.12 for CPU software tests.
+- Linux, a supported NVIDIA GPU, Isaac Lab v2.0.2, Isaac Sim 4.5, and compatible
+  Torch and JAX dependencies for simulation.
+- A separate Python environment for each dependency configuration.
+
+Install CPU dependencies and run tests from the repository root.
 
 ```sh
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r configs/harvest_training/qflex-cpu.txt
-JAX_PLATFORMS=cpu PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m unittest discover -s tests
+JAX_PLATFORMS=cpu .venv/bin/python -m unittest discover -s tests
 ```
 
-Native collection requires the established private Linux Isaac Lab v2.0.2 /
-Isaac Sim 4.5 environment with compatible JAX dependencies. The CPU environment
-above runs software checks. Native setup additionally requires Torch and the
-Isaac SDK. Preserve the host's existing simulator lock and resource ownership.
+The CPU requirements support software tests. Simulation uses a compatible Isaac
+Python environment. Set `OMNI_KIT_ACCEPT_EULA=YES` after accepting NVIDIA's license.
 
-## Frozen cases
+## Prepare scenes
 
-The original v5 manifest and bank are in cases/. They define nine training
-targets on three trees, three validation targets on two trees, and three test
-targets on three trees. There are 27 training, nine validation and 21 test reset
-scenarios. The test trees each contribute one target and seven resets.
+The package includes robot and apple assets, tree scenes, admission records,
+reach checks, and reset scenarios.
 
-G1, apple and all selected tree scenes are included alongside admission receipts,
-reach checks, native reset evidence and reset scenarios. cases/source preserves
-247 original files verified against Songkhla checksums in cases/SOURCE_HASHES.json.
-The original evidence includes historical absolute paths as provenance.
+| Split | Trees | Targets | Reset scenarios |
+| --- | ---: | ---: | ---: |
+| Training | 3 | 9 | 27 |
+| Validation | 2 | 3 | 9 |
+| Test | 3 | 3 | 21 |
 
-Materialize a working copy after extracting or moving the checkout. The output
-must be a new directory. Its assets, receipts, scenario bindings and runtime
-sources resolve locally. Relocation updates dependent hashes and records its
-original manifest digest in RELOCATION.json. Physical scene parameters and
-outcomes are carried over from the original evidence.
+Reset scenarios vary arm and hand joints, base position and yaw, and stem break
+force within screened bounds. Teacher collection and actor fitting use training
+scenarios. Validation and test trees are held out from training.
+
+Create a working scene directory.
 
 ```sh
-python scripts/prepare_cases.py --output outputs/cases_v2
+python scripts/prepare_cases.py --output outputs/scenes
 ```
 
-The command verifies source evidence, bank bytes and physical reset code, then
-binds the manifest to this checkout and reward v2. Use the printed manifest path
-in training, evaluation and actor checks. Rerun into a new output directory after
-moving the checkout. Native collection requires a Linux host with an NVIDIA GPU
-supported by Isaac Sim and the matching Isaac SDK installation.
+The command checks bundled file hashes, resolves asset paths, updates dependent
+document hashes, and prints the working manifest path. Use that manifest for
+both conditions. Create a new working directory after moving the checkout.
+The manifest defines the shared simulator lock.
 
-## Warm actor
+## Policy and training
 
-Use scripts/train_qflex_full_task.py:frozen_config. The interface is 86 measured
-observations and 14 bounded commands before the arm governor. The recipe uses
-two 64-unit layers, four flow steps, two inner Q-guidance steps and gamma 0.999.
-Teacher collection and fitting use training scenarios only. Save a trusted local
-AcquisitionQflex checkpoint. Warm initialization copies the flow/reference actors
-and normalization state into a fresh RL learner.
+The policy receives 86 state and geometry values and produces 14 bounded joint
+commands. A shared governor scales arm commands before execution. Replay stores
+the policy command, reward, measured next observation, and terminal status.
 
-```sh
-JAX_PLATFORMS=cpu PYTHONPATH=harvest_rl .venv/bin/python scripts/check_qflex_warm_handoff.py \
-  --manifest outputs/cases_v2/plan/test_tree_expansion_v5/comparison_manifest_v5.json --checkpoint /path/to/trusted_actor.pkl
-```
+The default network has two 64-unit hidden layers, four flow integration steps,
+two inner Q-guidance steps, and discount 0.999. The configuration is defined in
+`scripts/train_qflex_full_task.py:frozen_config`.
 
-Use the same bound manifest, learner seeds, schedule seeds, transition allowance,
-update interval, episode deadline, checkpoint selection and failure policy for
-both conditions. Use task_failures_within_budget_v1 for ordinary policy failures.
-Train/eval entry points default to preflight. Inspect their --help before
-declaring final experiment budgets. Report verified placement, return, failure
-reasons, simulator transitions, elapsed time and teacher collection/fitting cost.
+- `scripts/train_qflex_full_task.py` runs cold or actor-initialized training.
+- `scripts/eval_qflex_full_task.py` evaluates a frozen checkpoint.
+- `scripts/check_qflex_warm_handoff.py` validates actor compatibility and paired
+  cold/warm configurations.
 
-## Reward v2
+Training requires a manifest, output directory, learner seed, schedule seed,
+episode count, transition budget, episode control limit, and wall-time limit.
+The default command validates configuration. Add `--execute` to run simulation.
+Use `--help` for argument names and defaults.
 
-Signed approach proximity progress is active until first verified grasp.
-Verified detached transport progress has weight two. Grasp/detach/carry/release
-milestones pay once at 0.5/2/1/1. Release requires carry and basket containment.
-Verified placement pays 20. Physical failure or deadline pays -10 and suppresses
-positive progress/milestone credit on that transition. Every term is logged.
-Terminal replay records include the measured 86-value next observation.
-Final-sample observation construction reads telemetry without generating another
-policy action or stepping the simulator. Unavailable basket support is explicitly
-unverified for early safety stops.
+Warm initialization accepts a trusted `AcquisitionQflex` checkpoint with the
+same architecture. It copies the flow and reference actors and normalization
+state into a learner with fresh critics, optimizers, replay, and RL counters.
 
-## Provenance
+## Reward and success
 
-PACKAGE_STATUS.json identifies the original source revision and known limits.
-SOURCE_SHA256SUMS records packaged file bytes. third_party/qflex contains the
-official source at its recorded commit and its Apache-2.0 license. Asset source
-and license files are retained alongside assets. cases/ORCHARDBENCH_LICENSE
-records the tree generator license. Publishing and redistribution
-should follow those source terms.
+Approach progress uses signed fingertip proximity changes until the first
+verified grasp. Transport progress uses signed apple-to-basket proximity changes
+after verified detachment while the apple is held or released inside the basket.
 
-## Native verification
+| Term | Weight |
+| --- | ---: |
+| Approach progress | 1 |
+| Transport progress | 2 |
+| First verified grasp | 0.5 |
+| Verified detachment | 2 |
+| First carry | 1 |
+| First release inside basket | 1 |
+| Verified placement | 20 |
+| Physical failure or episode deadline | −10 |
 
-verification/native_reward_v2 contains the corrected run's transitions,
-checkpoint, raw contacts and audit, together with prior startup/fault records.
-The smoke exposed and corrected missing initial task-decision handling before
-contact calibration. Faults are now captured before Kit shutdown.
-All 68 packaged software tests pass. A positive native deposit remains pending.
+Milestones pay once per episode. Failure and deadline transitions suppress
+progress and milestone credit. All reward terms are logged.
 
-After accepting NVIDIA's license, native launch may use
-OMNI_KIT_ACCEPT_EULA=YES. Use a compatible private simulator environment.
+Success requires the specified apple to be grasped, detached, carried, released,
+and physically supported and settled inside the basket. Evaluation reports
+placement success, episode return, and failure reasons. Compare paired seeds
+at equal online transition budgets and include teacher collection and fitting
+in warm-start compute costs.
+
+## Verification and licenses
+
+Software tests cover reward accounting, replay, checkpoint handling, scene
+integrity, reset bounds, and placement verification. Recorded native checks
+cover scene loading, reward logging, collision termination, and terminal replay.
+A positive native placement check is required before interpreting success rates.
+Reward weights require validation for the selected training budget.
+
+`PACKAGE_STATUS.json` lists supported interfaces and verification coverage.
+`SOURCE_SHA256SUMS` records packaged file hashes. Bundled evidence is stored in
+`cases/source` and `verification`. Source and license files accompany assets.
+The Qflex implementation and Apache-2.0 license are in `third_party/qflex`.
