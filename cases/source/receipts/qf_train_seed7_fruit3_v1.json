@@ -1,0 +1,35 @@
+{
+  "schema": "qflex_case_admission_receipt_v1",
+  "status": "admitted",
+  "admission_policy": "measured_reset_sampled_reach_v1",
+  "admission_scope": "safe_reachable_attempt_not_guaranteed_success",
+  "case_id": "qf_train_seed7_fruit3_v1",
+  "tree_id": "seed7",
+  "tree_sha256": "2a516a34e52313343d19661f174599f94891e64347855dac19d2c5ac48557cdc",
+  "loaded_tree_sha256": "9b97597ebec3da7fa20f4f181daea578164717546810b8563ab1a858efc50071",
+  "scene_sha256": "b2952cad49238a4b5e9cef4a23dbb166716b03a7e1ef87d6594bcbb5cdbfbbed",
+  "target_id": "3",
+  "reset_seed": 70001,
+  "native_initialization_passed": true,
+  "contact_reporting_complete": true,
+  "positive_grasp_contact_calibration_deferred": true,
+  "sampled_reach_path_clear": true,
+  "task_success_claim": false,
+  "end_to_end_feasibility_not_proven": true,
+  "target_attachment_displacement_m": 0.052322637666750375,
+  "original_parent_branch_id": 310,
+  "loaded_parent_branch_id": 310,
+  "derived_fruit_layout": true,
+  "native_setup_evidence": {
+    "path": "/home/vlakbnn/anikad/qflex_case_admission_20261205/native_setup_v1/qf_train_seed7_fruit3_v1/RESULT.json",
+    "sha256": "7abeb4ffb46bc32511b845d088ad69a397273624162bda11c9bb0fbf0796ac8a"
+  },
+  "native_supervisor_evidence": {
+    "path": "/home/vlakbnn/anikad/qflex_case_admission_20261205/native_setup_v1/qf_train_seed7_fruit3_v1.claim.json",
+    "sha256": "031c2f44d489426594ca05b89e5f106c311d5c176c44ee1c4f49a71257a26d2a"
+  },
+  "reach_path_evidence": {
+    "path": "/home/vlakbnn/anikad/qflex_case_admission_20261205/cases/qf_train_seed7_fruit3_v1/reach_path_screen_v1.json",
+    "sha256": "e173a7b81d6cc5f2f4b366357128728d55537f67e86fdf337b9865e3b047d072"
+  }
+}

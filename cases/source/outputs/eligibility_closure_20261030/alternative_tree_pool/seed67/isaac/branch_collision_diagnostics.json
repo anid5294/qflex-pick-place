@@ -1,0 +1,3792 @@
+[
+  {
+    "id": 0,
+    "length_m": 0.3102920912825304,
+    "radius_start_m": 0.05499999999999998,
+    "radius_end_m": 0.05499999999999999,
+    "min_radius_m": 0.05499999999999998,
+    "max_radius_m": 0.05499999999999999,
+    "aspect_ratio_length_over_max_radius": 5.641674386955098,
+    "collider": true
+  },
+  {
+    "id": 1,
+    "length_m": 0.25443951485167476,
+    "radius_start_m": 0.05499999999999999,
+    "radius_end_m": 0.055,
+    "min_radius_m": 0.05499999999999999,
+    "max_radius_m": 0.055,
+    "aspect_ratio_length_over_max_radius": 4.626172997303177,
+    "collider": true
+  },
+  {
+    "id": 2,
+    "length_m": 0.2086404021783734,
+    "radius_start_m": 0.055,
+    "radius_end_m": 0.04755956898942009,
+    "min_radius_m": 0.04755956898942009,
+    "max_radius_m": 0.055,
+    "aspect_ratio_length_over_max_radius": 3.7934618577886074,
+    "collider": true
+  },
+  {
+    "id": 3,
+    "length_m": 0.3723183696529566,
+    "radius_start_m": 0.030518776447437373,
+    "radius_end_m": 0.025821164577347146,
+    "min_radius_m": 0.025821164577347146,
+    "max_radius_m": 0.030518776447437373,
+    "aspect_ratio_length_over_max_radius": 12.19964929767752,
+    "collider": true
+  },
+  {
+    "id": 4,
+    "length_m": 0.2349304518546191,
+    "radius_start_m": 0.017860469168913984,
+    "radius_end_m": 0.013033499715083404,
+    "min_radius_m": 0.013033499715083404,
+    "max_radius_m": 0.017860469168913984,
+    "aspect_ratio_length_over_max_radius": 13.15365512701726,
+    "collider": true
+  },
+  {
+    "id": 5,
+    "length_m": 0.14827786822375363,
+    "radius_start_m": 0.013033499715083404,
+    "radius_end_m": 0.011435909555980317,
+    "min_radius_m": 0.011435909555980317,
+    "max_radius_m": 0.013033499715083404,
+    "aspect_ratio_length_over_max_radius": 11.376673300737075,
+    "collider": true
+  },
+  {
+    "id": 6,
+    "length_m": 0.09757123247567376,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 14.058027109441362,
+    "collider": false
+  },
+  {
+    "id": 7,
+    "length_m": 0.09757123247567366,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 14.058027109441348,
+    "collider": false
+  },
+  {
+    "id": 8,
+    "length_m": 0.09757123247567379,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 14.058027109441365,
+    "collider": false
+  },
+  {
+    "id": 9,
+    "length_m": 0.14827786822375372,
+    "radius_start_m": 0.011435909555980317,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.011435909555980317,
+    "aspect_ratio_length_over_max_radius": 12.965988188164097,
+    "collider": true
+  },
+  {
+    "id": 10,
+    "length_m": 0.12781857012266867,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 18.416052337173266,
+    "collider": false
+  },
+  {
+    "id": 11,
+    "length_m": 0.12781857012266867,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 18.416052337173266,
+    "collider": false
+  },
+  {
+    "id": 12,
+    "length_m": 0.12975325205158564,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 18.69480059436723,
+    "collider": false
+  },
+  {
+    "id": 13,
+    "length_m": 0.12975325205158567,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 18.694800594367234,
+    "collider": false
+  },
+  {
+    "id": 14,
+    "length_m": 0.14827786822375377,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 21.363820445123576,
+    "collider": false
+  },
+  {
+    "id": 15,
+    "length_m": 0.23493045185461914,
+    "radius_start_m": 0.013033499715083394,
+    "radius_end_m": 0.013033499715083397,
+    "min_radius_m": 0.013033499715083394,
+    "max_radius_m": 0.013033499715083397,
+    "aspect_ratio_length_over_max_radius": 18.025124255977005,
+    "collider": true
+  },
+  {
+    "id": 16,
+    "length_m": 0.23493045185461928,
+    "radius_start_m": 0.013033499715083397,
+    "radius_end_m": 0.013033499715083401,
+    "min_radius_m": 0.013033499715083397,
+    "max_radius_m": 0.013033499715083401,
+    "aspect_ratio_length_over_max_radius": 18.025124255977012,
+    "collider": true
+  },
+  {
+    "id": 17,
+    "length_m": 0.12216466644267032,
+    "radius_start_m": 0.013033499715083401,
+    "radius_end_m": 0.013033499715083404,
+    "min_radius_m": 0.013033499715083401,
+    "max_radius_m": 0.013033499715083404,
+    "aspect_ratio_length_over_max_radius": 9.37312840858021,
+    "collider": true
+  },
+  {
+    "id": 18,
+    "length_m": 0.12216466644267021,
+    "radius_start_m": 0.013033499715083404,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.013033499715083404,
+    "aspect_ratio_length_over_max_radius": 9.3731284085802,
+    "collider": true
+  },
+  {
+    "id": 19,
+    "length_m": 0.16337650737007042,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 23.53922679235314,
+    "collider": false
+  },
+  {
+    "id": 20,
+    "length_m": 0.1633765073700703,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 23.539226792353123,
+    "collider": false
+  },
+  {
+    "id": 21,
+    "length_m": 0.10537404497075685,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.182253449547439,
+    "collider": false
+  },
+  {
+    "id": 22,
+    "length_m": 0.10537404497075654,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.182253449547394,
+    "collider": false
+  },
+  {
+    "id": 23,
+    "length_m": 0.10537404497075664,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.182253449547408,
+    "collider": false
+  },
+  {
+    "id": 24,
+    "length_m": 0.12216466644267057,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 12.844475744606083,
+    "collider": false
+  },
+  {
+    "id": 25,
+    "length_m": 0.08303293410306015,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.96335445376588,
+    "collider": false
+  },
+  {
+    "id": 26,
+    "length_m": 0.08303293410306016,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.963354453765882,
+    "collider": false
+  },
+  {
+    "id": 27,
+    "length_m": 0.08303293410306022,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.96335445376589,
+    "collider": false
+  },
+  {
+    "id": 28,
+    "length_m": 0.08303293410306019,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.963354453765886,
+    "collider": false
+  },
+  {
+    "id": 29,
+    "length_m": 0.12216466644267089,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 17.601439984834727,
+    "collider": false
+  },
+  {
+    "id": 30,
+    "length_m": 0.37231836965295634,
+    "radius_start_m": 0.025821164577347146,
+    "radius_end_m": 0.01884273800308232,
+    "min_radius_m": 0.01884273800308232,
+    "max_radius_m": 0.025821164577347146,
+    "aspect_ratio_length_over_max_radius": 14.41911609128546,
+    "collider": true
+  },
+  {
+    "id": 31,
+    "length_m": 0.20161054278897303,
+    "radius_start_m": 0.01884273800308232,
+    "radius_end_m": 0.015671209921207883,
+    "min_radius_m": 0.015671209921207883,
+    "max_radius_m": 0.01884273800308232,
+    "aspect_ratio_length_over_max_radius": 10.699641567801521,
+    "collider": true
+  },
+  {
+    "id": 32,
+    "length_m": 0.2911909045245376,
+    "radius_start_m": 0.011435909555980315,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.011435909555980315,
+    "aspect_ratio_length_over_max_radius": 25.462854799534657,
+    "collider": true
+  },
+  {
+    "id": 33,
+    "length_m": 0.0873183381246204,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.580793881160867,
+    "collider": false
+  },
+  {
+    "id": 34,
+    "length_m": 0.08731833812462043,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.58079388116087,
+    "collider": false
+  },
+  {
+    "id": 35,
+    "length_m": 0.08731833812462066,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.580793881160902,
+    "collider": false
+  },
+  {
+    "id": 36,
+    "length_m": 0.0873183381246206,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.580793881160895,
+    "collider": false
+  },
+  {
+    "id": 37,
+    "length_m": 0.29119090452453744,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 30.616008860225758,
+    "collider": false
+  },
+  {
+    "id": 38,
+    "length_m": 0.13363903404208236,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 19.254662627240506,
+    "collider": false
+  },
+  {
+    "id": 39,
+    "length_m": 0.1336390340420824,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 19.254662627240513,
+    "collider": false
+  },
+  {
+    "id": 40,
+    "length_m": 0.13363903404208238,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 19.25466262724051,
+    "collider": false
+  },
+  {
+    "id": 41,
+    "length_m": 0.09483513874103378,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.66381173550795,
+    "collider": false
+  },
+  {
+    "id": 42,
+    "length_m": 0.09483513874103372,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.663811735507943,
+    "collider": false
+  },
+  {
+    "id": 43,
+    "length_m": 0.09483513874103375,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.663811735507947,
+    "collider": false
+  },
+  {
+    "id": 44,
+    "length_m": 0.09483513874103369,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.663811735507938,
+    "collider": false
+  },
+  {
+    "id": 45,
+    "length_m": 0.20161054278897328,
+    "radius_start_m": 0.015671209921207883,
+    "radius_end_m": 0.015671209921207886,
+    "min_radius_m": 0.015671209921207883,
+    "max_radius_m": 0.015671209921207886,
+    "aspect_ratio_length_over_max_radius": 12.865027257157294,
+    "collider": true
+  },
+  {
+    "id": 46,
+    "length_m": 0.20161054278897325,
+    "radius_start_m": 0.015671209921207886,
+    "radius_end_m": 0.011435909555980311,
+    "min_radius_m": 0.011435909555980311,
+    "max_radius_m": 0.015671209921207886,
+    "aspect_ratio_length_over_max_radius": 12.865027257157292,
+    "collider": true
+  },
+  {
+    "id": 47,
+    "length_m": 0.20427339008130738,
+    "radius_start_m": 0.01143590955598031,
+    "radius_end_m": 0.011435909555980313,
+    "min_radius_m": 0.01143590955598031,
+    "max_radius_m": 0.011435909555980313,
+    "aspect_ratio_length_over_max_radius": 17.862452398854828,
+    "collider": true
+  },
+  {
+    "id": 48,
+    "length_m": 0.20427339008130732,
+    "radius_start_m": 0.011435909555980313,
+    "radius_end_m": 0.011435909555980317,
+    "min_radius_m": 0.011435909555980313,
+    "max_radius_m": 0.011435909555980317,
+    "aspect_ratio_length_over_max_radius": 17.862452398854817,
+    "collider": true
+  },
+  {
+    "id": 49,
+    "length_m": 0.20427339008130757,
+    "radius_start_m": 0.011435909555980317,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.011435909555980317,
+    "aspect_ratio_length_over_max_radius": 17.86245239885484,
+    "collider": true
+  },
+  {
+    "id": 50,
+    "length_m": 0.21261914982668287,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 30.634088515742533,
+    "collider": false
+  },
+  {
+    "id": 51,
+    "length_m": 0.21261914982668303,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 30.634088515742558,
+    "collider": false
+  },
+  {
+    "id": 52,
+    "length_m": 0.20756334950206132,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 29.905650673767212,
+    "collider": false
+  },
+  {
+    "id": 53,
+    "length_m": 0.2075633495020613,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 29.90565067376721,
+    "collider": false
+  },
+  {
+    "id": 54,
+    "length_m": 0.11350210052233073,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.353340689011787,
+    "collider": false
+  },
+  {
+    "id": 55,
+    "length_m": 0.11350210052233108,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.353340689011837,
+    "collider": false
+  },
+  {
+    "id": 56,
+    "length_m": 0.11350210052233098,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.353340689011823,
+    "collider": false
+  },
+  {
+    "id": 57,
+    "length_m": 0.11350210052233092,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.353340689011816,
+    "collider": false
+  },
+  {
+    "id": 58,
+    "length_m": 0.2016105427889731,
+    "radius_start_m": 0.011435909555980311,
+    "radius_end_m": 0.011435909555980315,
+    "min_radius_m": 0.011435909555980311,
+    "max_radius_m": 0.011435909555980315,
+    "aspect_ratio_length_over_max_radius": 17.629602770296703,
+    "collider": true
+  },
+  {
+    "id": 59,
+    "length_m": 0.12235059052536663,
+    "radius_start_m": 0.011435909555980315,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.011435909555980315,
+    "aspect_ratio_length_over_max_radius": 10.69880711511787,
+    "collider": true
+  },
+  {
+    "id": 60,
+    "length_m": 0.10361456705685337,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 14.928748522075244,
+    "collider": false
+  },
+  {
+    "id": 61,
+    "length_m": 0.1036145670568534,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 14.928748522075248,
+    "collider": false
+  },
+  {
+    "id": 62,
+    "length_m": 0.10361456705685347,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 14.928748522075256,
+    "collider": false
+  },
+  {
+    "id": 63,
+    "length_m": 0.12235059052536633,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 12.86402392854554,
+    "collider": false
+  },
+  {
+    "id": 64,
+    "length_m": 0.11195963831167736,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.131103303847464,
+    "collider": false
+  },
+  {
+    "id": 65,
+    "length_m": 0.11195963831167755,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.131103303847492,
+    "collider": false
+  },
+  {
+    "id": 66,
+    "length_m": 0.11195963831167755,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.131103303847492,
+    "collider": false
+  },
+  {
+    "id": 67,
+    "length_m": 0.12235059052536638,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 17.628227857945614,
+    "collider": false
+  },
+  {
+    "id": 68,
+    "length_m": 0.12235059052536666,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 17.628227857945657,
+    "collider": false
+  },
+  {
+    "id": 69,
+    "length_m": 0.3723183696529566,
+    "radius_start_m": 0.01884273800308232,
+    "radius_end_m": 0.018842738003082324,
+    "min_radius_m": 0.01884273800308232,
+    "max_radius_m": 0.018842738003082324,
+    "aspect_ratio_length_over_max_radius": 19.759249934486814,
+    "collider": true
+  },
+  {
+    "id": 70,
+    "length_m": 0.41818564426321225,
+    "radius_start_m": 0.018842738003082324,
+    "radius_end_m": 0.01567120992120789,
+    "min_radius_m": 0.01567120992120789,
+    "max_radius_m": 0.018842738003082324,
+    "aspect_ratio_length_over_max_radius": 22.193464887894997,
+    "collider": true
+  },
+  {
+    "id": 71,
+    "length_m": 0.12653376089373408,
+    "radius_start_m": 0.011435909555980311,
+    "radius_end_m": 0.011435909555980315,
+    "min_radius_m": 0.011435909555980311,
+    "max_radius_m": 0.011435909555980315,
+    "aspect_ratio_length_over_max_radius": 11.064599652028928,
+    "collider": true
+  },
+  {
+    "id": 72,
+    "length_m": 0.1265337608937339,
+    "radius_start_m": 0.011435909555980315,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.011435909555980315,
+    "aspect_ratio_length_over_max_radius": 11.06459965202891,
+    "collider": true
+  },
+  {
+    "id": 73,
+    "length_m": 0.08897033137079155,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.818812457436186,
+    "collider": false
+  },
+  {
+    "id": 74,
+    "length_m": 0.08897033137079109,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.818812457436119,
+    "collider": false
+  },
+  {
+    "id": 75,
+    "length_m": 0.0889703313707915,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.818812457436177,
+    "collider": false
+  },
+  {
+    "id": 76,
+    "length_m": 0.08897033137079122,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.818812457436138,
+    "collider": false
+  },
+  {
+    "id": 77,
+    "length_m": 0.12653376089373358,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 13.303845293401988,
+    "collider": false
+  },
+  {
+    "id": 78,
+    "length_m": 0.08795085896697086,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.671927250325455,
+    "collider": false
+  },
+  {
+    "id": 79,
+    "length_m": 0.0879508589669711,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.671927250325489,
+    "collider": false
+  },
+  {
+    "id": 80,
+    "length_m": 0.08795085896697112,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.671927250325492,
+    "collider": false
+  },
+  {
+    "id": 81,
+    "length_m": 0.08795085896697101,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.671927250325476,
+    "collider": false
+  },
+  {
+    "id": 82,
+    "length_m": 0.12653376089373397,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 18.230937498377646,
+    "collider": false
+  },
+  {
+    "id": 83,
+    "length_m": 0.41818564426321214,
+    "radius_start_m": 0.01567120992120789,
+    "radius_end_m": 0.011435909555980313,
+    "min_radius_m": 0.011435909555980313,
+    "max_radius_m": 0.01567120992120789,
+    "aspect_ratio_length_over_max_radius": 26.684962192822166,
+    "collider": true
+  },
+  {
+    "id": 84,
+    "length_m": 0.26276092331628215,
+    "radius_start_m": 0.011435909555980313,
+    "radius_end_m": 0.011435909555980317,
+    "min_radius_m": 0.011435909555980313,
+    "max_radius_m": 0.011435909555980317,
+    "aspect_ratio_length_over_max_radius": 22.976827687385253,
+    "collider": true
+  },
+  {
+    "id": 85,
+    "length_m": 0.2627609233162822,
+    "radius_start_m": 0.011435909555980317,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.011435909555980317,
+    "aspect_ratio_length_over_max_radius": 22.97682768738526,
+    "collider": true
+  },
+  {
+    "id": 86,
+    "length_m": 0.0908090175008828,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.083729675418658,
+    "collider": false
+  },
+  {
+    "id": 87,
+    "length_m": 0.09080901750088294,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.08372967541868,
+    "collider": false
+  },
+  {
+    "id": 88,
+    "length_m": 0.09080901750088297,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.083729675418683,
+    "collider": false
+  },
+  {
+    "id": 89,
+    "length_m": 0.09080901750088288,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.08372967541867,
+    "collider": false
+  },
+  {
+    "id": 90,
+    "length_m": 0.08227491833260485,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.85413982174715,
+    "collider": false
+  },
+  {
+    "id": 91,
+    "length_m": 0.08227491833260472,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.854139821747133,
+    "collider": false
+  },
+  {
+    "id": 92,
+    "length_m": 0.0822749183326048,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.854139821747141,
+    "collider": false
+  },
+  {
+    "id": 93,
+    "length_m": 0.08227491833260482,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.854139821747147,
+    "collider": false
+  },
+  {
+    "id": 94,
+    "length_m": 0.18833258379606865,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 27.134889059194368,
+    "collider": false
+  },
+  {
+    "id": 95,
+    "length_m": 0.18833258379606843,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 27.134889059194336,
+    "collider": false
+  },
+  {
+    "id": 96,
+    "length_m": 0.14929507922562343,
+    "radius_start_m": 0.011435909555980311,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.011435909555980311,
+    "aspect_ratio_length_over_max_radius": 13.054937038003317,
+    "collider": true
+  },
+  {
+    "id": 97,
+    "length_m": 0.09885108923503183,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 14.242428398250985,
+    "collider": false
+  },
+  {
+    "id": 98,
+    "length_m": 0.09885108923503202,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 14.242428398251013,
+    "collider": false
+  },
+  {
+    "id": 99,
+    "length_m": 0.09885108923503176,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 14.242428398250974,
+    "collider": false
+  },
+  {
+    "id": 100,
+    "length_m": 0.09885108923503202,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 14.242428398251013,
+    "collider": false
+  },
+  {
+    "id": 101,
+    "length_m": 0.1492950792256235,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 15.696985713970443,
+    "collider": false
+  },
+  {
+    "id": 102,
+    "length_m": 0.14929507922562382,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 15.696985713970477,
+    "collider": false
+  },
+  {
+    "id": 103,
+    "length_m": 0.10979726006722189,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.819548645675034,
+    "collider": false
+  },
+  {
+    "id": 104,
+    "length_m": 0.10979726006722153,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.819548645674983,
+    "collider": false
+  },
+  {
+    "id": 105,
+    "length_m": 0.10979726006722207,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.819548645675061,
+    "collider": false
+  },
+  {
+    "id": 106,
+    "length_m": 0.1097972600672217,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.819548645675008,
+    "collider": false
+  },
+  {
+    "id": 107,
+    "length_m": 0.14929507922562366,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 21.510379830277124,
+    "collider": false
+  },
+  {
+    "id": 108,
+    "length_m": 0.1106200980897203,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.938102843807624,
+    "collider": false
+  },
+  {
+    "id": 109,
+    "length_m": 0.11062009808971998,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.938102843807577,
+    "collider": false
+  },
+  {
+    "id": 110,
+    "length_m": 0.11062009808972043,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.938102843807641,
+    "collider": false
+  },
+  {
+    "id": 111,
+    "length_m": 0.11062009808972038,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.938102843807634,
+    "collider": false
+  },
+  {
+    "id": 112,
+    "length_m": 0.1710851297862661,
+    "radius_start_m": 0.04755956898942009,
+    "radius_end_m": 0.04070693088681271,
+    "min_radius_m": 0.04070693088681271,
+    "max_radius_m": 0.04755956898942009,
+    "aspect_ratio_length_over_max_radius": 3.5972809136332797,
+    "collider": true
+  },
+  {
+    "id": 113,
+    "length_m": 0.38667474099314597,
+    "radius_start_m": 0.027087859310282146,
+    "radius_end_m": 0.016808652049763652,
+    "min_radius_m": 0.016808652049763652,
+    "max_radius_m": 0.027087859310282146,
+    "aspect_ratio_length_over_max_radius": 14.274835695354119,
+    "collider": true
+  },
+  {
+    "id": 114,
+    "length_m": 0.21265386893798824,
+    "radius_start_m": 0.015671209921207883,
+    "radius_end_m": 0.011435909555980311,
+    "min_radius_m": 0.011435909555980311,
+    "max_radius_m": 0.015671209921207883,
+    "aspect_ratio_length_over_max_radius": 13.569716059396493,
+    "collider": true
+  },
+  {
+    "id": 115,
+    "length_m": 0.16323576380687446,
+    "radius_start_m": 0.011435909555980311,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.011435909555980311,
+    "aspect_ratio_length_over_max_radius": 14.273964218395879,
+    "collider": true
+  },
+  {
+    "id": 116,
+    "length_m": 0.1242381389052942,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 17.900185130823388,
+    "collider": false
+  },
+  {
+    "id": 117,
+    "length_m": 0.1242381389052942,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 17.900185130823388,
+    "collider": false
+  },
+  {
+    "id": 118,
+    "length_m": 0.12423813890529414,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 17.90018513082338,
+    "collider": false
+  },
+  {
+    "id": 119,
+    "length_m": 0.16323576380687452,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 17.162718729752978,
+    "collider": false
+  },
+  {
+    "id": 120,
+    "length_m": 0.1632357638068746,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 17.162718729752985,
+    "collider": false
+  },
+  {
+    "id": 121,
+    "length_m": 0.14712301314914444,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 21.197429352847667,
+    "collider": false
+  },
+  {
+    "id": 122,
+    "length_m": 0.14712301314914464,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 21.197429352847696,
+    "collider": false
+  },
+  {
+    "id": 123,
+    "length_m": 0.14766304681464754,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 21.2752372037585,
+    "collider": false
+  },
+  {
+    "id": 124,
+    "length_m": 0.1476630468146476,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 21.275237203758508,
+    "collider": false
+  },
+  {
+    "id": 125,
+    "length_m": 0.2126538689379884,
+    "radius_start_m": 0.011435909555980306,
+    "radius_end_m": 0.01143590955598031,
+    "min_radius_m": 0.011435909555980306,
+    "max_radius_m": 0.01143590955598031,
+    "aspect_ratio_length_over_max_radius": 18.595273764366464,
+    "collider": true
+  },
+  {
+    "id": 126,
+    "length_m": 0.2126538689379884,
+    "radius_start_m": 0.01143590955598031,
+    "radius_end_m": 0.011435909555980313,
+    "min_radius_m": 0.01143590955598031,
+    "max_radius_m": 0.011435909555980313,
+    "aspect_ratio_length_over_max_radius": 18.59527376436646,
+    "collider": true
+  },
+  {
+    "id": 127,
+    "length_m": 0.21265386893798835,
+    "radius_start_m": 0.011435909555980313,
+    "radius_end_m": 0.011435909555980317,
+    "min_radius_m": 0.011435909555980313,
+    "max_radius_m": 0.011435909555980317,
+    "aspect_ratio_length_over_max_radius": 18.59527376436645,
+    "collider": true
+  },
+  {
+    "id": 128,
+    "length_m": 0.17511855389087388,
+    "radius_start_m": 0.011435909555980317,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.011435909555980317,
+    "aspect_ratio_length_over_max_radius": 15.313041173825745,
+    "collider": true
+  },
+  {
+    "id": 129,
+    "length_m": 0.12383483895537455,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 17.842077823112373,
+    "collider": false
+  },
+  {
+    "id": 130,
+    "length_m": 0.12383483895537432,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 17.84207782311234,
+    "collider": false
+  },
+  {
+    "id": 131,
+    "length_m": 0.12383483895537446,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 17.842077823112362,
+    "collider": false
+  },
+  {
+    "id": 132,
+    "length_m": 0.08494140385648719,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.238326070404167,
+    "collider": false
+  },
+  {
+    "id": 133,
+    "length_m": 0.08494140385648742,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.2383260704042,
+    "collider": false
+  },
+  {
+    "id": 134,
+    "length_m": 0.08494140385648759,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.238326070404225,
+    "collider": false
+  },
+  {
+    "id": 135,
+    "length_m": 0.08494140385648748,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.23832607040421,
+    "collider": false
+  },
+  {
+    "id": 136,
+    "length_m": 0.17511855389087402,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 25.231016514809845,
+    "collider": false
+  },
+  {
+    "id": 137,
+    "length_m": 0.175118553890874,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 25.231016514809838,
+    "collider": false
+  },
+  {
+    "id": 138,
+    "length_m": 0.12712119374740938,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 18.31557460679999,
+    "collider": false
+  },
+  {
+    "id": 139,
+    "length_m": 0.1271211937474094,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 18.315574606799995,
+    "collider": false
+  },
+  {
+    "id": 140,
+    "length_m": 0.12712119374740935,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 18.315574606799984,
+    "collider": false
+  },
+  {
+    "id": 141,
+    "length_m": 0.35356273880911127,
+    "radius_start_m": 0.01567120992120789,
+    "radius_end_m": 0.015671209921207893,
+    "min_radius_m": 0.01567120992120789,
+    "max_radius_m": 0.015671209921207893,
+    "aspect_ratio_length_over_max_radius": 22.56129173093609,
+    "collider": true
+  },
+  {
+    "id": 142,
+    "length_m": 0.3535627388091114,
+    "radius_start_m": 0.015671209921207893,
+    "radius_end_m": 0.011435909555980315,
+    "min_radius_m": 0.011435909555980315,
+    "max_radius_m": 0.015671209921207893,
+    "aspect_ratio_length_over_max_radius": 22.561291730936098,
+    "collider": true
+  },
+  {
+    "id": 143,
+    "length_m": 0.15675262857881442,
+    "radius_start_m": 0.011435909555980315,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.011435909555980315,
+    "aspect_ratio_length_over_max_radius": 13.707053891209023,
+    "collider": true
+  },
+  {
+    "id": 144,
+    "length_m": 0.07299692234436791,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 10.517369589225575,
+    "collider": false
+  },
+  {
+    "id": 145,
+    "length_m": 0.07299692234436814,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 10.517369589225607,
+    "collider": false
+  },
+  {
+    "id": 146,
+    "length_m": 0.07299692234436833,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 10.517369589225636,
+    "collider": false
+  },
+  {
+    "id": 147,
+    "length_m": 0.07299692234436804,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 10.517369589225593,
+    "collider": false
+  },
+  {
+    "id": 148,
+    "length_m": 0.15675262857881447,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 16.48107750229629,
+    "collider": false
+  },
+  {
+    "id": 149,
+    "length_m": 0.08130764816930616,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.714775894155101,
+    "collider": false
+  },
+  {
+    "id": 150,
+    "length_m": 0.0813076481693062,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.714775894155109,
+    "collider": false
+  },
+  {
+    "id": 151,
+    "length_m": 0.08130764816930637,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.714775894155132,
+    "collider": false
+  },
+  {
+    "id": 152,
+    "length_m": 0.0813076481693063,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.714775894155121,
+    "collider": false
+  },
+  {
+    "id": 153,
+    "length_m": 0.15675262857881447,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 22.58486078452039,
+    "collider": false
+  },
+  {
+    "id": 154,
+    "length_m": 0.16775125757502746,
+    "radius_start_m": 0.011435909555980315,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.011435909555980315,
+    "aspect_ratio_length_over_max_radius": 14.668816393996691,
+    "collider": true
+  },
+  {
+    "id": 155,
+    "length_m": 0.1507866755254936,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 21.725288473817546,
+    "collider": false
+  },
+  {
+    "id": 156,
+    "length_m": 0.15078667552549377,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 21.72528847381757,
+    "collider": false
+  },
+  {
+    "id": 157,
+    "length_m": 0.1677512575750274,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 17.63748080187125,
+    "collider": false
+  },
+  {
+    "id": 158,
+    "length_m": 0.11781961718048369,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.975406893217123,
+    "collider": false
+  },
+  {
+    "id": 159,
+    "length_m": 0.11781961718048371,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.97540689321713,
+    "collider": false
+  },
+  {
+    "id": 160,
+    "length_m": 0.1178196171804837,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.975406893217126,
+    "collider": false
+  },
+  {
+    "id": 161,
+    "length_m": 0.16775125757502743,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 24.169539184826533,
+    "collider": false
+  },
+  {
+    "id": 162,
+    "length_m": 0.15124867743474188,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 21.791853538130383,
+    "collider": false
+  },
+  {
+    "id": 163,
+    "length_m": 0.15124867743474174,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 21.791853538130365,
+    "collider": false
+  },
+  {
+    "id": 164,
+    "length_m": 0.3691893485359497,
+    "radius_start_m": 0.016808652049763652,
+    "radius_end_m": 0.013033499715083404,
+    "min_radius_m": 0.013033499715083404,
+    "max_radius_m": 0.016808652049763652,
+    "aspect_ratio_length_over_max_radius": 21.964244809335614,
+    "collider": true
+  },
+  {
+    "id": 165,
+    "length_m": 0.17761747125070468,
+    "radius_start_m": 0.013033499715083404,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.013033499715083404,
+    "aspect_ratio_length_over_max_radius": 13.6277650004589,
+    "collider": true
+  },
+  {
+    "id": 166,
+    "length_m": 0.12724955168024918,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 18.334068370318082,
+    "collider": false
+  },
+  {
+    "id": 167,
+    "length_m": 0.12724955168024923,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 18.33406837031809,
+    "collider": false
+  },
+  {
+    "id": 168,
+    "length_m": 0.12724955168024932,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 18.3340683703181,
+    "collider": false
+  },
+  {
+    "id": 169,
+    "length_m": 0.15643470414863245,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 22.539054350135473,
+    "collider": false
+  },
+  {
+    "id": 170,
+    "length_m": 0.15643470414863236,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 22.53905435013546,
+    "collider": false
+  },
+  {
+    "id": 171,
+    "length_m": 0.17761747125070476,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 18.674821187913302,
+    "collider": false
+  },
+  {
+    "id": 172,
+    "length_m": 0.10057066766688211,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 14.490184623097164,
+    "collider": false
+  },
+  {
+    "id": 173,
+    "length_m": 0.10057066766688204,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 14.490184623097154,
+    "collider": false
+  },
+  {
+    "id": 174,
+    "length_m": 0.1005706676668821,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 14.490184623097162,
+    "collider": false
+  },
+  {
+    "id": 175,
+    "length_m": 0.17761747125070473,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 25.591059604329207,
+    "collider": false
+  },
+  {
+    "id": 176,
+    "length_m": 0.3691893485359497,
+    "radius_start_m": 0.011435909555980311,
+    "radius_end_m": 0.011435909555980315,
+    "min_radius_m": 0.011435909555980311,
+    "max_radius_m": 0.011435909555980315,
+    "aspect_ratio_length_over_max_radius": 32.28333931190328,
+    "collider": true
+  },
+  {
+    "id": 177,
+    "length_m": 0.17623236705961234,
+    "radius_start_m": 0.011435909555980315,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.011435909555980315,
+    "aspect_ratio_length_over_max_radius": 15.410437289393661,
+    "collider": true
+  },
+  {
+    "id": 178,
+    "length_m": 0.11785280883606564,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.980189134684604,
+    "collider": false
+  },
+  {
+    "id": 179,
+    "length_m": 0.11785280883606544,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.980189134684576,
+    "collider": false
+  },
+  {
+    "id": 180,
+    "length_m": 0.11785280883606551,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.980189134684586,
+    "collider": false
+  },
+  {
+    "id": 181,
+    "length_m": 0.17623236705961243,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 18.529190395440367,
+    "collider": false
+  },
+  {
+    "id": 182,
+    "length_m": 0.10643481892527737,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.33508936881654,
+    "collider": false
+  },
+  {
+    "id": 183,
+    "length_m": 0.1064348189252774,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.335089368816543,
+    "collider": false
+  },
+  {
+    "id": 184,
+    "length_m": 0.10643481892527736,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.335089368816538,
+    "collider": false
+  },
+  {
+    "id": 185,
+    "length_m": 0.17623236705961237,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 25.391494304458348,
+    "collider": false
+  },
+  {
+    "id": 186,
+    "length_m": 0.1314034236810575,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 18.93255671278185,
+    "collider": false
+  },
+  {
+    "id": 187,
+    "length_m": 0.13140342368105748,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 18.932556712781846,
+    "collider": false
+  },
+  {
+    "id": 188,
+    "length_m": 0.1314034236810576,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 18.93255671278186,
+    "collider": false
+  },
+  {
+    "id": 189,
+    "length_m": 0.3866747409931457,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 55.71195375412647,
+    "collider": false
+  },
+  {
+    "id": 190,
+    "length_m": 0.3866747409931458,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 55.71195375412648,
+    "collider": false
+  },
+  {
+    "id": 191,
+    "length_m": 0.14028980642473823,
+    "radius_start_m": 0.04070693088681271,
+    "radius_end_m": 0.037952291313229566,
+    "min_radius_m": 0.037952291313229566,
+    "max_radius_m": 0.04070693088681271,
+    "aspect_ratio_length_over_max_radius": 3.4463371069368947,
+    "collider": true
+  },
+  {
+    "id": 192,
+    "length_m": 0.41871755487530105,
+    "radius_start_m": 0.01680865204976364,
+    "radius_end_m": 0.015671209921207883,
+    "min_radius_m": 0.015671209921207883,
+    "max_radius_m": 0.01680865204976364,
+    "aspect_ratio_length_over_max_radius": 24.910834826947884,
+    "collider": true
+  },
+  {
+    "id": 193,
+    "length_m": 0.18055781417275082,
+    "radius_start_m": 0.015671209921207883,
+    "radius_end_m": 0.015671209921207886,
+    "min_radius_m": 0.015671209921207883,
+    "max_radius_m": 0.015671209921207886,
+    "aspect_ratio_length_over_max_radius": 11.52162564859791,
+    "collider": true
+  },
+  {
+    "id": 194,
+    "length_m": 0.1805578141727509,
+    "radius_start_m": 0.015671209921207886,
+    "radius_end_m": 0.013033499715083401,
+    "min_radius_m": 0.013033499715083401,
+    "max_radius_m": 0.015671209921207886,
+    "aspect_ratio_length_over_max_radius": 11.521625648597915,
+    "collider": true
+  },
+  {
+    "id": 195,
+    "length_m": 0.12451812754196827,
+    "radius_start_m": 0.00951106677078451,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.00951106677078451,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 13.091920238059425,
+    "collider": false
+  },
+  {
+    "id": 196,
+    "length_m": 0.12451812754196817,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 13.091920238059416,
+    "collider": false
+  },
+  {
+    "id": 197,
+    "length_m": 0.12451812754196825,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 13.091920238059423,
+    "collider": false
+  },
+  {
+    "id": 198,
+    "length_m": 0.09177245716180046,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.222541705643533,
+    "collider": false
+  },
+  {
+    "id": 199,
+    "length_m": 0.09177245716180038,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.222541705643522,
+    "collider": false
+  },
+  {
+    "id": 200,
+    "length_m": 0.09177245716180046,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.222541705643533,
+    "collider": false
+  },
+  {
+    "id": 201,
+    "length_m": 0.0917724571618004,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.222541705643524,
+    "collider": false
+  },
+  {
+    "id": 202,
+    "length_m": 0.12451812754196821,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 17.940525790102033,
+    "collider": false
+  },
+  {
+    "id": 203,
+    "length_m": 0.14811046261861083,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 21.3397007074134,
+    "collider": false
+  },
+  {
+    "id": 204,
+    "length_m": 0.14811046261861127,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 21.339700707413463,
+    "collider": false
+  },
+  {
+    "id": 205,
+    "length_m": 0.1805578141727511,
+    "radius_start_m": 0.013033499715083401,
+    "radius_end_m": 0.011435909555980315,
+    "min_radius_m": 0.011435909555980315,
+    "max_radius_m": 0.013033499715083401,
+    "aspect_ratio_length_over_max_radius": 13.853363879219275,
+    "collider": true
+  },
+  {
+    "id": 206,
+    "length_m": 0.12001459969980773,
+    "radius_start_m": 0.011435909555980315,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.011435909555980315,
+    "aspect_ratio_length_over_max_radius": 10.494539075560201,
+    "collider": true
+  },
+  {
+    "id": 207,
+    "length_m": 0.1371949610256528,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 19.766999272641502,
+    "collider": false
+  },
+  {
+    "id": 208,
+    "length_m": 0.13719496102565282,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 19.766999272641506,
+    "collider": false
+  },
+  {
+    "id": 209,
+    "length_m": 0.12001459969980784,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 12.618416271501848,
+    "collider": false
+  },
+  {
+    "id": 210,
+    "length_m": 0.09297781439662484,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.396209130495905,
+    "collider": false
+  },
+  {
+    "id": 211,
+    "length_m": 0.09297781439662481,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.396209130495901,
+    "collider": false
+  },
+  {
+    "id": 212,
+    "length_m": 0.09297781439662495,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.39620913049592,
+    "collider": false
+  },
+  {
+    "id": 213,
+    "length_m": 0.12001459969980796,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 17.291659163261002,
+    "collider": false
+  },
+  {
+    "id": 214,
+    "length_m": 0.12001459969980804,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 17.291659163261013,
+    "collider": false
+  },
+  {
+    "id": 215,
+    "length_m": 0.1805578141727509,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 26.01470312568664,
+    "collider": false
+  },
+  {
+    "id": 216,
+    "length_m": 0.418717554875301,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 60.32867053415106,
+    "collider": false
+  },
+  {
+    "id": 217,
+    "length_m": 0.41871755487530105,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 60.328670534151065,
+    "collider": false
+  },
+  {
+    "id": 218,
+    "length_m": 0.11503764126828521,
+    "radius_start_m": 0.037952291313229566,
+    "radius_end_m": 0.034476581317269245,
+    "min_radius_m": 0.034476581317269245,
+    "max_radius_m": 0.037952291313229566,
+    "aspect_ratio_length_over_max_radius": 3.0311118851521073,
+    "collider": true
+  },
+  {
+    "id": 219,
+    "length_m": 0.2936126893651554,
+    "radius_start_m": 0.017860469168913987,
+    "radius_end_m": 0.016808652049763652,
+    "min_radius_m": 0.016808652049763652,
+    "max_radius_m": 0.017860469168913987,
+    "aspect_ratio_length_over_max_radius": 16.439248408781225,
+    "collider": true
+  },
+  {
+    "id": 220,
+    "length_m": 0.3988034400628351,
+    "radius_start_m": 0.016808652049763652,
+    "radius_end_m": 0.016808652049763655,
+    "min_radius_m": 0.016808652049763652,
+    "max_radius_m": 0.016808652049763655,
+    "aspect_ratio_length_over_max_radius": 23.72608100174473,
+    "collider": true
+  },
+  {
+    "id": 221,
+    "length_m": 0.398803440062835,
+    "radius_start_m": 0.016808652049763655,
+    "radius_end_m": 0.013033499715083404,
+    "min_radius_m": 0.013033499715083404,
+    "max_radius_m": 0.016808652049763655,
+    "aspect_ratio_length_over_max_radius": 23.726081001744728,
+    "collider": true
+  },
+  {
+    "id": 222,
+    "length_m": 0.11848468268300714,
+    "radius_start_m": 0.013033499715083404,
+    "radius_end_m": 0.011435909555980317,
+    "min_radius_m": 0.011435909555980317,
+    "max_radius_m": 0.013033499715083404,
+    "aspect_ratio_length_over_max_radius": 9.090780317882482,
+    "collider": true
+  },
+  {
+    "id": 223,
+    "length_m": 0.15489536055667993,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 22.31726629440082,
+    "collider": false
+  },
+  {
+    "id": 224,
+    "length_m": 0.15489536055668013,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 22.31726629440085,
+    "collider": false
+  },
+  {
+    "id": 225,
+    "length_m": 0.11848468268300733,
+    "radius_start_m": 0.011435909555980317,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.011435909555980317,
+    "aspect_ratio_length_over_max_radius": 10.360757236056202,
+    "collider": true
+  },
+  {
+    "id": 226,
+    "length_m": 0.09489668085963067,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.672678701207326,
+    "collider": false
+  },
+  {
+    "id": 227,
+    "length_m": 0.09489668085963086,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.672678701207355,
+    "collider": false
+  },
+  {
+    "id": 228,
+    "length_m": 0.09489668085963092,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.672678701207362,
+    "collider": false
+  },
+  {
+    "id": 229,
+    "length_m": 0.0852533981005374,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.283278085763214,
+    "collider": false
+  },
+  {
+    "id": 230,
+    "length_m": 0.0852533981005374,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.283278085763214,
+    "collider": false
+  },
+  {
+    "id": 231,
+    "length_m": 0.08525339810053738,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.283278085763211,
+    "collider": false
+  },
+  {
+    "id": 232,
+    "length_m": 0.08525339810053742,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.283278085763216,
+    "collider": false
+  },
+  {
+    "id": 233,
+    "length_m": 0.11848468268300716,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 17.071229284989826,
+    "collider": false
+  },
+  {
+    "id": 234,
+    "length_m": 0.11848468268300724,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 17.071229284989837,
+    "collider": false
+  },
+  {
+    "id": 235,
+    "length_m": 0.24333698443078106,
+    "radius_start_m": 0.011435909555980317,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.011435909555980317,
+    "aspect_ratio_length_over_max_radius": 21.27832362083783,
+    "collider": true
+  },
+  {
+    "id": 236,
+    "length_m": 0.08938418596983837,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.878440475092082,
+    "collider": false
+  },
+  {
+    "id": 237,
+    "length_m": 0.08938418596983846,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.878440475092097,
+    "collider": false
+  },
+  {
+    "id": 238,
+    "length_m": 0.08938418596983838,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.878440475092084,
+    "collider": false
+  },
+  {
+    "id": 239,
+    "length_m": 0.08938418596983846,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.878440475092097,
+    "collider": false
+  },
+  {
+    "id": 240,
+    "length_m": 0.09401272537779619,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.545318722124694,
+    "collider": false
+  },
+  {
+    "id": 241,
+    "length_m": 0.09401272537779623,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.5453187221247,
+    "collider": false
+  },
+  {
+    "id": 242,
+    "length_m": 0.09401272537779613,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.545318722124685,
+    "collider": false
+  },
+  {
+    "id": 243,
+    "length_m": 0.24333698443078117,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 35.05990277114218,
+    "collider": false
+  },
+  {
+    "id": 244,
+    "length_m": 0.29361268936515517,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 42.30360775447235,
+    "collider": false
+  },
+  {
+    "id": 245,
+    "length_m": 0.2936126893651552,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 42.30360775447236,
+    "collider": false
+  },
+  {
+    "id": 246,
+    "length_m": 0.2936126893651553,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 42.30360775447237,
+    "collider": false
+  },
+  {
+    "id": 247,
+    "length_m": 0.09433086583999414,
+    "radius_start_m": 0.034476581317269245,
+    "radius_end_m": 0.025821164577347153,
+    "min_radius_m": 0.025821164577347153,
+    "max_radius_m": 0.034476581317269245,
+    "aspect_ratio_length_over_max_radius": 2.736085256595439,
+    "collider": true
+  },
+  {
+    "id": 248,
+    "length_m": 0.6107207870062416,
+    "radius_start_m": 0.025821164577347153,
+    "radius_end_m": 0.01680865204976365,
+    "min_radius_m": 0.01680865204976365,
+    "max_radius_m": 0.025821164577347153,
+    "aspect_ratio_length_over_max_radius": 23.651945874742825,
+    "collider": true
+  },
+  {
+    "id": 249,
+    "length_m": 0.21876551999075136,
+    "radius_start_m": 0.01680865204976364,
+    "radius_end_m": 0.013033499715083392,
+    "min_radius_m": 0.013033499715083392,
+    "max_radius_m": 0.01680865204976364,
+    "aspect_ratio_length_over_max_radius": 13.015054350763814,
+    "collider": true
+  },
+  {
+    "id": 250,
+    "length_m": 0.15307652663115384,
+    "radius_start_m": 0.011435909555980311,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.011435909555980311,
+    "aspect_ratio_length_over_max_radius": 13.385601370999282,
+    "collider": true
+  },
+  {
+    "id": 251,
+    "length_m": 0.1192535506007926,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 17.182007490384557,
+    "collider": false
+  },
+  {
+    "id": 252,
+    "length_m": 0.11925355060079242,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 17.18200749038453,
+    "collider": false
+  },
+  {
+    "id": 253,
+    "length_m": 0.11925355060079236,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 17.182007490384525,
+    "collider": false
+  },
+  {
+    "id": 254,
+    "length_m": 0.1530765266311538,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 16.094569654517038,
+    "collider": false
+  },
+  {
+    "id": 255,
+    "length_m": 0.15307652663115387,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 16.09456965451705,
+    "collider": false
+  },
+  {
+    "id": 256,
+    "length_m": 0.2198163799180643,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 31.671062766967175,
+    "collider": false
+  },
+  {
+    "id": 257,
+    "length_m": 0.21981637991806446,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 31.6710627669672,
+    "collider": false
+  },
+  {
+    "id": 258,
+    "length_m": 0.15307652663115376,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 22.055209374714032,
+    "collider": false
+  },
+  {
+    "id": 259,
+    "length_m": 0.21876551999075125,
+    "radius_start_m": 0.013033499715083392,
+    "radius_end_m": 0.013033499715083394,
+    "min_radius_m": 0.013033499715083392,
+    "max_radius_m": 0.013033499715083394,
+    "aspect_ratio_length_over_max_radius": 16.784863986882858,
+    "collider": true
+  },
+  {
+    "id": 260,
+    "length_m": 0.2187655199907514,
+    "radius_start_m": 0.013033499715083394,
+    "radius_end_m": 0.013033499715083397,
+    "min_radius_m": 0.013033499715083394,
+    "max_radius_m": 0.013033499715083397,
+    "aspect_ratio_length_over_max_radius": 16.784863986882865,
+    "collider": true
+  },
+  {
+    "id": 261,
+    "length_m": 0.21876551999075136,
+    "radius_start_m": 0.013033499715083397,
+    "radius_end_m": 0.013033499715083401,
+    "min_radius_m": 0.013033499715083397,
+    "max_radius_m": 0.013033499715083401,
+    "aspect_ratio_length_over_max_radius": 16.784863986882858,
+    "collider": true
+  },
+  {
+    "id": 262,
+    "length_m": 0.13531803411577503,
+    "radius_start_m": 0.013033499715083401,
+    "radius_end_m": 0.013033499715083404,
+    "min_radius_m": 0.013033499715083401,
+    "max_radius_m": 0.013033499715083404,
+    "aspect_ratio_length_over_max_radius": 10.382325321200891,
+    "collider": true
+  },
+  {
+    "id": 263,
+    "length_m": 0.13531803411577523,
+    "radius_start_m": 0.013033499715083404,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.013033499715083404,
+    "aspect_ratio_length_over_max_radius": 10.382325321200906,
+    "collider": true
+  },
+  {
+    "id": 264,
+    "length_m": 0.0923812937122731,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.310262650788887,
+    "collider": false
+  },
+  {
+    "id": 265,
+    "length_m": 0.09238129371227294,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.310262650788863,
+    "collider": false
+  },
+  {
+    "id": 266,
+    "length_m": 0.09238129371227313,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.310262650788891,
+    "collider": false
+  },
+  {
+    "id": 267,
+    "length_m": 0.09238129371227312,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.31026265078889,
+    "collider": false
+  },
+  {
+    "id": 268,
+    "length_m": 0.1853844149101588,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 26.7101179758562,
+    "collider": false
+  },
+  {
+    "id": 269,
+    "length_m": 0.18538441491015903,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 26.71011797585623,
+    "collider": false
+  },
+  {
+    "id": 270,
+    "length_m": 0.1353180341157752,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 14.227429727592334,
+    "collider": false
+  },
+  {
+    "id": 271,
+    "length_m": 0.1778800986021255,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 25.62889885604589,
+    "collider": false
+  },
+  {
+    "id": 272,
+    "length_m": 0.17788009860212525,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 25.628898856045854,
+    "collider": false
+  },
+  {
+    "id": 273,
+    "length_m": 0.1353180341157751,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 19.49657233724249,
+    "collider": false
+  },
+  {
+    "id": 274,
+    "length_m": 0.2709247929322877,
+    "radius_start_m": 0.011435909555980311,
+    "radius_end_m": 0.011435909555980315,
+    "min_radius_m": 0.011435909555980311,
+    "max_radius_m": 0.011435909555980315,
+    "aspect_ratio_length_over_max_radius": 23.690707906185725,
+    "collider": true
+  },
+  {
+    "id": 275,
+    "length_m": 0.2709247929322879,
+    "radius_start_m": 0.011435909555980315,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.011435909555980315,
+    "aspect_ratio_length_over_max_radius": 23.69070790618574,
+    "collider": true
+  },
+  {
+    "id": 276,
+    "length_m": 0.14209619411159313,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 14.940090058885417,
+    "collider": false
+  },
+  {
+    "id": 277,
+    "length_m": 0.0919205097417741,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.243873066640854,
+    "collider": false
+  },
+  {
+    "id": 278,
+    "length_m": 0.09192050974177407,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.24387306664085,
+    "collider": false
+  },
+  {
+    "id": 279,
+    "length_m": 0.09192050974177399,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.243873066640838,
+    "collider": false
+  },
+  {
+    "id": 280,
+    "length_m": 0.09192050974177408,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.243873066640852,
+    "collider": false
+  },
+  {
+    "id": 281,
+    "length_m": 0.14209619411159322,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 20.473167124000966,
+    "collider": false
+  },
+  {
+    "id": 282,
+    "length_m": 0.1420961941115934,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 20.473167124000994,
+    "collider": false
+  },
+  {
+    "id": 283,
+    "length_m": 0.14209619411159338,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 20.47316712400099,
+    "collider": false
+  },
+  {
+    "id": 284,
+    "length_m": 0.16677935147145512,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 24.029507312673463,
+    "collider": false
+  },
+  {
+    "id": 285,
+    "length_m": 0.16677935147145523,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 24.02950731267348,
+    "collider": false
+  },
+  {
+    "id": 286,
+    "length_m": 0.27092479293228794,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 39.03474402264479,
+    "collider": false
+  },
+  {
+    "id": 287,
+    "length_m": 0.1783438410891387,
+    "radius_start_m": 0.01680865204976365,
+    "radius_end_m": 0.016808652049763652,
+    "min_radius_m": 0.01680865204976365,
+    "max_radius_m": 0.016808652049763652,
+    "aspect_ratio_length_over_max_radius": 10.610240521437078,
+    "collider": true
+  },
+  {
+    "id": 288,
+    "length_m": 0.17834384108913853,
+    "radius_start_m": 0.016808652049763652,
+    "radius_end_m": 0.011435909555980317,
+    "min_radius_m": 0.011435909555980317,
+    "max_radius_m": 0.016808652049763652,
+    "aspect_ratio_length_over_max_radius": 10.610240521437069,
+    "collider": true
+  },
+  {
+    "id": 289,
+    "length_m": 0.1088900550551027,
+    "radius_start_m": 0.011435909555980313,
+    "radius_end_m": 0.011435909555980317,
+    "min_radius_m": 0.011435909555980313,
+    "max_radius_m": 0.011435909555980317,
+    "aspect_ratio_length_over_max_radius": 9.521766023250816,
+    "collider": true
+  },
+  {
+    "id": 290,
+    "length_m": 0.10889005505510273,
+    "radius_start_m": 0.011435909555980317,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.011435909555980317,
+    "aspect_ratio_length_over_max_radius": 9.521766023250818,
+    "collider": true
+  },
+  {
+    "id": 291,
+    "length_m": 0.0800975604820662,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.54042690746723,
+    "collider": false
+  },
+  {
+    "id": 292,
+    "length_m": 0.08009756048206608,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.54042690746721,
+    "collider": false
+  },
+  {
+    "id": 293,
+    "length_m": 0.08009756048206614,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.54042690746722,
+    "collider": false
+  },
+  {
+    "id": 294,
+    "length_m": 0.08009756048206627,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.54042690746724,
+    "collider": false
+  },
+  {
+    "id": 295,
+    "length_m": 0.08022343515253275,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.55856288346048,
+    "collider": false
+  },
+  {
+    "id": 296,
+    "length_m": 0.08022343515253294,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.558562883460507,
+    "collider": false
+  },
+  {
+    "id": 297,
+    "length_m": 0.08022343515253282,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.558562883460489,
+    "collider": false
+  },
+  {
+    "id": 298,
+    "length_m": 0.08022343515253288,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.5585628834605,
+    "collider": false
+  },
+  {
+    "id": 299,
+    "length_m": 0.10889005505510267,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.688838882862797,
+    "collider": false
+  },
+  {
+    "id": 300,
+    "length_m": 0.10889005505510276,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.68883888286281,
+    "collider": false
+  },
+  {
+    "id": 301,
+    "length_m": 0.15463066884683313,
+    "radius_start_m": 0.011435909555980317,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.011435909555980317,
+    "aspect_ratio_length_over_max_radius": 13.52150155524536,
+    "collider": true
+  },
+  {
+    "id": 302,
+    "length_m": 0.08798957267249898,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.67750510670804,
+    "collider": false
+  },
+  {
+    "id": 303,
+    "length_m": 0.08798957267249904,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.67750510670805,
+    "collider": false
+  },
+  {
+    "id": 304,
+    "length_m": 0.0879895726724985,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.677505106707972,
+    "collider": false
+  },
+  {
+    "id": 305,
+    "length_m": 0.0879895726724992,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.677505106708072,
+    "collider": false
+  },
+  {
+    "id": 306,
+    "length_m": 0.14254334068969057,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 20.537591837692617,
+    "collider": false
+  },
+  {
+    "id": 307,
+    "length_m": 0.14254334068969052,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 20.53759183769261,
+    "collider": false
+  },
+  {
+    "id": 308,
+    "length_m": 0.15463066884683327,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 22.279129610685192,
+    "collider": false
+  },
+  {
+    "id": 309,
+    "length_m": 0.15463066884683327,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 22.279129610685192,
+    "collider": false
+  },
+  {
+    "id": 310,
+    "length_m": 0.1366099798468098,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 19.68271540062279,
+    "collider": false
+  },
+  {
+    "id": 311,
+    "length_m": 0.1366099798468098,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 19.68271540062279,
+    "collider": false
+  },
+  {
+    "id": 312,
+    "length_m": 0.17834384108913837,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 25.695714702159673,
+    "collider": false
+  },
+  {
+    "id": 313,
+    "length_m": 0.17834384108913828,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 25.69571470215966,
+    "collider": false
+  },
+  {
+    "id": 314,
+    "length_m": 0.6107207870062414,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 87.992425248637,
+    "collider": false
+  },
+  {
+    "id": 315,
+    "length_m": 0.07735130998879523,
+    "radius_start_m": 0.024475111513184673,
+    "radius_end_m": 0.02376754639270144,
+    "min_radius_m": 0.02376754639270144,
+    "max_radius_m": 0.024475111513184673,
+    "aspect_ratio_length_over_max_radius": 3.1604068462415915,
+    "collider": true
+  },
+  {
+    "id": 316,
+    "length_m": 0.3553806646868191,
+    "radius_start_m": 0.02376754639270144,
+    "radius_end_m": 0.019767095884427356,
+    "min_radius_m": 0.019767095884427356,
+    "max_radius_m": 0.02376754639270144,
+    "aspect_ratio_length_over_max_radius": 14.952349679475105,
+    "collider": true
+  },
+  {
+    "id": 317,
+    "length_m": 0.25746423821678344,
+    "radius_start_m": 0.01442484159520967,
+    "radius_end_m": 0.011435909555980317,
+    "min_radius_m": 0.011435909555980317,
+    "max_radius_m": 0.01442484159520967,
+    "aspect_ratio_length_over_max_radius": 17.848670054185167,
+    "collider": true
+  },
+  {
+    "id": 318,
+    "length_m": 0.2295534180232504,
+    "radius_start_m": 0.011435909555980317,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.011435909555980317,
+    "aspect_ratio_length_over_max_radius": 20.073035459012292,
+    "collider": true
+  },
+  {
+    "id": 319,
+    "length_m": 0.10256944158944747,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 14.778167231045403,
+    "collider": false
+  },
+  {
+    "id": 320,
+    "length_m": 0.10256944158944753,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 14.77816723104541,
+    "collider": false
+  },
+  {
+    "id": 321,
+    "length_m": 0.1025694415894474,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 14.778167231045392,
+    "collider": false
+  },
+  {
+    "id": 322,
+    "length_m": 0.08760311341554897,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.6218241998152,
+    "collider": false
+  },
+  {
+    "id": 323,
+    "length_m": 0.08760311341554895,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.621824199815196,
+    "collider": false
+  },
+  {
+    "id": 324,
+    "length_m": 0.08760311341554895,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.621824199815196,
+    "collider": false
+  },
+  {
+    "id": 325,
+    "length_m": 0.2295534180232502,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 33.07397161802114,
+    "collider": false
+  },
+  {
+    "id": 326,
+    "length_m": 0.25746423821678344,
+    "radius_start_m": 0.009511066770784506,
+    "radius_end_m": 0.00951106677078451,
+    "min_radius_m": 0.009511066770784506,
+    "max_radius_m": 0.00951106677078451,
+    "aspect_ratio_length_over_max_radius": 27.06996432909563,
+    "collider": false
+  },
+  {
+    "id": 327,
+    "length_m": 0.25746423821678344,
+    "radius_start_m": 0.00951106677078451,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.00951106677078451,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 27.06996432909562,
+    "collider": false
+  },
+  {
+    "id": 328,
+    "length_m": 0.22652221411351758,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 23.81669896476114,
+    "collider": false
+  },
+  {
+    "id": 329,
+    "length_m": 0.22652221411351758,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 23.81669896476114,
+    "collider": false
+  },
+  {
+    "id": 330,
+    "length_m": 0.11291421595906495,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.26863849843863,
+    "collider": false
+  },
+  {
+    "id": 331,
+    "length_m": 0.11291421595906458,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.268638498438577,
+    "collider": false
+  },
+  {
+    "id": 332,
+    "length_m": 0.11291421595906478,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.268638498438605,
+    "collider": false
+  },
+  {
+    "id": 333,
+    "length_m": 0.11241117542415696,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.196160604110016,
+    "collider": false
+  },
+  {
+    "id": 334,
+    "length_m": 0.11241117542415718,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.196160604110048,
+    "collider": false
+  },
+  {
+    "id": 335,
+    "length_m": 0.112411175424157,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.196160604110023,
+    "collider": false
+  },
+  {
+    "id": 336,
+    "length_m": 0.35538066468681906,
+    "radius_start_m": 0.019767095884427356,
+    "radius_end_m": 0.019767095884427363,
+    "min_radius_m": 0.019767095884427356,
+    "max_radius_m": 0.019767095884427363,
+    "aspect_ratio_length_over_max_radius": 17.978395347734924,
+    "collider": true
+  },
+  {
+    "id": 337,
+    "length_m": 0.3553806646868191,
+    "radius_start_m": 0.019767095884427363,
+    "radius_end_m": 0.016808652049763645,
+    "min_radius_m": 0.016808652049763645,
+    "max_radius_m": 0.019767095884427363,
+    "aspect_ratio_length_over_max_radius": 17.978395347734928,
+    "collider": true
+  },
+  {
+    "id": 338,
+    "length_m": 0.256597032443073,
+    "radius_start_m": 0.011435909555980308,
+    "radius_end_m": 0.011435909555980311,
+    "min_radius_m": 0.011435909555980308,
+    "max_radius_m": 0.011435909555980311,
+    "aspect_ratio_length_over_max_radius": 22.43783331679882,
+    "collider": true
+  },
+  {
+    "id": 339,
+    "length_m": 0.25659703244307325,
+    "radius_start_m": 0.011435909555980311,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.011435909555980311,
+    "aspect_ratio_length_over_max_radius": 22.437833316798837,
+    "collider": true
+  },
+  {
+    "id": 340,
+    "length_m": 0.12525745290806342,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 13.169653407630495,
+    "collider": false
+  },
+  {
+    "id": 341,
+    "length_m": 0.12525745290806334,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 13.169653407630486,
+    "collider": false
+  },
+  {
+    "id": 342,
+    "length_m": 0.0840263489716014,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.106485300825302,
+    "collider": false
+  },
+  {
+    "id": 343,
+    "length_m": 0.08402634897160144,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.106485300825309,
+    "collider": false
+  },
+  {
+    "id": 344,
+    "length_m": 0.08402634897160156,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.106485300825327,
+    "collider": false
+  },
+  {
+    "id": 345,
+    "length_m": 0.08402634897160129,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.106485300825286,
+    "collider": false
+  },
+  {
+    "id": 346,
+    "length_m": 0.12525745290806348,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 18.047047515569183,
+    "collider": false
+  },
+  {
+    "id": 347,
+    "length_m": 0.12525745290806345,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 18.047047515569176,
+    "collider": false
+  },
+  {
+    "id": 348,
+    "length_m": 0.08270743064244424,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.916456035477514,
+    "collider": false
+  },
+  {
+    "id": 349,
+    "length_m": 0.08270743064244425,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.916456035477516,
+    "collider": false
+  },
+  {
+    "id": 350,
+    "length_m": 0.08270743064244451,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.916456035477555,
+    "collider": false
+  },
+  {
+    "id": 351,
+    "length_m": 0.08270743064244428,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 11.916456035477522,
+    "collider": false
+  },
+  {
+    "id": 352,
+    "length_m": 0.25659703244307314,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 36.970405587387425,
+    "collider": false
+  },
+  {
+    "id": 353,
+    "length_m": 0.22619385417185586,
+    "radius_start_m": 0.016808652049763645,
+    "radius_end_m": 0.01680865204976365,
+    "min_radius_m": 0.016808652049763645,
+    "max_radius_m": 0.01680865204976365,
+    "aspect_ratio_length_over_max_radius": 13.456989501727262,
+    "collider": true
+  },
+  {
+    "id": 354,
+    "length_m": 0.22619385417185592,
+    "radius_start_m": 0.01680865204976365,
+    "radius_end_m": 0.013033499715083404,
+    "min_radius_m": 0.013033499715083404,
+    "max_radius_m": 0.01680865204976365,
+    "aspect_ratio_length_over_max_radius": 13.456989501727266,
+    "collider": true
+  },
+  {
+    "id": 355,
+    "length_m": 0.16615810467170683,
+    "radius_start_m": 0.013033499715083404,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.013033499715083404,
+    "aspect_ratio_length_over_max_radius": 12.748540937121856,
+    "collider": true
+  },
+  {
+    "id": 356,
+    "length_m": 0.10557390671431331,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.21104945568334,
+    "collider": false
+  },
+  {
+    "id": 357,
+    "length_m": 0.10557390671431302,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.211049455683298,
+    "collider": false
+  },
+  {
+    "id": 358,
+    "length_m": 0.10557390671431309,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 15.211049455683309,
+    "collider": false
+  },
+  {
+    "id": 359,
+    "length_m": 0.17556884306780143,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 25.295894012979314,
+    "collider": false
+  },
+  {
+    "id": 360,
+    "length_m": 0.17556884306780132,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 25.2958940129793,
+    "collider": false
+  },
+  {
+    "id": 361,
+    "length_m": 0.16615810467170677,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 17.469975626929738,
+    "collider": false
+  },
+  {
+    "id": 362,
+    "length_m": 0.0860737841434305,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.401479003580604,
+    "collider": false
+  },
+  {
+    "id": 363,
+    "length_m": 0.08607378414343046,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.401479003580597,
+    "collider": false
+  },
+  {
+    "id": 364,
+    "length_m": 0.08607378414343063,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.401479003580622,
+    "collider": false
+  },
+  {
+    "id": 365,
+    "length_m": 0.08607378414343053,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 12.401479003580608,
+    "collider": false
+  },
+  {
+    "id": 366,
+    "length_m": 0.16615810467170666,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 23.9399983033997,
+    "collider": false
+  },
+  {
+    "id": 367,
+    "length_m": 0.2261938541718556,
+    "radius_start_m": 0.011435909555980308,
+    "radius_end_m": 0.011435909555980311,
+    "min_radius_m": 0.011435909555980308,
+    "max_radius_m": 0.011435909555980311,
+    "aspect_ratio_length_over_max_radius": 19.779262249723676,
+    "collider": true
+  },
+  {
+    "id": 368,
+    "length_m": 0.11106819216853508,
+    "radius_start_m": 0.011435909555980311,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.011435909555980311,
+    "aspect_ratio_length_over_max_radius": 9.712230725928828,
+    "collider": true
+  },
+  {
+    "id": 369,
+    "length_m": 0.09031188050637028,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.012102361008074,
+    "collider": false
+  },
+  {
+    "id": 370,
+    "length_m": 0.0903118805063704,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.012102361008093,
+    "collider": false
+  },
+  {
+    "id": 371,
+    "length_m": 0.0903118805063704,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.012102361008093,
+    "collider": false
+  },
+  {
+    "id": 372,
+    "length_m": 0.11106819216853528,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.009511066770784513,
+    "min_radius_m": 0.009511066770784513,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 11.677784926261632,
+    "collider": false
+  },
+  {
+    "id": 373,
+    "length_m": 0.11106819216853488,
+    "radius_start_m": 0.009511066770784513,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.009511066770784513,
+    "aspect_ratio_length_over_max_radius": 11.67778492626159,
+    "collider": false
+  },
+  {
+    "id": 374,
+    "length_m": 0.09557094041211359,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.769825768299748,
+    "collider": false
+  },
+  {
+    "id": 375,
+    "length_m": 0.09557094041211367,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.006940606367883939,
+    "min_radius_m": 0.006940606367883939,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.76982576829976,
+    "collider": false
+  },
+  {
+    "id": 376,
+    "length_m": 0.09557094041211331,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 13.76982576829971,
+    "collider": false
+  },
+  {
+    "id": 377,
+    "length_m": 0.11106819216853535,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 16.002664073052447,
+    "collider": false
+  },
+  {
+    "id": 378,
+    "length_m": 0.06342807419081183,
+    "radius_start_m": 0.006940606367883939,
+    "radius_end_m": 0.0048584244575187565,
+    "min_radius_m": 0.0048584244575187565,
+    "max_radius_m": 0.006940606367883939,
+    "aspect_ratio_length_over_max_radius": 9.138693484233693,
+    "collider": false
+  }
+]

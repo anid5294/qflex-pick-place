@@ -1,0 +1,1 @@
+{"episode": 0, "transitions": 4, "updates": 0, "case_id": "qf_train_seed7_fruit3_expand2_1", "scenario_id": "qf_train_seed7_fruit3_expand2_1__r01", "success": false, "physical_failure": true, "deadline": false, "administrative_cutoff": false, "controls": 4, "return_sum": -10.00251379278764, "target_id": "3", "stop_reason": "unsafe_collision_before_contact_mapping"}

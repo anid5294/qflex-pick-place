@@ -1,0 +1,7 @@
+{
+  "status": "infrastructure_or_integrity_fault",
+  "error_type": "AttributeError",
+  "error": "'NoneType' object has no attribute 'evidence'",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/vlakbnn/anikad/qflex_case_admission_20261205/verification_terminal_v2_20261207/scripts/train_qflex_full_task.py\", line 245, in execute\n    result = collect_episode(handle, learner, review, asset,\n  File \"/home/vlakbnn/anikad/qflex_case_admission_20261205/verification_terminal_v2_20261207/harvest_rl/harvest_rl/training/qflex_full_task.py\", line 243, in collect_episode\n    current = reward_state(adapter)\n  File \"/home/vlakbnn/anikad/qflex_case_admission_20261205/verification_terminal_v2_20261207/harvest_rl/harvest_rl/training/qflex_full_task.py\", line 46, in reward_state\n    evidence = adapter.last_decision.evidence\nAttributeError: 'NoneType' object has no attribute 'evidence'\n",
+  "automatic_retry": false
+}

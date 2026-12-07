@@ -1,0 +1,38 @@
+{
+  "schema": "qflex_pick_place_comparison_v1",
+  "mode": "cold",
+  "manifest_sha256": "80a4396d9555594854385546bf14951e6b26e98dd1d71f21c825209340064024",
+  "task_sha256": "42a25dd4c3ef570336a97587bbbf20aef187ca88e966a539cf47ceb1dbe7c007",
+  "reward_sha256": "ecc6f039b7421e76181e51b3dc15d41f04b6288e317f8d7349c6c5ed5f6d12c2",
+  "selection_policy": "validation_best",
+  "observation_contract": "qflex_full_pick_place_86_v1",
+  "action_dim": 14,
+  "qflex_config_sha256": "0f312f0f2474043329b2ac5bc59cbae168345a26c18bbd30e4b1d54f61b888aa",
+  "runner_sha256": "180115bee8f2be29d49ff448fe4aade0c91eff9d35dec954d6997dc0de966e37",
+  "transition_budget": 32,
+  "update_interval": 32,
+  "episode_limit_controls": 900,
+  "wall_seconds": 180,
+  "checkpoint_every": 32,
+  "failure_policy": "task_failures_within_budget_v1",
+  "episode_budget": 1,
+  "schedule_seed": 0,
+  "training_case_ids": [
+    "qf_train_seed7_fruit3_expand2_1"
+  ],
+  "validation_case_ids": [
+    "qf_val_seed67_fruit29_v1",
+    "qf_val_seed109_fruit36_v1",
+    "qf_val_seed109_fruit35_v1"
+  ],
+  "test_case_ids": [
+    "qf_test_seed53_fruit15_v1",
+    "qf_test_seed83_fruit13_v1",
+    "qf_test_seed127_fruit12_v1"
+  ],
+  "reward_contract": "qflex_full_pick_place_reward_v2",
+  "reset_variation_sha256": "a5ae497767904220c4c801e38481745d5161ef7325f9615e86da81c190c6af84",
+  "training_scenario_ids": [
+    "qf_train_seed7_fruit3_expand2_1__r01"
+  ]
+}

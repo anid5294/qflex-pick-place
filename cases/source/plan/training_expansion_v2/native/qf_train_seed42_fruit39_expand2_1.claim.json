@@ -1,0 +1,8 @@
+{
+  "status": "setup_complete_not_admitted",
+  "case_id": "qf_train_seed42_fruit39_expand2_1",
+  "exit_code": 0,
+  "wall_limit": false,
+  "elapsed_seconds": 32.628635035827756,
+  "automatic_retry": false
+}

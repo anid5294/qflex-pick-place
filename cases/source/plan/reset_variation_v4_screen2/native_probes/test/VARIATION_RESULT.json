@@ -1,0 +1,12 @@
+{
+  "status": "reset_variation_probe_passed",
+  "case_id": "qf_test_seed53_fruit15_v1",
+  "split": "test",
+  "scenario_id": "qf_test_seed53_fruit15_v1__r08",
+  "scenario_sha256": "de4feee3d33bd6d91699e9c81ed4572c1ed0e1ad1a6ba994cb60f9272e60db47",
+  "measured_parameters_path": "/home/vlakbnn/anikad/qflex_case_admission_20261205/plan/reset_variation_v4_screen2/native_probes/test/episode0000/reset_parameters.json",
+  "measured_parameters_sha256": "10b8445218be8e87f56f92b6330129e5b462e632dbaf0a749ccb6f9cb7979271",
+  "setup_result_path": "/home/vlakbnn/anikad/qflex_case_admission_20261205/plan/reset_variation_v4_screen2/native_probes/test/RESULT.json",
+  "setup_result_sha256": "1f62d23a60ba8482b37eaa9b0d3856d652c6b3dc27f4acba45bfc305d9650ec7",
+  "reused_existing_passed_setup": false
+}

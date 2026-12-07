@@ -1,0 +1,2445 @@
+{
+  "camera_joint_filters": true,
+  "contact_review": {
+    "scope": "runtime_test_unvalidated",
+    "raw_reader_contract": "mounted_native_window_v1",
+    "report_impulse_frame": "world",
+    "report_impulse_on_actor0_sign": 1,
+    "calibration_reference": "6ee6f2fe6960faef8b053342e6a680259c7f7a5ab85619e58ddbdb0d9ba66f80",
+    "convention_status": "proposed sign; requires positive independent force-direction check in this episode; never flip to pass"
+  },
+  "mount": {
+    "enabled": true,
+    "robot_prim_path": "/World/envs/env_0/Robot",
+    "parent_link_path": "/World/envs/env_0/Robot/pelvis",
+    "basket_prim_path": "/World/envs/env_0/MountedBasket",
+    "joint_path": "/World/envs/env_0/MountedBasketJoint",
+    "mount_position_m": [
+      0.35,
+      0.0,
+      -0.22
+    ],
+    "mount_orientation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "inner_size_m": [
+      0.36,
+      0.32,
+      0.15
+    ],
+    "wall_thickness_m": 0.01,
+    "dry_mass_kg": 0.5
+  },
+  "payload_limit_kg": 0.48,
+  "capacity": {
+    "schema": "mounted_inventory_capacity_v1",
+    "target_ids": [
+      "34"
+    ],
+    "feasible_count": 1,
+    "payload_limit_kg": 0.16,
+    "dry_mass_kg": 0.5,
+    "loaded_mass_kg": 0.66,
+    "payload_mass_added_to_body_kg": 0.0,
+    "slot_clearance_m": 0.01,
+    "slot_radius_m": 0.06416014274064546,
+    "slot_pitch_m": 0.13832028548129094,
+    "slots_b_m": [
+      [
+        -0.06916014274064547,
+        -0.06916014274064547,
+        0.0
+      ],
+      [
+        0.06916014274064547,
+        -0.06916014274064547,
+        0.0
+      ],
+      [
+        -0.06916014274064547,
+        0.06916014274064547,
+        0.0
+      ],
+      [
+        0.06916014274064547,
+        0.06916014274064547,
+        0.0
+      ]
+    ],
+    "geometric_capacity": 4,
+    "fits": true,
+    "structural_load_validated": false,
+    "balance_validated": false,
+    "physical_mount_validated": false
+  },
+  "stop_rules": [
+    "first sensor/identity/nonfinite error",
+    "first prohibited collision or base event",
+    "collateral fruit detachment",
+    "failure/drop or lost prior deposit",
+    "capacity or task/stow/process bound",
+    "no reset/retry/no training"
+  ],
+  "acceptance": {
+    "two_pick_checkpoint": "record and continue in same episode",
+    "diagnostic_success": "all frozen attempted targets independently deposited and retained after physical stow",
+    "tree_success": "only if all frozen feasible IDs deposited AND feasibility gate independently complete; unresolved inventory forbids all-reachable claim"
+  },
+  "asset_hashes": {
+    "/Users/anikadixit/Desktop/ctrl_learning/harvest_isaac_rl/harvest_rl/harvest_rl/assets/robot_g1_placeholder/g1_29dof_with_dex3_base_fix.usd": "d23b9bbc8b59cf20fa1983f55874f855a76e038b9e22eae39542e62be5b4ba3d",
+    "/Users/anikadixit/Desktop/ctrl_learning/harvest_isaac_rl/outputs/eligibility_closure_20261030/native_review/robot_collision_bounds.json": "ad12d1aa67363873c40ffd37b7390ab6e9534fb3d1d6097ef7132528f9105985"
+  },
+  "schema": "qflex_full_task_review_CANDIDATE_v1",
+  "qflex_case_id": "qf_test_seed53_fruit15_v1",
+  "split": "test",
+  "tree_id": "seed53",
+  "manifest": "/home/vlakbnn/anikad/qflex_case_admission_20261205/cases/qf_test_seed53_fruit15_v1/scene/manifest.json",
+  "manifest_sha256": "e1aa38f98694df68b8d04d75e81840894174df7b190e92e2acebe894a05af861",
+  "physical_fruit_count": 40,
+  "target_order": [
+    "15"
+  ],
+  "evaluation_target": "15",
+  "feasible_ids": [],
+  "infeasible_ids": [],
+  "unresolved_ids": [
+    "15"
+  ],
+  "target_scope": "single named target; deposit verified by mounted verifier",
+  "robot_stance": {
+    "position_m": [
+      -1.6983284156292664,
+      -0.18870273620813316,
+      0.800000011920929
+    ],
+    "orientation_xyzw": [
+      0.0,
+      0.0,
+      0.026048167201499054,
+      0.9996606889267191
+    ],
+    "policy_frame_yaw_deg": -87.01476226156069,
+    "arm_reset_noise_rad": 0,
+    "anchor_fruit_id": 15,
+    "default_joint_positions": {
+      "left_hip_pitch_joint": -0.05,
+      "right_hip_pitch_joint": -0.05,
+      "left_knee_joint": 0.2,
+      "right_knee_joint": 0.2,
+      "left_ankle_pitch_joint": -0.15,
+      "right_ankle_pitch_joint": -0.15,
+      "left_shoulder_pitch_joint": 0.255715,
+      "left_shoulder_roll_joint": 0.431127,
+      "left_shoulder_yaw_joint": -0.368285,
+      "left_elbow_joint": -0.04442,
+      "left_wrist_roll_joint": -0.333947
+    },
+    "attachment_context": "qflex offline candidate; native unmeasured"
+  },
+  "mount_screen": {
+    "schema": "mounted_home_geometry_screen_v1",
+    "parent_link_path": "/World/envs/env_0/Robot/pelvis",
+    "source_robot_asset_sha256": "d23b9bbc8b59cf20fa1983f55874f855a76e038b9e22eae39542e62be5b4ba3d",
+    "joint_positions": {
+      "left_hip_pitch_joint": -0.05000000074505806,
+      "right_hip_pitch_joint": -0.05000000074505806,
+      "waist_yaw_joint": 0.0,
+      "left_hip_roll_joint": 0.0,
+      "right_hip_roll_joint": 0.0,
+      "waist_roll_joint": 0.0,
+      "left_hip_yaw_joint": 0.0,
+      "right_hip_yaw_joint": 0.0,
+      "waist_pitch_joint": 0.0,
+      "left_knee_joint": 0.20000000298023224,
+      "right_knee_joint": 0.20000000298023224,
+      "left_shoulder_pitch_joint": 0.255715012550354,
+      "right_shoulder_pitch_joint": 0.0,
+      "left_ankle_pitch_joint": -0.15000000596046448,
+      "right_ankle_pitch_joint": -0.15000000596046448,
+      "left_shoulder_roll_joint": 0.43112701177597046,
+      "right_shoulder_roll_joint": 0.0,
+      "left_ankle_roll_joint": 0.0,
+      "right_ankle_roll_joint": 0.0,
+      "left_shoulder_yaw_joint": -0.36828500032424927,
+      "right_shoulder_yaw_joint": 0.0,
+      "left_elbow_joint": -0.04442000016570091,
+      "right_elbow_joint": 0.0,
+      "left_wrist_roll_joint": -0.33394700288772583,
+      "right_wrist_roll_joint": 0.0,
+      "left_wrist_pitch_joint": 0.0,
+      "right_wrist_pitch_joint": 0.0,
+      "left_wrist_yaw_joint": 0.0,
+      "right_wrist_yaw_joint": 0.0,
+      "left_hand_index_0_joint": 0.0,
+      "left_hand_middle_0_joint": 0.0,
+      "left_hand_thumb_0_joint": 0.0,
+      "right_hand_index_0_joint": 0.0,
+      "right_hand_middle_0_joint": 0.0,
+      "right_hand_thumb_0_joint": 0.0,
+      "left_hand_index_1_joint": 0.0,
+      "left_hand_middle_1_joint": 0.0,
+      "left_hand_thumb_1_joint": 0.0,
+      "right_hand_index_1_joint": 0.0,
+      "right_hand_middle_1_joint": 0.0,
+      "right_hand_thumb_1_joint": 0.0,
+      "left_hand_thumb_2_joint": 0.0,
+      "right_hand_thumb_2_joint": 0.0
+    },
+    "minimum_clearance_m": 0.003,
+    "pairs": [
+      {
+        "robot_body": "left_hip_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.12105244839818122,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hip_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.11580907608957292,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hip_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.48580907608957297,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hip_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.2573064787219457,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hip_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.12580907608957292,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hip_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.05265494548376112,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hip_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.05265494548376112,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hip_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.42265494548376115,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hip_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.23581147201046973,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hip_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.06265494548376113,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hip_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.008438436805969202,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hip_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.017563484466622484,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hip_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.37528828617061777,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hip_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.23216247171353577,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hip_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.02251049045221902,
+        "clears": true
+      },
+      {
+        "robot_body": "left_knee_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.17929376890083415,
+        "clears": true
+      },
+      {
+        "robot_body": "left_knee_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.18844767709210195,
+        "clears": true
+      },
+      {
+        "robot_body": "left_knee_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.47662059440083016,
+        "clears": true
+      },
+      {
+        "robot_body": "left_knee_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.30984302961202875,
+        "clears": true
+      },
+      {
+        "robot_body": "left_knee_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.19267483151641782,
+        "clears": true
+      },
+      {
+        "robot_body": "left_ankle_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.5232948152684767,
+        "clears": true
+      },
+      {
+        "robot_body": "left_ankle_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.5327194313775739,
+        "clears": true
+      },
+      {
+        "robot_body": "left_ankle_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.7425019978092952,
+        "clears": true
+      },
+      {
+        "robot_body": "left_ankle_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.6011981448749939,
+        "clears": true
+      },
+      {
+        "robot_body": "left_ankle_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.5372529627706722,
+        "clears": true
+      },
+      {
+        "robot_body": "left_ankle_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.5516848183352476,
+        "clears": true
+      },
+      {
+        "robot_body": "left_ankle_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.5616205365735685,
+        "clears": true
+      },
+      {
+        "robot_body": "left_ankle_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.7063617107263958,
+        "clears": true
+      },
+      {
+        "robot_body": "left_ankle_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.6132481319155404,
+        "clears": true
+      },
+      {
+        "robot_body": "left_ankle_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.5628676957647228,
+        "clears": true
+      },
+      {
+        "robot_body": "pelvis_contour_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.11974579148223072,
+        "clears": true
+      },
+      {
+        "robot_body": "pelvis_contour_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.09856875598430631,
+        "clears": true
+      },
+      {
+        "robot_body": "pelvis_contour_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.46856875598430636,
+        "clears": true
+      },
+      {
+        "robot_body": "pelvis_contour_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.14246142160362077,
+        "clears": true
+      },
+      {
+        "robot_body": "pelvis_contour_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.14245128684706693,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hip_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.12105244839818122,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hip_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.11580907608957292,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hip_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.48580907608957297,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hip_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.12580907608957292,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hip_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.2573064787219457,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hip_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.05265494548376112,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hip_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.05265494548376112,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hip_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.42265494548376115,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hip_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.06265494548376113,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hip_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.23581147201046973,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hip_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.008438436805969202,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hip_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.017563484466622484,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hip_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.37528828617061777,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hip_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.02251049045221902,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hip_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.23216247171353577,
+        "clears": true
+      },
+      {
+        "robot_body": "right_knee_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.17929376890083415,
+        "clears": true
+      },
+      {
+        "robot_body": "right_knee_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.18844767709210195,
+        "clears": true
+      },
+      {
+        "robot_body": "right_knee_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.47662059440083016,
+        "clears": true
+      },
+      {
+        "robot_body": "right_knee_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.19267481779961634,
+        "clears": true
+      },
+      {
+        "robot_body": "right_knee_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.30984585443142393,
+        "clears": true
+      },
+      {
+        "robot_body": "right_ankle_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.5232948152684767,
+        "clears": true
+      },
+      {
+        "robot_body": "right_ankle_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.5327194313775739,
+        "clears": true
+      },
+      {
+        "robot_body": "right_ankle_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.7425019978092952,
+        "clears": true
+      },
+      {
+        "robot_body": "right_ankle_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.5372529627706722,
+        "clears": true
+      },
+      {
+        "robot_body": "right_ankle_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.6011981448749939,
+        "clears": true
+      },
+      {
+        "robot_body": "right_ankle_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.5516848183352476,
+        "clears": true
+      },
+      {
+        "robot_body": "right_ankle_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.5616205365735685,
+        "clears": true
+      },
+      {
+        "robot_body": "right_ankle_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.7063617107263958,
+        "clears": true
+      },
+      {
+        "robot_body": "right_ankle_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.5628676957647228,
+        "clears": true
+      },
+      {
+        "robot_body": "right_ankle_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.6132481319155404,
+        "clears": true
+      },
+      {
+        "robot_body": "torso_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.26744254232929965,
+        "clears": true
+      },
+      {
+        "robot_body": "torso_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.13228046787595468,
+        "clears": true
+      },
+      {
+        "robot_body": "torso_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.46243601832980963,
+        "clears": true
+      },
+      {
+        "robot_body": "torso_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.1481174147022528,
+        "clears": true
+      },
+      {
+        "robot_body": "torso_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.14811696495531454,
+        "clears": true
+      },
+      {
+        "robot_body": "head_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.5515444585395411,
+        "clears": true
+      },
+      {
+        "robot_body": "head_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.40405758024539573,
+        "clears": true
+      },
+      {
+        "robot_body": "head_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.6031702481399405,
+        "clears": true
+      },
+      {
+        "robot_body": "head_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.4145405443716619,
+        "clears": true
+      },
+      {
+        "robot_body": "head_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.41453220841428606,
+        "clears": true
+      },
+      {
+        "robot_body": "left_shoulder_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.48905951033729017,
+        "clears": true
+      },
+      {
+        "robot_body": "left_shoulder_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.34684540891578286,
+        "clears": true
+      },
+      {
+        "robot_body": "left_shoulder_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.59494103860886,
+        "clears": true
+      },
+      {
+        "robot_body": "left_shoulder_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.43824489079981976,
+        "clears": true
+      },
+      {
+        "robot_body": "left_shoulder_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.35073734671616885,
+        "clears": true
+      },
+      {
+        "robot_body": "left_shoulder_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.4575529806400801,
+        "clears": true
+      },
+      {
+        "robot_body": "left_shoulder_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.31907809226457845,
+        "clears": true
+      },
+      {
+        "robot_body": "left_shoulder_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.5891435752794018,
+        "clears": true
+      },
+      {
+        "robot_body": "left_shoulder_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.4358645506004311,
+        "clears": true
+      },
+      {
+        "robot_body": "left_shoulder_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.32379005522716114,
+        "clears": true
+      },
+      {
+        "robot_body": "left_shoulder_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.3170010057638003,
+        "clears": true
+      },
+      {
+        "robot_body": "left_shoulder_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.1888206326630076,
+        "clears": true
+      },
+      {
+        "robot_body": "left_shoulder_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.5151573477467808,
+        "clears": true
+      },
+      {
+        "robot_body": "left_shoulder_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.34692717755593494,
+        "clears": true
+      },
+      {
+        "robot_body": "left_shoulder_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.19560739916025133,
+        "clears": true
+      },
+      {
+        "robot_body": "left_elbow_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.27496638703006115,
+        "clears": true
+      },
+      {
+        "robot_body": "left_elbow_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.1404259296683375,
+        "clears": true
+      },
+      {
+        "robot_body": "left_elbow_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.4690328429944287,
+        "clears": true
+      },
+      {
+        "robot_body": "left_elbow_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.34292283689643294,
+        "clears": true
+      },
+      {
+        "robot_body": "left_elbow_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.14673857152821723,
+        "clears": true
+      },
+      {
+        "robot_body": "left_wrist_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.25817051744297764,
+        "clears": true
+      },
+      {
+        "robot_body": "left_wrist_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.11195070967424685,
+        "clears": true
+      },
+      {
+        "robot_body": "left_wrist_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.4211438123497903,
+        "clears": true
+      },
+      {
+        "robot_body": "left_wrist_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.3282506629013726,
+        "clears": true
+      },
+      {
+        "robot_body": "left_wrist_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.11570567518106724,
+        "clears": true
+      },
+      {
+        "robot_body": "left_wrist_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.23783154054421854,
+        "clears": true
+      },
+      {
+        "robot_body": "left_wrist_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.08783154054421856,
+        "clears": true
+      },
+      {
+        "robot_body": "left_wrist_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.36849728357841366,
+        "clears": true
+      },
+      {
+        "robot_body": "left_wrist_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.3062417472139373,
+        "clears": true
+      },
+      {
+        "robot_body": "left_wrist_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.08783154054421856,
+        "clears": true
+      },
+      {
+        "robot_body": "left_wrist_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.23155568454545863,
+        "clears": true
+      },
+      {
+        "robot_body": "left_wrist_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.08155568454545863,
+        "clears": true
+      },
+      {
+        "robot_body": "left_wrist_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.35475786856542924,
+        "clears": true
+      },
+      {
+        "robot_body": "left_wrist_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.3051177497802562,
+        "clears": true
+      },
+      {
+        "robot_body": "left_wrist_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.08155568454545863,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_camera_base_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.21512541427800583,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_camera_base_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.06512541427800583,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_camera_base_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.3021779490588577,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_camera_base_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.2677456884701524,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_camera_base_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.06512541427800583,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_palm_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.18984091079154453,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_palm_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.03984091079154454,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_palm_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.2674293704032791,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_palm_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.27758810999653444,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_palm_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.03984091079154454,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_index_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.2306403113859702,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_index_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.10164868941470241,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_index_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.2401482122298939,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_index_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.2808575304355845,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_index_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.08081465249301073,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_index_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.21613961110181307,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_index_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.12388579598964954,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_index_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.19986046731161303,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_index_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.2707795251883152,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_index_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.06959735962444531,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_middle_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.17696431994272566,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_middle_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.05107890154230643,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_middle_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.24618718826180633,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_middle_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.27541121547757,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_middle_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.02696547147776905,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_middle_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.16246361965856856,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_middle_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.0871471684586375,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_middle_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.20747610662472782,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_middle_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.2679241481902363,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_middle_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.020764626551446872,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_thumb_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.23965892441980735,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_thumb_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.08965892441980737,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_thumb_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.3398847408029073,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_thumb_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.29826897062603375,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_thumb_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.08966191916565322,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_thumb_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.24080995708919253,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_thumb_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.09080995708919254,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_thumb_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.35345825769215566,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_thumb_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.2651574709235721,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_thumb_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.09725681874608143,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_thumb_2_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.2382143262142793,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_thumb_2_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.08821432621427931,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_thumb_2_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.35829671459370127,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_thumb_2_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.21897025053731337,
+        "clears": true
+      },
+      {
+        "robot_body": "left_hand_thumb_2_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.10446862628727673,
+        "clears": true
+      },
+      {
+        "robot_body": "logo_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.48417680449177525,
+        "clears": true
+      },
+      {
+        "robot_body": "logo_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.33739227021155294,
+        "clears": true
+      },
+      {
+        "robot_body": "logo_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.5588242657006172,
+        "clears": true
+      },
+      {
+        "robot_body": "logo_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.35057938868094596,
+        "clears": true
+      },
+      {
+        "robot_body": "logo_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.35050835910704115,
+        "clears": true
+      },
+      {
+        "robot_body": "right_shoulder_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.4948543014124286,
+        "clears": true
+      },
+      {
+        "robot_body": "right_shoulder_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.3529235989807976,
+        "clears": true
+      },
+      {
+        "robot_body": "right_shoulder_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.6011240048956067,
+        "clears": true
+      },
+      {
+        "robot_body": "right_shoulder_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.3568682272929115,
+        "clears": true
+      },
+      {
+        "robot_body": "right_shoulder_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.4440849498949855,
+        "clears": true
+      },
+      {
+        "robot_body": "right_shoulder_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.4608676214219194,
+        "clears": true
+      },
+      {
+        "robot_body": "right_shoulder_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.32033018884800113,
+        "clears": true
+      },
+      {
+        "robot_body": "right_shoulder_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.5819515398058778,
+        "clears": true
+      },
+      {
+        "robot_body": "right_shoulder_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.3246403028479487,
+        "clears": true
+      },
+      {
+        "robot_body": "right_shoulder_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.42646217043039447,
+        "clears": true
+      },
+      {
+        "robot_body": "right_shoulder_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.3126629448920535,
+        "clears": true
+      },
+      {
+        "robot_body": "right_shoulder_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.1806660760821912,
+        "clears": true
+      },
+      {
+        "robot_body": "right_shoulder_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.5021353694028625,
+        "clears": true
+      },
+      {
+        "robot_body": "right_shoulder_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.18700977333147006,
+        "clears": true
+      },
+      {
+        "robot_body": "right_shoulder_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.3246466834588683,
+        "clears": true
+      },
+      {
+        "robot_body": "right_elbow_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.2832774210194446,
+        "clears": true
+      },
+      {
+        "robot_body": "right_elbow_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.13712966464154175,
+        "clears": true
+      },
+      {
+        "robot_body": "right_elbow_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.4340798082296278,
+        "clears": true
+      },
+      {
+        "robot_body": "right_elbow_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.14067298643863976,
+        "clears": true
+      },
+      {
+        "robot_body": "right_elbow_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.30935637258582455,
+        "clears": true
+      },
+      {
+        "robot_body": "right_wrist_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.28523254141864995,
+        "clears": true
+      },
+      {
+        "robot_body": "right_wrist_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.13523254141864993,
+        "clears": true
+      },
+      {
+        "robot_body": "right_wrist_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.38290100362451385,
+        "clears": true
+      },
+      {
+        "robot_body": "right_wrist_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.13523254141864993,
+        "clears": true
+      },
+      {
+        "robot_body": "right_wrist_roll_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.3092917444787881,
+        "clears": true
+      },
+      {
+        "robot_body": "right_wrist_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.2867388877474677,
+        "clears": true
+      },
+      {
+        "robot_body": "right_wrist_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.13673888774746767,
+        "clears": true
+      },
+      {
+        "robot_body": "right_wrist_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.3312577401677079,
+        "clears": true
+      },
+      {
+        "robot_body": "right_wrist_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.13673888774746767,
+        "clears": true
+      },
+      {
+        "robot_body": "right_wrist_pitch_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.31174302837873524,
+        "clears": true
+      },
+      {
+        "robot_body": "right_wrist_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.2847349189761017,
+        "clears": true
+      },
+      {
+        "robot_body": "right_wrist_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.1352485048633361,
+        "clears": true
+      },
+      {
+        "robot_body": "right_wrist_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.31860893052498146,
+        "clears": true
+      },
+      {
+        "robot_body": "right_wrist_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.13473491897610168,
+        "clears": true
+      },
+      {
+        "robot_body": "right_wrist_yaw_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.3150423623701123,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_camera_base_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.27682979985512984,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_camera_base_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.13766988978483674,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_camera_base_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.29121811639905265,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_camera_base_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.12682979985512985,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_camera_base_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.29268476224867646,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_palm_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.2713270146051875,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_palm_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.1407105230635786,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_palm_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.23565179967522118,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_palm_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.12132701460518752,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_palm_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.3155624085471908,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_index_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.33082265870273286,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_index_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.22989829569274595,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_index_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.23895935135564214,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_index_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.18082265870273284,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_index_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.34905360770586075,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_index_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.3306206508900134,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_index_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.26054369438953856,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_index_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.2131934848337119,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_index_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.18062065089001345,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_index_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.3539842624022472,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_middle_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.2738226590419429,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_middle_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.18838140620450253,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_middle_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.19934333946587485,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_middle_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.1238226590419429,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_middle_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.3232269788409062,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_middle_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.27362065122922347,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_middle_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.2248112242997207,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_middle_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.1676616151535998,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_middle_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.12362065122922347,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_middle_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.3285805622039026,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_thumb_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.305727069489934,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_thumb_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.17754353792345703,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_thumb_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.29719184696233314,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_thumb_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.15595121793811012,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_thumb_0_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.32331163533304724,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_thumb_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.3052249880697324,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_thumb_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.17614565561898243,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_thumb_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.3000098076609793,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_thumb_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.16152129708773136,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_thumb_1_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.2903188768286192,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_thumb_2_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/Floor",
+        "separation_lower_bound_m": 0.3023220838999277,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_thumb_2_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXNeg",
+        "separation_lower_bound_m": 0.1745954893155046,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_thumb_2_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallXPos",
+        "separation_lower_bound_m": 0.29871769716357544,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_thumb_2_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYNeg",
+        "separation_lower_bound_m": 0.1661887659322208,
+        "clears": true
+      },
+      {
+        "robot_body": "right_hand_thumb_2_link",
+        "basket_shape": "/World/envs/env_0/MountedBasket/WallYPos",
+        "separation_lower_bound_m": 0.24710630778742235,
+        "clears": true
+      }
+    ],
+    "unresolved_pairs": [],
+    "home_collision_enclosure_clear": true,
+    "home_body_aabbs_parent": {
+      "left_hip_pitch_link": {
+        "min": [
+          -0.044118419631564,
+          0.06445200013761325,
+          -0.18475864420210486
+        ],
+        "max": [
+          0.04419092391042706,
+          0.16326281428337097,
+          -0.06361427410226617
+        ]
+      },
+      "left_hip_roll_link": {
+        "min": [
+          -0.03449994997669538,
+          0.06733545288443565,
+          -0.2599944566525007
+        ],
+        "max": [
+          0.10734505451623885,
+          0.16522620245814323,
+          -0.0699363306173616
+        ]
+      },
+      "left_hip_yaw_link": {
+        "min": [
+          -0.07047086150161629,
+          0.07106871902942657,
+          -0.4974569034559769
+        ],
+        "max": [
+          0.15509078141855379,
+          0.15975135937333107,
+          -0.23686343854404768
+        ]
+      },
+      "left_knee_link": {
+        "min": [
+          -0.06971202885362737,
+          0.08271448290906847,
+          -0.7599620574174077
+        ],
+        "max": [
+          0.08600721080325469,
+          0.15441359556280077,
+          -0.3933135717371699
+        ]
+      },
+      "left_ankle_pitch_link": {
+        "min": [
+          -0.05251248233157968,
+          0.1120642709574895,
+          -0.7600743269716728
+        ],
+        "max": [
+          -0.01651246511290376,
+          0.1250642856612103,
+          -0.7226264440188276
+        ]
+      },
+      "left_ankle_roll_link": {
+        "min": [
+          -0.0830124834011372,
+          0.08350645676546264,
+          -0.7880744164271045
+        ],
+        "max": [
+          0.09698751448765212,
+          0.15350645520084072,
+          -0.7780744159793916
+        ]
+      },
+      "pelvis_contour_link": {
+        "min": [
+          -0.058128051459789276,
+          -0.06776073575019836,
+          -0.15200547873973846
+        ],
+        "max": [
+          0.061431244015693665,
+          0.0677763894200325,
+          -0.02776389941573143
+        ]
+      },
+      "right_hip_pitch_link": {
+        "min": [
+          -0.044118377739507636,
+          -0.16326281428337097,
+          -0.18475864420210486
+        ],
+        "max": [
+          0.04419092391042706,
+          -0.06445200013761325,
+          -0.06361511124506365
+        ]
+      },
+      "right_hip_roll_link": {
+        "min": [
+          -0.03449994997669538,
+          -0.16522620245814323,
+          -0.2599944566525007
+        ],
+        "max": [
+          0.10734505451623885,
+          -0.06733545288443565,
+          -0.0699363306173616
+        ]
+      },
+      "right_hip_yaw_link": {
+        "min": [
+          -0.07047086150161629,
+          -0.15975135937333107,
+          -0.4974569034559769
+        ],
+        "max": [
+          0.15509078141855379,
+          -0.07106871902942657,
+          -0.23686343854404768
+        ]
+      },
+      "right_knee_link": {
+        "min": [
+          -0.06971202885362737,
+          -0.15441406867466867,
+          -0.7599620574174077
+        ],
+        "max": [
+          0.08600721080325469,
+          -0.08271808899007738,
+          -0.3933135717371699
+        ]
+      },
+      "right_ankle_pitch_link": {
+        "min": [
+          -0.05251248233157968,
+          -0.1250642856612103,
+          -0.7600743269716728
+        ],
+        "max": [
+          -0.01651246511290376,
+          -0.1120642709574895,
+          -0.7226264440188276
+        ]
+      },
+      "right_ankle_roll_link": {
+        "min": [
+          -0.0830124834011372,
+          -0.15350645520084072,
+          -0.7880744164271045
+        ],
+        "max": [
+          0.09698751448765212,
+          -0.08350645676546264,
+          -0.7780744159793916
+        ]
+      },
+      "torso_link": {
+        "min": [
+          -0.07060626102611423,
+          -0.10771311819553375,
+          0.03509130422025919
+        ],
+        "max": [
+          0.07966358261182904,
+          0.10771439224481583,
+          0.3556194305419922
+        ]
+      },
+      "head_link": {
+        "min": [
+          -0.06635621935129166,
+          -0.07777460664510727,
+          0.3247958719730377
+        ],
+        "max": [
+          0.07398402690887451,
+          0.07781664282083511,
+          0.5305725932121277
+        ]
+      },
+      "left_shoulder_pitch_link": {
+        "min": [
+          -0.03430976376002188,
+          0.1027582499763764,
+          0.2512582232179781
+        ],
+        "max": [
+          0.029252565222929183,
+          0.17991694540893033,
+          0.3357576642158005
+        ]
+      },
+      "left_shoulder_roll_link": {
+        "min": [
+          -0.05431525921653486,
+          0.13178400676889002,
+          0.21347967043139557
+        ],
+        "max": [
+          0.0135414549597388,
+          0.20282008436502932,
+          0.2791908276816144
+        ]
+      },
+      "left_shoulder_yaw_link": {
+        "min": [
+          -0.10255257665698586,
+          0.12652436531766242,
+          0.07112135445334178
+        ],
+        "max": [
+          0.034548835651028204,
+          0.272402942583857,
+          0.25130594256500405
+        ]
+      },
+      "left_elbow_link": {
+        "min": [
+          -0.08348807927038228,
+          0.14994171015040209,
+          0.04129024091049509
+        ],
+        "max": [
+          0.07436166745375739,
+          0.27391745096535425,
+          0.17179613426134166
+        ]
+      },
+      "left_wrist_roll_link": {
+        "min": [
+          0.034657193375190444,
+          0.14718185888180946,
+          0.035396848934024346
+        ],
+        "max": [
+          0.12225790637304339,
+          0.22603031780548333,
+          0.11141398279418868
+        ]
+      },
+      "left_wrist_pitch_link": {
+        "min": [
+          0.04427662912799831,
+          0.1333762570868242,
+          0.01783154054421855
+        ],
+        "max": [
+          0.17212310986835275,
+          0.22178846443151268,
+          0.10677505287156436
+        ]
+      },
+      "left_wrist_yaw_link": {
+        "min": [
+          0.09578588532979196,
+          0.13401617565924612,
+          0.011555684545458625
+        ],
+        "max": [
+          0.18474384056557658,
+          0.20755420772551053,
+          0.08914012122099842
+        ]
+      },
+      "left_hand_camera_base_link": {
+        "min": [
+          0.12460370528431854,
+          0.09970451307105545,
+          -0.004874585721994172
+        ],
+        "max": [
+          0.23492341110732678,
+          0.20118308365815407,
+          0.14747532213898043
+        ]
+      },
+      "left_hand_palm_link": {
+        "min": [
+          0.14684370526442284,
+          0.11471414349965363,
+          -0.030159089208455468
+        ],
+        "max": [
+          0.26555497739304224,
+          0.18671437442466093,
+          0.08214540492560198
+        ]
+      },
+      "left_hand_index_0_link": {
+        "min": [
+          0.2318837316206804,
+          0.10903176872248571,
+          0.010640311385970174
+        ],
+        "max": [
+          0.30379587975284816,
+          0.15469450877487725,
+          0.055934062528669656
+        ]
+      },
+      "left_hand_index_1_link": {
+        "min": [
+          0.2747532447769041,
+          0.10257780390678563,
+          -0.003860388898186929
+        ],
+        "max": [
+          0.341400534896524,
+          0.13833564425155237,
+          0.04065292995284889
+        ]
+      },
+      "left_hand_middle_0_link": {
+        "min": [
+          0.21338178918388406,
+          0.11408805712919862,
+          -0.043035680057274345
+        ],
+        "max": [
+          0.2852939373160518,
+          0.15975079718159016,
+          0.002258071085425139
+        ]
+      },
+      "left_hand_middle_1_link": {
+        "min": [
+          0.2562513023401078,
+          0.10763409231349853,
+          -0.057536380341431444
+        ],
+        "max": [
+          0.3228985924597277,
+          0.14339193265826528,
+          -0.01302306149039563
+        ]
+      },
+      "left_hand_thumb_0_link": {
+        "min": [
+          0.16824725305968932,
+          0.12447435053128611,
+          0.019658924419807364
+        ],
+        "max": [
+          0.20215413026462764,
+          0.15926718327570838,
+          0.04513571772939335
+        ]
+      },
+      "left_hand_thumb_1_link": {
+        "min": [
+          0.15511327609688805,
+          0.08912253226082138,
+          0.02080995708919254
+        ],
+        "max": [
+          0.18840624767974268,
+          0.12517988388779921,
+          0.046709598128059956
+        ]
+      },
+      "left_hand_thumb_2_link": {
+        "min": [
+          0.1410510494222108,
+          0.040415077454103956,
+          0.018214326214279302
+        ],
+        "max": [
+          0.18273242544228094,
+          0.10403638209594203,
+          0.04931568714504244
+        ]
+      },
+      "logo_link": {
+        "min": [
+          -0.07257411628961563,
+          -0.07450834661722183,
+          0.2569787800312042
+        ],
+        "max": [
+          0.07682295143604279,
+          0.07480008900165558,
+          0.28617292642593384
+        ]
+      },
+      "right_shoulder_pitch_link": {
+        "min": [
+          -0.02500520735911817,
+          -0.17852970093627016,
+          0.2560857096960797
+        ],
+        "max": [
+          0.025006753318683104,
+          -0.10430382341549013,
+          0.33030475715679347
+        ]
+      },
+      "right_shoulder_roll_link": {
+        "min": [
+          -0.03400795848019811,
+          -0.17656103967952844,
+          0.22095844862567177
+        ],
+        "max": [
+          0.026005182709410816,
+          -0.11654774736922917,
+          0.2509653433708298
+        ]
+      },
+      "right_shoulder_yaw_link": {
+        "min": [
+          -0.032828975056913984,
+          -0.17991611622153444,
+          0.07205962020545055
+        ],
+        "max": [
+          0.048378786272414785,
+          -0.10537297104142847,
+          0.2173396275603335
+        ]
+      },
+      "right_elbow_link": {
+        "min": [
+          -0.014009119099649756,
+          -0.18158403464228132,
+          0.059805174449086604
+        ],
+        "max": [
+          0.11578279055679908,
+          -0.11552218811902203,
+          0.1350216567333526
+        ]
+      },
+      "right_wrist_roll_link": {
+        "min": [
+          0.11576679852841933,
+          -0.17866959388891981,
+          0.06523254141864993
+        ],
+        "max": [
+          0.17177473802352647,
+          -0.11816100183919578,
+          0.12523922986539734
+        ]
+      },
+      "right_wrist_pitch_link": {
+        "min": [
+          0.12526726203672317,
+          -0.17715834466009267,
+          0.06673888774746767
+        ],
+        "max": [
+          0.22828131148601,
+          -0.12015387257778602,
+          0.12372928616624408
+        ]
+      },
+      "right_wrist_yaw_link": {
+        "min": [
+          0.18177538433645207,
+          -0.17865697718826595,
+          0.06473491897610169
+        ],
+        "max": [
+          0.24128188103484785,
+          -0.12477744239360752,
+          0.12523561027852442
+        ]
+      },
+      "right_hand_camera_base_link": {
+        "min": [
+          0.22354624563941713,
+          -0.18351475428902825,
+          0.056829799855129835
+        ],
+        "max": [
+          0.26785081883072787,
+          -0.10377750457776339,
+          0.2018482485970058
+        ]
+      },
+      "right_hand_palm_link": {
+        "min": [
+          0.2412685542705792,
+          -0.17306259723716688,
+          0.05132701460518751
+        ],
+        "max": [
+          0.327981371608549,
+          -0.13130634942461655,
+          0.13912795184696525
+        ]
+      },
+      "right_hand_index_0_link": {
+        "min": [
+          0.3119732103676755,
+          -0.16582926943468593,
+          0.11082265870273285
+        ],
+        "max": [
+          0.37377984220983446,
+          -0.13856588410625872,
+          0.13652768889549236
+        ]
+      },
+      "right_hand_index_1_link": {
+        "min": [
+          0.35777432507725104,
+          -0.16214012570355377,
+          0.11062065089001342
+        ],
+        "max": [
+          0.4167408173806202,
+          -0.1444356064926224,
+          0.136624823728334
+        ]
+      },
+      "right_hand_middle_0_link": {
+        "min": [
+          0.3119700789299229,
+          -0.16583268877136714,
+          0.053822659041942895
+        ],
+        "max": [
+          0.37377671077208185,
+          -0.13856930344293994,
+          0.07952768923470241
+        ]
+      },
+      "right_hand_middle_1_link": {
+        "min": [
+          0.35777119363949844,
+          -0.16214354504023498,
+          0.05362065122922347
+        ],
+        "max": [
+          0.4167376859428676,
+          -0.14443902582930362,
+          0.07962482406754405
+        ]
+      },
+      "right_hand_thumb_0_link": {
+        "min": [
+          0.2552689139514237,
+          -0.1516416386499987,
+          0.08572706948993397
+        ],
+        "max": [
+          0.27687537905418974,
+          -0.12333636083250347,
+          0.10472995302711452
+        ]
+      },
+      "right_hand_thumb_1_link": {
+        "min": [
+          0.2532616062311591,
+          -0.1153420500733116,
+          0.0852249880697324
+        ],
+        "max": [
+          0.2732684519356275,
+          -0.0853370198762967,
+          0.10522788580820987
+        ]
+      },
+      "right_hand_thumb_2_link": {
+        "min": [
+          0.25533210208182994,
+          -0.09354182760218388,
+          0.08232208389992772
+        ],
+        "max": [
+          0.2730364902265442,
+          -0.03457520423917245,
+          0.10832646427843515
+        ]
+      }
+    },
+    "basket_aabbs_parent": {
+      "/World/envs/env_0/MountedBasket/Floor": {
+        "min": [
+          0.15999999999999998,
+          -0.17,
+          -0.23
+        ],
+        "max": [
+          0.54,
+          0.17,
+          -0.22
+        ]
+      },
+      "/World/envs/env_0/MountedBasket/WallXNeg": {
+        "min": [
+          0.15999999999999998,
+          -0.17,
+          -0.22
+        ],
+        "max": [
+          0.16999999999999998,
+          0.17,
+          -0.07
+        ]
+      },
+      "/World/envs/env_0/MountedBasket/WallXPos": {
+        "min": [
+          0.53,
+          -0.17,
+          -0.22
+        ],
+        "max": [
+          0.54,
+          0.17,
+          -0.07
+        ]
+      },
+      "/World/envs/env_0/MountedBasket/WallYNeg": {
+        "min": [
+          0.16999999999999998,
+          -0.17,
+          -0.22
+        ],
+        "max": [
+          0.53,
+          -0.16,
+          -0.07
+        ]
+      },
+      "/World/envs/env_0/MountedBasket/WallYPos": {
+        "min": [
+          0.16999999999999998,
+          0.16,
+          -0.22
+        ],
+        "max": [
+          0.53,
+          0.17,
+          -0.07
+        ]
+      }
+    },
+    "native_validated": false,
+    "placement_path_validated": false,
+    "balance_validated": false,
+    "scope": "One home posture, full native collision-vertex AABB enclosure; no path/native/balance certificate"
+  },
+  "mount_screen_status": "offline_clear_native_unmeasured",
+  "initial_case": {
+    "schema": "saved_reset_dense_curriculum_v1",
+    "target_id": "15",
+    "joint_names": [
+      "left_hip_pitch_joint",
+      "right_hip_pitch_joint",
+      "waist_yaw_joint",
+      "left_hip_roll_joint",
+      "right_hip_roll_joint",
+      "waist_roll_joint",
+      "left_hip_yaw_joint",
+      "right_hip_yaw_joint",
+      "waist_pitch_joint",
+      "left_knee_joint",
+      "right_knee_joint",
+      "left_shoulder_pitch_joint",
+      "right_shoulder_pitch_joint",
+      "left_ankle_pitch_joint",
+      "right_ankle_pitch_joint",
+      "left_shoulder_roll_joint",
+      "right_shoulder_roll_joint",
+      "left_ankle_roll_joint",
+      "right_ankle_roll_joint",
+      "left_shoulder_yaw_joint",
+      "right_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "right_elbow_joint",
+      "left_wrist_roll_joint",
+      "right_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "right_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_wrist_yaw_joint",
+      "left_hand_index_0_joint",
+      "left_hand_middle_0_joint",
+      "left_hand_thumb_0_joint",
+      "right_hand_index_0_joint",
+      "right_hand_middle_0_joint",
+      "right_hand_thumb_0_joint",
+      "left_hand_index_1_joint",
+      "left_hand_middle_1_joint",
+      "left_hand_thumb_1_joint",
+      "right_hand_index_1_joint",
+      "right_hand_middle_1_joint",
+      "right_hand_thumb_1_joint",
+      "left_hand_thumb_2_joint",
+      "right_hand_thumb_2_joint"
+    ],
+    "joint_positions": {
+      "left_hip_pitch_joint": -0.05000000074505806,
+      "right_hip_pitch_joint": -0.05000000074505806,
+      "waist_yaw_joint": 0.0,
+      "left_hip_roll_joint": 0.0,
+      "right_hip_roll_joint": 0.0,
+      "waist_roll_joint": 0.0,
+      "left_hip_yaw_joint": 0.0,
+      "right_hip_yaw_joint": 0.0,
+      "waist_pitch_joint": 0.0,
+      "left_knee_joint": 0.20000000298023224,
+      "right_knee_joint": 0.20000000298023224,
+      "left_shoulder_pitch_joint": 0.255715012550354,
+      "right_shoulder_pitch_joint": 0.0,
+      "left_ankle_pitch_joint": -0.15000000596046448,
+      "right_ankle_pitch_joint": -0.15000000596046448,
+      "left_shoulder_roll_joint": 0.43112701177597046,
+      "right_shoulder_roll_joint": 0.0,
+      "left_ankle_roll_joint": 0.0,
+      "right_ankle_roll_joint": 0.0,
+      "left_shoulder_yaw_joint": -0.36828500032424927,
+      "right_shoulder_yaw_joint": 0.0,
+      "left_elbow_joint": -0.04442000016570091,
+      "right_elbow_joint": 0.0,
+      "left_wrist_roll_joint": -0.33394700288772583,
+      "right_wrist_roll_joint": 0.0,
+      "left_wrist_pitch_joint": 0.0,
+      "right_wrist_pitch_joint": 0.0,
+      "left_wrist_yaw_joint": 0.0,
+      "right_wrist_yaw_joint": 0.0,
+      "left_hand_index_0_joint": 0.0,
+      "left_hand_middle_0_joint": 0.0,
+      "left_hand_thumb_0_joint": 0.0,
+      "right_hand_index_0_joint": 0.0,
+      "right_hand_middle_0_joint": 0.0,
+      "right_hand_thumb_0_joint": 0.0,
+      "left_hand_index_1_joint": 0.0,
+      "left_hand_middle_1_joint": 0.0,
+      "left_hand_thumb_1_joint": 0.0,
+      "right_hand_index_1_joint": 0.0,
+      "right_hand_middle_1_joint": 0.0,
+      "right_hand_thumb_1_joint": 0.0,
+      "left_hand_thumb_2_joint": 0.0,
+      "right_hand_thumb_2_joint": 0.0
+    },
+    "policy_home_joint_positions": {
+      "left_hip_pitch_joint": -0.05000000074505806,
+      "right_hip_pitch_joint": -0.05000000074505806,
+      "waist_yaw_joint": 0.0,
+      "left_hip_roll_joint": 0.0,
+      "right_hip_roll_joint": 0.0,
+      "waist_roll_joint": 0.0,
+      "left_hip_yaw_joint": 0.0,
+      "right_hip_yaw_joint": 0.0,
+      "waist_pitch_joint": 0.0,
+      "left_knee_joint": 0.20000000298023224,
+      "right_knee_joint": 0.20000000298023224,
+      "left_shoulder_pitch_joint": 0.255715012550354,
+      "right_shoulder_pitch_joint": 0.0,
+      "left_ankle_pitch_joint": -0.15000000596046448,
+      "right_ankle_pitch_joint": -0.15000000596046448,
+      "left_shoulder_roll_joint": 0.43112701177597046,
+      "right_shoulder_roll_joint": 0.0,
+      "left_ankle_roll_joint": 0.0,
+      "right_ankle_roll_joint": 0.0,
+      "left_shoulder_yaw_joint": -0.36828500032424927,
+      "right_shoulder_yaw_joint": 0.0,
+      "left_elbow_joint": -0.04442000016570091,
+      "right_elbow_joint": 0.0,
+      "left_wrist_roll_joint": -0.33394700288772583,
+      "right_wrist_roll_joint": 0.0,
+      "left_wrist_pitch_joint": 0.0,
+      "right_wrist_pitch_joint": 0.0,
+      "left_wrist_yaw_joint": 0.0,
+      "right_wrist_yaw_joint": 0.0,
+      "left_hand_index_0_joint": 0.0,
+      "left_hand_middle_0_joint": 0.0,
+      "left_hand_thumb_0_joint": 0.0,
+      "right_hand_index_0_joint": 0.0,
+      "right_hand_middle_0_joint": 0.0,
+      "right_hand_thumb_0_joint": 0.0,
+      "left_hand_index_1_joint": 0.0,
+      "left_hand_middle_1_joint": 0.0,
+      "left_hand_thumb_1_joint": 0.0,
+      "right_hand_index_1_joint": 0.0,
+      "right_hand_middle_1_joint": 0.0,
+      "right_hand_thumb_1_joint": 0.0,
+      "left_hand_thumb_2_joint": 0.0,
+      "right_hand_thumb_2_joint": 0.0
+    }
+  },
+  "bounds": {
+    "episodes": 1,
+    "worlds": 1,
+    "cameras": false,
+    "training_updates": 0,
+    "task_seconds": 30,
+    "per_pick_steps": 900,
+    "control_steps": 900,
+    "wall_seconds": 1800,
+    "cleanup_seconds": 15
+  },
+  "history": {
+    "native_reset_historical_failures": 0,
+    "scope": "per-tree reproduction counter for AGENTS.md three-failure rule"
+  },
+  "actual_initialized_state": null,
+  "runtime_authorized": false,
+  "training_eligible": false,
+  "admission_status": "candidate",
+  "provenance": {
+    "source_tree": "/home/vlakbnn/anikad/qflex_case_admission_20261205/outputs/eligibility_closure_20261030/alternative_tree_pool/seed53/tree.json",
+    "source_tree_sha256": "b43cd5b74aa8ddb6b526bdf1b1680a28f962e34f6c5e9a7581f9ad2977c57849",
+    "recipe_sha256": "ed6b7a4f6444e287a8b6559e206dd417d01595d86dc58a4c4c9c5de1892fac34"
+  }
+}

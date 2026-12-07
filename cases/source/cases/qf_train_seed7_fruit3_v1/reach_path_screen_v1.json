@@ -1,0 +1,17 @@
+{
+  "schema": "qflex_reach_path_screen_v1",
+  "case_id": "qf_train_seed7_fruit3_v1",
+  "status": "sampled_reach_path_clear",
+  "samples": 33,
+  "minimum_modeled_wood_gap_m": 0.062180431177100204,
+  "minimum_pair": {
+    "leg": 0,
+    "interpolation": 0.0,
+    "pair": [
+      "right_hand_palm_link",
+      308
+    ]
+  },
+  "modeled_path_only": true,
+  "physical_success_claim": false
+}

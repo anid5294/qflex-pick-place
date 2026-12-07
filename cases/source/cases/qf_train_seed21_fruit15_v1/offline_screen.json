@@ -1,0 +1,213 @@
+{
+  "stance_wood_conflicts": 0,
+  "mount_screen_clear": true,
+  "full_inventory": true,
+  "target": {
+    "fruit_id": 15,
+    "center": [
+      0.27256030765668865,
+      0.9894429892221365,
+      1.243040386161932
+    ],
+    "reach_ok": true,
+    "q_pregrasp_screen": {
+      "min_wood_gap_m": 0.05702188585028209,
+      "min_pair": [
+        "right_hand_palm_link",
+        87
+      ],
+      "wood_overlaps": [],
+      "nontarget_fruit_overlaps": [],
+      "clear": true
+    },
+    "q_grasp_screen": {
+      "min_wood_gap_m": 0.054467523699349096,
+      "min_pair": [
+        "left_hand_index_0_link",
+        79
+      ],
+      "wood_overlaps": [],
+      "nontarget_fruit_overlaps": [],
+      "clear": true
+    },
+    "endpoints_clear": true,
+    "reach": {
+      "ok": true,
+      "q_pregrasp": {
+        "left_shoulder_pitch_joint": -1.3625276956339845,
+        "left_shoulder_roll_joint": 0.7140854890250676,
+        "left_shoulder_yaw_joint": 0.09090563159993596,
+        "left_elbow_joint": 0.748075072567295,
+        "left_wrist_roll_joint": -1.7251129420611866,
+        "left_wrist_pitch_joint": 0.8728135977877403,
+        "left_wrist_yaw_joint": 0.37699974642862355
+      },
+      "q_grasp": {
+        "left_shoulder_pitch_joint": -1.8140765592396344,
+        "left_shoulder_roll_joint": 0.5178476518601461,
+        "left_shoulder_yaw_joint": 1.3524494106207285,
+        "left_elbow_joint": 1.3808886225219672,
+        "left_wrist_roll_joint": 0.1713139381771501,
+        "left_wrist_pitch_joint": 0.840839702645699,
+        "left_wrist_yaw_joint": -0.19453247588802813
+      },
+      "pregrasp_info": {
+        "selected": {
+          "seed": "flexed",
+          "q": [
+            -1.3625276956339845,
+            0.7140854890250676,
+            0.09090563159993596,
+            0.748075072567295,
+            -1.7251129420611866,
+            0.8728135977877403,
+            0.37699974642862355
+          ],
+          "position_error_m": 3.0761336669339994e-09,
+          "rotation_error_rad": 1.2090026271529897e-08,
+          "elbow_rad": 0.748075072567295,
+          "sampled_palm_wood_clearance_m": 0.13091203729294926,
+          "sampled_palm_fruit_clearance_m": 0.10491368730682006
+        },
+        "candidates": [
+          {
+            "seed": "measured",
+            "q": [
+              -1.419876888797008,
+              0.5316537704774944,
+              0.5636424775292348,
+              0.7221782418681335,
+              -1.2484021087039356,
+              1.106448652475208,
+              0.3733815241708694
+            ],
+            "position_error_m": 4.3340505794691885e-08,
+            "rotation_error_rad": 2.569224523446821e-07,
+            "elbow_rad": 0.7221782418681335,
+            "sampled_palm_wood_clearance_m": 0.13091204545047797,
+            "sampled_palm_fruit_clearance_m": 0.10491368574782282
+          },
+          {
+            "seed": "flexed",
+            "q": [
+              -1.3625276956339845,
+              0.7140854890250676,
+              0.09090563159993596,
+              0.748075072567295,
+              -1.7251129420611866,
+              0.8728135977877403,
+              0.37699974642862355
+            ],
+            "position_error_m": 3.0761336669339994e-09,
+            "rotation_error_rad": 1.2090026271529897e-08,
+            "elbow_rad": 0.748075072567295,
+            "sampled_palm_wood_clearance_m": 0.13091203729294926,
+            "sampled_palm_fruit_clearance_m": 0.10491368730682006
+          },
+          {
+            "seed": "midpoint",
+            "q": [
+              -1.4876714865890013,
+              0.4401248205394346,
+              0.8161491314627581,
+              0.6809595305906102,
+              -0.9157516496126614,
+              1.2371107786660558,
+              0.2932024810768633
+            ],
+            "position_error_m": 1.5353355275576654e-07,
+            "rotation_error_rad": 1.1421356673480138e-06,
+            "elbow_rad": 0.6809595305906102,
+            "sampled_palm_wood_clearance_m": 0.1309120717516194,
+            "sampled_palm_fruit_clearance_m": 0.10491368442177272
+          }
+        ],
+        "limitation": "Sampled palm-only geometry screen, not swept whole-arm collision certification."
+      },
+      "grasp_info": {
+        "selected": {
+          "seed": "measured",
+          "q": [
+            -1.8140765592396344,
+            0.5178476518601461,
+            1.3524494106207285,
+            1.3808886225219672,
+            0.1713139381771501,
+            0.840839702645699,
+            -0.19453247588802813
+          ],
+          "position_error_m": 0.0016657254798078845,
+          "rotation_error_rad": 0.0025335108905215993,
+          "elbow_rad": 1.3808886225219672,
+          "sampled_palm_wood_clearance_m": 0.09705062401875574,
+          "sampled_palm_fruit_clearance_m": 0.06754012585415366
+        },
+        "candidates": [
+          {
+            "seed": "measured",
+            "q": [
+              -1.8140765592396344,
+              0.5178476518601461,
+              1.3524494106207285,
+              1.3808886225219672,
+              0.1713139381771501,
+              0.840839702645699,
+              -0.19453247588802813
+            ],
+            "position_error_m": 0.0016657254798078845,
+            "rotation_error_rad": 0.0025335108905215993,
+            "elbow_rad": 1.3808886225219672,
+            "sampled_palm_wood_clearance_m": 0.09705062401875574,
+            "sampled_palm_fruit_clearance_m": 0.06754012585415366
+          },
+          {
+            "seed": "flexed",
+            "q": [
+              -1.822196528100967,
+              0.5164244364626689,
+              1.4222755587525366,
+              1.3806972393480288,
+              0.24952142358430823,
+              0.8398865707041442,
+              -0.20291467806101257
+            ],
+            "position_error_m": 0.0016615034141225324,
+            "rotation_error_rad": 0.0025284748670313436,
+            "elbow_rad": 1.3806972393480288,
+            "sampled_palm_wood_clearance_m": 0.09704842589285585,
+            "sampled_palm_fruit_clearance_m": 0.06753805619524693
+          },
+          {
+            "seed": "midpoint",
+            "q": [
+              -1.8220169662424521,
+              0.5163607915746556,
+              1.420810602510342,
+              1.3804964986433603,
+              0.24790621868295318,
+              0.8400255997270902,
+              -0.2027744626752406
+            ],
+            "position_error_m": 0.0016615249677822165,
+            "rotation_error_rad": 0.002528579852984846,
+            "elbow_rad": 1.3804964986433603,
+            "sampled_palm_wood_clearance_m": 0.0970484607311312,
+            "sampled_palm_fruit_clearance_m": 0.06753808367041271
+          }
+        ],
+        "limitation": "Sampled palm-only geometry screen, not swept whole-arm collision certification."
+      },
+      "palm_pregrasp": [
+        0.4165775460749018,
+        1.1020657893081947,
+        1.2039913556541075
+      ],
+      "palm_grasp": [
+        0.3900451071567626,
+        1.0721566788323127,
+        1.205205767279831
+      ]
+    }
+  },
+  "attempts_before": 6
+}

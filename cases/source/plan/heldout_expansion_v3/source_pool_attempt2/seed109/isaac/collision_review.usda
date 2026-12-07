@@ -1,0 +1,1068 @@
+#usda 1.0
+(
+    defaultPrim = "Tree"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Tree" (
+    prepend references = @./tree.usda@
+)
+{
+    over "Colliders"
+    {
+        over "B0"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B1"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B2"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B3"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B4"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B5"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B6"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B7"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B16"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B17"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B22"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B28"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B29"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B30"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B31"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B32"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B40"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B41"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B49"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B50"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B51"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B59"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B60"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B66"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B67"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B68"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B69"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B77"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B87"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B88"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B89"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B90"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B93"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B96"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B102"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B103"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B114"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B115"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B126"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B127"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B128"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B129"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B130"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B131"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B139"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B145"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B146"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B147"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B148"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B149"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B160"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B161"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B162"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B171"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B172"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B180"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B181"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B182"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B183"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B184"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B185"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B194"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B195"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B196"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B206"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B207"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B208"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B209"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B210"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B211"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B220"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B221"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B230"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B231"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B232"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B240"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B247"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B248"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B249"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B250"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B251"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B255"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B262"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B263"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B264"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B275"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B276"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B279"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B286"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B287"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B288"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B289"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B290"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B301"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B302"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B303"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B304"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B310"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B311"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B312"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B321"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B322"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B323"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B334"
+        {
+            token visibility = "inherited"
+        }
+
+        over "B335"
+        {
+            token visibility = "inherited"
+        }
+    }
+
+    over "Wood"
+    {
+        over "B0"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B1"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B2"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B3"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B4"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B5"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B6"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B7"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B16"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B17"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B22"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B28"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B29"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B30"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B31"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B32"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B40"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B41"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B49"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B50"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B51"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B59"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B60"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B66"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B67"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B68"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B69"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B77"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B87"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B88"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B89"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B90"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B93"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B96"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B102"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B103"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B114"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B115"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B126"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B127"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B128"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B129"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B130"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B131"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B139"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B145"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B146"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B147"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B148"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B149"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B160"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B161"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B162"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B171"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B172"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B180"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B181"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B182"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B183"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B184"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B185"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B194"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B195"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B196"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B206"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B207"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B208"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B209"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B210"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B211"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B220"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B221"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B230"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B231"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B232"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B240"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B247"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B248"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B249"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B250"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B251"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B255"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B262"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B263"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B264"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B275"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B276"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B279"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B286"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B287"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B288"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B289"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B290"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B301"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B302"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B303"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B304"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B310"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B311"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B312"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B321"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B322"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B323"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B334"
+        {
+            token visibility = "invisible"
+        }
+
+        over "B335"
+        {
+            token visibility = "invisible"
+        }
+    }
+}
+

@@ -1,0 +1,8 @@
+{
+  "status": "setup_complete_not_admitted",
+  "case_id": "qf_train_seed21_fruit15_v1",
+  "exit_code": 0,
+  "wall_limit": false,
+  "elapsed_seconds": 32.99876100290567,
+  "automatic_retry": false
+}

@@ -1,0 +1,9 @@
+{
+  "status": "sampled_reach_path_clear",
+  "samples": 33,
+  "minimum_modeled_wood_gap_m": 0.05331650457954971,
+  "modeled_path_only": true,
+  "physical_success_claim": false,
+  "schema": "qflex_reach_path_screen_v1",
+  "case_id": "qf_val_seed109_fruit36_v1"
+}

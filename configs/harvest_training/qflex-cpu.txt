@@ -1,0 +1,11 @@
+# Separate Python 3.12 environment; do not install into shared Isaac dependencies.
+jax[cpu]==0.4.27
+numpy==1.26.4
+scipy==1.12.0
+dm-haiku==0.0.12
+optax==0.2.2
+chex==0.1.86
+numpyro==0.15.0
+dill==0.3.8
+flax==0.8.4
+gymnasium==1.0.0

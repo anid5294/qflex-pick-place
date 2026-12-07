@@ -1,0 +1,15 @@
+{
+  "validation": [
+    109,
+    113
+  ],
+  "test": [
+    83,
+    127
+  ],
+  "max_stances_per_source": 12,
+  "max_cases_per_source": 2,
+  "selection": "first full40 source with passing reset/reach candidates; no policy scores",
+  "same_generator_settings": true,
+  "training_cases_frozen": true
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "qflex_native_setup_probe_v1",
+  "case_id": "qf_train_seed7_fruit3_v1",
+  "status": "setup_passed_not_admitted",
+  "target_id": "3",
+  "actual_target_id": "3",
+  "reset_seed": 70001,
+  "worlds": 1,
+  "native_sample": 1,
+  "inventory_count": 40,
+  "target_attached": true,
+  "contacts_complete": true,
+  "contacts_calibrated": false,
+  "safety_unsafe_collision": false,
+  "safety_fallen": false,
+  "native_initialization_path": "/home/vlakbnn/anikad/qflex_case_admission_20261205/native_setup_v1/qf_train_seed7_fruit3_v1/episode0000/initialization.json",
+  "native_initialization_sha256": "af332c705bf1ad0b6d7acc7b97d35ed53dc95ffe479ba258c78daba29c72b81f",
+  "task_feasibility_checked": false,
+  "admission_status": "candidate"
+}

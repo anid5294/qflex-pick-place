@@ -1,0 +1,8 @@
+/outputs/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.pkl
+!verification/native_reward_v2/**/*.pkl

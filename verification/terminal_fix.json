@@ -1,0 +1,14 @@
+{
+  "software_tests_passed": 68,
+  "fixed": [
+    "measured terminal successor in replay",
+    "uncalibrated initial milestone credit",
+    "exception capture before Kit shutdown"
+  ],
+  "native_audit": "verification/native_reward_v2/native_corrected/AUDIT.json",
+  "native_controls": 4,
+  "placements": 0,
+  "updates": 0,
+  "no_new_ik_controller": true,
+  "positive_placement_verification_pending": true
+}

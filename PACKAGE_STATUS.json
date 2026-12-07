@@ -1,0 +1,35 @@
+{
+  "source_checkout": "/Users/anikadixit/Desktop/ctrl_learning/harvest_isaac_rl",
+  "source_commit": "92a711af33f63d313c28c489f7060890cc15be76",
+  "includes_uncommitted_source": true,
+  "upstream_qflex_commit": "a028cfa76525a62bfb90d76c6f1535f697121383",
+  "reward_contract": "qflex_full_pick_place_reward_v2",
+  "readiness": "actor_development_and_software_validation",
+  "pending": [
+    "Representative native positive placement verification",
+    "Final experiment budgets and externally produced warm actor acceptance"
+  ],
+  "case_assets": "247 bundled scene and evidence files with immutable originals and verified relocation",
+  "verification": {
+    "software_tests_passed": 68,
+    "upstream_source_hashes": true,
+    "reset_bank_hash": true,
+    "physical_reset_source_hashes": true,
+    "native_collection_run": true,
+    "case_setup_result": "15 cases and 57 reset scenarios passed relocation and matched cold/warm preflight",
+    "source_files_verified_against_remote": 247,
+    "extracted_archive_relocation_passed": true,
+    "extracted_archive_cold_preflight_passed": true,
+    "warm_actor_compatibility_passed": true,
+    "relocated_receipt_tamper_rejected": true,
+    "working_usda_references_resolved": true,
+    "terminal_observation_regressions_passed": true,
+    "native_verification_attempt": "Corrected collision-path smoke completed and audit passed",
+    "fixed_collector_sha256": "79370c34126bc094cc1e63da552d3ef618d1e4ebe2edf75599f22cbff9d46b0a",
+    "native_reward_logging_passed": true,
+    "native_measured_terminal_replay_passed": true,
+    "native_controls": 4,
+    "native_placements": 0,
+    "native_updates": 0
+  }
+}

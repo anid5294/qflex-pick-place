@@ -1,0 +1,19 @@
+{
+  "url": "https://github.com/LNSGroup/Qflex",
+  "commit": "a028cfa76525a62bfb90d76c6f1535f697121383",
+  "unmodified_files": {
+    "relax/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "relax/algorithm/__init__.py": "b80abc704bc94e80512a610c19d6bf475250c5045163367357e03c0ebdd84199",
+    "relax/algorithm/base.py": "8ec75c4d125c3f40ddffcb0c286b5e68a15d3ed443e1ce979b21aebc9169e3f5",
+    "relax/algorithm/flow_exp.py": "b52b72ab998f83c08e62ad009dd4bd39b913e14bd47e6e51720c84f65f18ed8d",
+    "relax/network/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "relax/network/flow.py": "1a2bda6e0d06ff2c60bc5c46201a6350f04a6fb055b222d89da88a82fea69862",
+    "relax/network/blocks.py": "1a0625fd2c312c37334d120548ede161ec44ed87f135d76e3b1a40893bcd7823",
+    "relax/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "relax/utils/experience.py": "0613bd506b1e4ce0acd5bd3770047f42a102dfce646eb6deff32d2958ac99e96",
+    "relax/utils/flow_matching.py": "860c749135379002b02d15e25efa014856416e334a16c2f730ea40e9b3b45480",
+    "relax/utils/jax_utils.py": "8468dc65d6c5f1623220edf95559de60d297ee48b0bb007c31b9605abfaff7aa",
+    "relax/utils/persistence.py": "0327c10fe7482848e34b074167376b70b06681c3d858d8e9f69db057aa898810",
+    "relax/utils/typing_utils.py": "bade1e4f7c01390158c913fac335e0320f1aed15e5db6d83c476d894150ecbc4"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "controls": 4,
+  "updates": 0,
+  "placements": false,
+  "physical_failure": "unsafe_collision_before_contact_mapping",
+  "return_sum": -10.00251379278764,
+  "measured_terminal_successor_matches_checkpoint": true,
+  "terminal_mask_correct": true,
+  "finite_86d_observations": true,
+  "nonzero_approach_progress_observed": true,
+  "replay_continuity": true,
+  "checkpoint_reload": true,
+  "terminal_next_observation_max_change": 2.0,
+  "source_sha256": {
+    "scripts/train_qflex_full_task.py": "180115bee8f2be29d49ff448fe4aade0c91eff9d35dec954d6997dc0de966e37",
+    "harvest_rl/harvest_rl/training/qflex_full_task.py": "79370c34126bc094cc1e63da552d3ef618d1e4ebe2edf75599f22cbff9d46b0a"
+  },
+  "checkpoint_sha256": "4b721b346d8751ae3c9ecc28458597749d89fe483dd805aacc234cd1b8ced164",
+  "named_positive_placement_verified": false
+}
