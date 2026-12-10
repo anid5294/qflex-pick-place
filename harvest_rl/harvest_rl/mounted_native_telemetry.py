@@ -221,7 +221,23 @@ def inspected_target_stem_colliders(geometry, target_id):
     return colliders
 
 
-def inspect_collision_geometry(stage):
+def _batched_collider_extrema(vertices, matrix, path):
+    """Return actor-frame extrema of the actual collider vertices."""
+    import numpy as np
+
+    points = np.asarray(list(vertices) if isinstance(vertices, itertools.product)
+                        else vertices, dtype=np.float64)
+    if points.ndim != 2 or points.shape[1] != 3 or not len(points):
+        raise ValueError('Missing/nonfinite physical collider vertices: '+path)
+    # OpenUSD uses row vectors with translation in the last row.
+    transform = np.asarray(matrix, dtype=np.float64)
+    transformed = points @ transform[:3, :3] + transform[3, :3]
+    if not np.isfinite(transformed).all():
+        raise ValueError('Missing/nonfinite physical collider vertices: '+path)
+    return transformed.min(axis=0), transformed.max(axis=0)
+
+
+def inspect_collision_geometry(stage, *, batch_vertices=False):
     """Read native enabled collider ownership and actor-local envelopes once.
 
     Native actor poses subsequently drive these bounds; no stale USD world
@@ -291,10 +307,13 @@ def inspect_collision_geometry(stage):
                 raise ValueError('Unsupported physical collider geometry: '+str(shape.GetPath()))
             if vertices is None:continue
             matrix = transforms.GetLocalToWorldTransform(shape)*transforms.GetLocalToWorldTransform(actor).GetInverse()
-            transformed = [matrix.Transform(Gf.Vec3d(*v)) for v in vertices]
-            if not transformed or any(not math.isfinite(float(x)) for v in transformed for x in v):
-                raise ValueError('Missing/nonfinite physical collider vertices: '+str(shape.GetPath()))
-            points.extend(transformed)
+            if batch_vertices:
+                points.extend(_batched_collider_extrema(vertices, matrix, str(shape.GetPath())))
+            else:
+                transformed = [matrix.Transform(Gf.Vec3d(*v)) for v in vertices]
+                if not transformed or any(not math.isfinite(float(x)) for v in transformed for x in v):
+                    raise ValueError('Missing/nonfinite physical collider vertices: '+str(shape.GetPath()))
+                points.extend(transformed)
             # Actual leaf geometry is owned by the same verified collider
             # hierarchy, regardless of whether native reports name leaf or root.
             owners[str(shape.GetPath())] = actor_path
@@ -338,7 +357,9 @@ class NativeMountedTelemetryReader:
             raise ValueError("Reader cannot reattach/retry another scene")
         from omni.usd import get_context
         self.env = env
-        self.geometry = inspect_collision_geometry(stage)
+        diagnostic = getattr(env.cfg, 'dense_contact_review', None)
+        # External contact proofs bind the exact legacy geometry digest.
+        self.geometry = inspect_collision_geometry(stage, batch_vertices=diagnostic is not None)
         self.branch_colliders = inspected_branch_colliders(self.geometry)
         self.fruit_records = native_fruit_records(env, metadata_only=True)
         self.fruit_actors = tuple(r['body_id'] for r in self.fruit_records)
@@ -357,7 +378,6 @@ class NativeMountedTelemetryReader:
                 raise ValueError('Native fruit collider is not centred; explicit asset/frame review required')
             if any(abs((b-a)/2-e) > 1e-5 for a, b, e in zip(lo, hi, record['half_extents_m'])):
                 raise ValueError('Native fruit collider extents differ from frozen inventory')
-        diagnostic = getattr(env.cfg, 'dense_contact_review', None)
         if diagnostic is not None:
             # A first integrated diagnostic cannot already possess native proof
             # for its changed inventory. Reuse only the explicit measured impulse

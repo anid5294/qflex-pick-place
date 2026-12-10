@@ -159,7 +159,9 @@ def preflight(manifest_path, *, mode, seed, schedule_seed, episodes,
         failure_policy=failure_policy)
     binding.update(task_sha256=task_sha256, reward_contract=REWARD_CONTRACT,
                    learning_starts=learning_starts, experiment_sha256=experiment_sha256,
-                   experiment_profile=experiment_profile)
+                   experiment_profile=experiment_profile,
+                   native_telemetry_sha256=file_sha256(
+                       ROOT / "harvest_rl/harvest_rl/mounted_native_telemetry.py"))
     by_id = {c["case_id"]: c for c in manifest["cases"]}
     for cid in dict.fromkeys(binding["training_case_ids"] + binding["validation_case_ids"] + binding["test_case_ids"]):
         verify_native_case(by_id[cid])

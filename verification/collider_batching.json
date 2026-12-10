@@ -1,0 +1,93 @@
+{
+  "status": "passed",
+  "scenes": [
+    {
+      "tree": "seed21",
+      "case_id": "qf_train_seed21_fruit15_expand2_2",
+      "scenario_id": "qf_train_seed21_fruit15_expand2_2__r00",
+      "scalar_seconds": 30.295665871351957,
+      "batched_seconds": 1.187224954366684,
+      "speedup": 25.518050104929735,
+      "actor_bound_max_delta_m": 0,
+      "outcome": {
+        "success": false,
+        "physical_failure": true,
+        "deadline": false,
+        "administrative_cutoff": false,
+        "controls": 4,
+        "return_sum": -10.02745846044315,
+        "target_id": "15",
+        "stop_reason": "unsafe_collision_before_contact_mapping"
+      },
+      "controls": 4,
+      "observation_max_delta": 0,
+      "reward_term_max_delta": 0,
+      "raw_contact_windows": 5,
+      "raw_contacts_identical": true
+    },
+    {
+      "tree": "seed42",
+      "case_id": "qf_train_seed42_fruit39_expand2_1",
+      "scenario_id": "qf_train_seed42_fruit39_expand2_1__r00",
+      "scalar_seconds": 29.87375316116959,
+      "batched_seconds": 1.3640804160386324,
+      "speedup": 21.900287409685625,
+      "actor_bound_max_delta_m": 5.551115123125783e-17,
+      "outcome": {
+        "success": false,
+        "physical_failure": true,
+        "deadline": false,
+        "administrative_cutoff": false,
+        "controls": 4,
+        "return_sum": -10.0337011381899,
+        "target_id": "39",
+        "stop_reason": "unsafe_collision_before_contact_mapping"
+      },
+      "controls": 4,
+      "observation_max_delta": 0,
+      "reward_term_max_delta": 0,
+      "raw_contact_windows": 5,
+      "raw_contacts_identical": true
+    },
+    {
+      "tree": "seed7",
+      "case_id": "qf_train_seed7_fruit3_expand2_1",
+      "scenario_id": "qf_train_seed7_fruit3_expand2_1__r02",
+      "scalar_seconds": 30.271971905604005,
+      "batched_seconds": 1.6233341675251722,
+      "speedup": 18.648022391935882,
+      "actor_bound_max_delta_m": 0,
+      "outcome": {
+        "success": false,
+        "physical_failure": true,
+        "deadline": false,
+        "administrative_cutoff": false,
+        "controls": 5,
+        "return_sum": -10.013178077307737,
+        "target_id": "3",
+        "stop_reason": "unsafe_collision_before_contact_mapping"
+      },
+      "controls": 5,
+      "observation_max_delta": 0,
+      "reward_term_max_delta": 0,
+      "raw_contact_windows": 6,
+      "raw_contacts_identical": true
+    }
+  ],
+  "telemetry_sha256": "dac4dc933ece559d2c23c000335aed341f5c9965507f725b229d03e820b62d2f",
+  "training_smoke": {
+    "status": "bounded_collection_complete",
+    "transitions": 32,
+    "updates": 1,
+    "episodes": 7,
+    "placements": 0,
+    "physical_failures": 7,
+    "elapsed_worker_seconds": 22.92798165138811,
+    "median_scene_construction_seconds": 1.2659944323822856,
+    "checkpoint_sha256_verified": true,
+    "native_telemetry_sha256": "dac4dc933ece559d2c23c000335aed341f5c9965507f725b229d03e820b62d2f",
+    "max_parameter_change": 0.0003000497817993164
+  },
+  "software_tests_passed": 74,
+  "paired_seed_preflights_passed": 3
+}

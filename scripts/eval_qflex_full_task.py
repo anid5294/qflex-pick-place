@@ -32,6 +32,10 @@ def preflight(manifest_path, binding_path, checkpoint, *, split):
         raise ValueError("Training runner changed before evaluation")
     if binding["reward_sha256"] != file_sha256(ROOT / "harvest_rl/harvest_rl/training/qflex_full_task.py"):
         raise ValueError("Reward and physical collector changed before evaluation")
+    if binding.get("native_telemetry_sha256") is not None and (
+            binding["native_telemetry_sha256"]
+            != file_sha256(ROOT / "harvest_rl/harvest_rl/mounted_native_telemetry.py")):
+        raise ValueError("Native contact telemetry changed before evaluation")
     if not Path(checkpoint).is_file():
         raise ValueError("Missing frozen Qflex checkpoint")
     if binding.get("selection_policy") in ("fixed_final", "fixed_budget_final") and split == "test":

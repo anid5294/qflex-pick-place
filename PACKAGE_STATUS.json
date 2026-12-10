@@ -10,7 +10,7 @@
   ],
   "case_assets": "Bundled tree scenes, robot and apple assets, admission records, and reset scenarios",
   "verification": {
-    "software_tests_passed": 72,
+    "software_tests_passed": 74,
     "upstream_source_hashes": true,
     "reset_bank_hash": true,
     "physical_reset_source_hashes": true,
@@ -31,7 +31,8 @@
     "source_file_checksums_verified": 247,
     "paired_experiment_preflight": true,
     "numerical_recipe_updates": 3,
-    "experiment_actor_compatibility": true
+    "experiment_actor_compatibility": true,
+    "batched_geometry_native_parity": "verification/collider_batching.json"
   },
   "task": "Target apple pick and place into a mounted basket",
   "observation_dimension": 86,
