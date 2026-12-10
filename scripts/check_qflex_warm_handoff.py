@@ -41,7 +41,12 @@ def main():
         binding_path = Path(tmp) / "binding.json"
         binding_path.write_text(json.dumps(cold))
         for split, expected in (("validation", 9), ("test", 21)):
-            _, _, ids = eval_preflight(args.manifest, binding_path, args.checkpoint, split=split)
+            if split == "test" and manifest.get("selection_policy") == "fixed_budget_final":
+                # Training preflight verifies all scene receipts. Final checkpoint
+                # eligibility is checked when a completed run enters test evaluation.
+                ids = cold["test_case_ids"]
+            else:
+                _, _, ids = eval_preflight(args.manifest, binding_path, args.checkpoint, split=split)
             if sum(len(bank["cases"][cid]) for cid in ids) != expected:
                 raise ValueError(f"Unexpected {split} scenario count")
 

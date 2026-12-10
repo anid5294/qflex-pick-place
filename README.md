@@ -68,7 +68,8 @@ two inner Q-guidance steps, and discount 0.999. The configuration is defined in
 - `scripts/check_qflex_warm_handoff.py` validates actor compatibility and paired
   cold/warm configurations.
 
-Training requires a manifest, output directory, learner seed, schedule seed,
+Use the experiment launcher below for the versioned protocol. The underlying
+trainer accepts a manifest, output directory, learner seed, schedule seed,
 episode count, transition budget, episode control limit, and wall-time limit.
 The default command validates configuration. Add `--execute` to run simulation.
 Use `--help` for argument names and defaults.
@@ -76,6 +77,62 @@ Use `--help` for argument names and defaults.
 Warm initialization accepts a trusted `AcquisitionQflex` checkpoint with the
 same architecture. It copies the flow and reference actors and normalization
 state into a learner with fresh critics, optimizers, replay, and RL counters.
+
+## Experiment configuration
+
+`configs/harvest_training/comparison_v1.json` defines the shared training and
+evaluation protocol. Learner seeds 0, 1, and 2 pair with schedule seeds 1000,
+1001, and 1002 in both conditions.
+
+| Setting | Pilot | Comparison, per seed and condition |
+| --- | ---: | ---: |
+| Online transitions | 2,048 | 16,384 |
+| Wall-time ceiling | 6 hours | 48 hours |
+| Checkpoint interval | 512 controls | 2,048 controls |
+| Learner seeds | 0 | 0, 1, 2 |
+| Validation checkpoints | 0 and 2,048 | 0, 4,096, 8,192, 16,384 |
+| Final test | Disabled | Completed final checkpoint |
+
+Both profiles use one world, a 900-control episode limit, batches of 32,
+Adam with learning rate 0.0003, and one learner update per control after 256
+collected controls. Replay capacity is 16,384. The episode schedule allows up
+to one episode per transition, so frequent failures can consume the complete
+transition allowance. Ordinary policy failures end the episode and allow
+collection to continue. Infrastructure errors terminate the run.
+
+Prepare the manifest with the experiment checkpoint policy.
+
+```sh
+python scripts/prepare_cases.py --selection-policy fixed_budget_final --output outputs/scenes
+python scripts/run_qflex_experiment.py \
+  --manifest outputs/scenes/plan/test_tree_expansion_v5/comparison_manifest_v5.json \
+  --output outputs/cold_pilot_seed0 --profile pilot --mode cold --seed 0
+```
+
+The second command verifies the pilot configuration and prints the launch plan.
+Add `--execute` in the simulator environment to start training. After reviewing
+pilot learning and throughput, run `--profile comparison` with a fresh output
+directory for each seed. Warm runs additionally use `--mode actor_warm_start`
+and `--actor-checkpoint`. Both conditions start fresh RL learners.
+
+Use the initial checkpoint and scheduled checkpoints for deterministic
+validation on all nine validation scenarios. Evaluate the final checkpoint on
+all 21 test scenarios after completing the transition budget. Supply
+`--wall-seconds 7200` to `scripts/eval_qflex_full_task.py` for the evaluation
+ceiling. Validation measures progress, while final test uses the fixed endpoint.
+Incomplete runs are reported separately.
+
+Primary results give each test tree equal weight and report paired cold/warm
+differences for all three learner seeds. Include per-tree and per-scenario
+outcomes, returns, failures, online transitions, updates, runtime, and teacher
+collection/fitting costs. This initial budget requires a pilot assessment of
+learning. Any subsequent recipe change defines a new experiment version shared
+by both conditions.
+
+Qflex benchmark settings inform the optimizer and update schedule. The compact
+network, short replay warmup, discount and transition budgets are task-specific
+choices for this compute-bounded protocol. Their effectiveness is assessed by
+the pilot. [Qflex training details](https://arxiv.org/html/2601.19707v1#A2)
 
 ## Reward and success
 

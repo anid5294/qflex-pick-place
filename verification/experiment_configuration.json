@@ -1,0 +1,38 @@
+{
+  "seed_pairs": [
+    {
+      "seed": 0,
+      "schedule_seed": 1000,
+      "paired_preflight": true,
+      "transitions": 16384,
+      "expected_updates": 16129
+    },
+    {
+      "seed": 1,
+      "schedule_seed": 1001,
+      "paired_preflight": true,
+      "transitions": 16384,
+      "expected_updates": 16129
+    },
+    {
+      "seed": 2,
+      "schedule_seed": 1002,
+      "paired_preflight": true,
+      "transitions": 16384,
+      "expected_updates": 16129
+    }
+  ],
+  "numerical_updates": 3,
+  "finite_parameter_changes": true,
+  "synthetic_data": true,
+  "task_learning_claim": false,
+  "configuration": "configs/harvest_training/comparison_v1.json",
+  "configuration_sha256": "ed8b58de6d8626a00532a714dfe8a1f9ff1b1319e56a4648f4e8fb4a54c6f2c6",
+  "software_tests_passed": 72,
+  "actor_import_and_deterministic_parity_verified": true,
+  "simulator_training_started": false,
+  "native_profile_learning_to_be_measured_by_pilot": true,
+  "training_host_cold_pilot_preflight_passed": true,
+  "cold_pilot_expected_updates": 1793,
+  "launch_status": "prepared"
+}

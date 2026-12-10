@@ -22,7 +22,7 @@ def encoded(value):
     return (json.dumps(value, indent=2, allow_nan=False) + "\n").encode()
 
 
-def relocate(output):
+def relocate(output, *, selection_policy=None):
     """Copy assets and derive path-bound documents from checksum-verified originals."""
     source = ROOT / "cases/source"
     expected = json.loads((ROOT / "cases/SOURCE_HASHES.json").read_text())
@@ -68,6 +68,8 @@ def relocate(output):
     for iteration in range(64):
         derived = {name: rewrite(value) for name, value in documents.items()}
         manifest = derived[MANIFEST]
+        if selection_policy is not None:
+            manifest["selection_policy"] = selection_policy
         manifest["runtime_lock_path"] = str(output / ".simulation.lock")
         manifest["task_sha256"] = canonical_sha256(dict(
             observation=OBSERVATION_CONTRACT, reward=REWARD_CONTRACT,
@@ -112,6 +114,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True,
                         help="New directory for relocated assets, evidence and manifest")
+    parser.add_argument("--selection-policy", choices=("validation_best", "fixed_final", "fixed_budget_final"))
     args = parser.parse_args()
     output = args.output.resolve()
     if output.exists():
@@ -119,7 +122,7 @@ def main():
     output.parent.mkdir(parents=True, exist_ok=True)
     output.mkdir()
     try:
-        manifest = relocate(output)
+        manifest = relocate(output, selection_policy=args.selection_policy)
     except BaseException:
         # Only the new directory created by this invocation is removed.
         shutil.rmtree(output)

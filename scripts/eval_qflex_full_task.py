@@ -24,6 +24,8 @@ def preflight(manifest_path, binding_path, checkpoint, *, split):
         raise ValueError("Evaluation split must be validation or test")
     manifest = load_manifest(manifest_path)
     binding = json.loads(Path(binding_path).read_text())
+    if split == "test" and binding.get("experiment_profile") == "pilot":
+        raise ValueError("Pilot runs use validation cases only")
     if binding["manifest_sha256"] != canonical_sha256(manifest):
         raise ValueError("Evaluation case list differs from training")
     if binding["runner_sha256"] != file_sha256(ROOT / "scripts/train_qflex_full_task.py"):
@@ -32,7 +34,7 @@ def preflight(manifest_path, binding_path, checkpoint, *, split):
         raise ValueError("Reward and physical collector changed before evaluation")
     if not Path(checkpoint).is_file():
         raise ValueError("Missing frozen Qflex checkpoint")
-    if binding.get("selection_policy") == "fixed_final":
+    if binding.get("selection_policy") in ("fixed_final", "fixed_budget_final") and split == "test":
         result_path = Path(binding_path).parent / "RESULT.json"
         if not result_path.is_file():
             raise ValueError("Fixed-final evaluation requires completed training result")
@@ -53,6 +55,19 @@ def preflight(manifest_path, binding_path, checkpoint, *, split):
     if bank is not None and binding.get("reset_variation_sha256")!=manifest["reset_variation"]["sha256"]:
         raise ValueError("Evaluation reset bank differs from training")
     return manifest, binding, ids
+
+
+def evaluation_metrics(outcomes):
+    if not outcomes:
+        raise ValueError("Evaluation requires at least one outcome")
+    groups = {}
+    for row in outcomes:
+        groups.setdefault(row["tree_id"], []).append(row)
+    per_tree = {tree: dict(episodes=len(rows), successes=sum(row["success"] for row in rows),
+                          success_rate=sum(row["success"] for row in rows) / len(rows))
+                for tree, rows in sorted(groups.items())}
+    return dict(per_tree=per_tree,
+                tree_balanced_success_rate=sum(row["success_rate"] for row in per_tree.values()) / len(per_tree))
 
 
 def execute(manifest, binding, ids, checkpoint, output):
@@ -98,7 +113,8 @@ def execute(manifest, binding, ids, checkpoint, output):
                 result = collect_episode(handle, learner, review, asset,
                     output / f"case{index:04d}_qflex.jsonl", deterministic=True,
                     task_limit_controls=binding["episode_limit_controls"])
-                outcomes.append(dict(case_id=cid, scenario_id=scenario["scenario_id"] if scenario else None, **result))
+                outcomes.append(dict(case_id=cid, tree_id=case["tree_id"],
+                    scenario_id=scenario["scenario_id"] if scenario else None, **result))
             finally:
                 handle.close()
         if (learner.updates != updates or len(learner.replay) != replay_rows
@@ -108,7 +124,8 @@ def execute(manifest, binding, ids, checkpoint, output):
             checkpoint_sha256=checkpoint_sha, manifest_sha256=binding["manifest_sha256"],
             cases=len(requests), parent_cases=len(ids),
             frozen_updates=updates, frozen_replay_rows=replay_rows,
-            successes=sum(row["success"] for row in outcomes), outcomes=outcomes)
+            successes=sum(row["success"] for row in outcomes), outcomes=outcomes,
+            **evaluation_metrics(outcomes))
         (output / "RESULT.json").write_text(json.dumps(summary, indent=2, allow_nan=False) + "\n")
         return summary
     finally:
@@ -123,8 +140,11 @@ def main(argv=None):
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--split", choices=("validation", "test"), required=True)
     parser.add_argument("--execute", action="store_true")
+    parser.add_argument("--wall-seconds", type=int, default=None)
     parser.add_argument("--worker", action="store_true", help=argparse.SUPPRESS)
     args = parser.parse_args(argv)
+    if args.wall_seconds is not None and args.wall_seconds < 1:
+        parser.error("--wall-seconds must be positive")
     manifest, binding, ids = preflight(args.manifest, args.binding, args.checkpoint, split=args.split)
     if not args.execute:
         print(json.dumps(dict(status="preflight_pass", split=args.split,
@@ -157,7 +177,8 @@ def main(argv=None):
             child = subprocess.Popen(command, stdout=log, stderr=subprocess.STDOUT,
                                      start_new_session=True)
             try:
-                exit_code = child.wait(timeout=binding["wall_seconds"])
+                exit_code = child.wait(timeout=min(binding["wall_seconds"],
+                    args.wall_seconds if args.wall_seconds is not None else binding["wall_seconds"]))
             except subprocess.TimeoutExpired:
                 timed_out = True
                 os.killpg(child.pid, signal.SIGTERM)

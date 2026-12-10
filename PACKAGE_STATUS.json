@@ -2,14 +2,15 @@
   "source_commit": "92a711af33f63d313c28c489f7060890cc15be76",
   "upstream_qflex_commit": "a028cfa76525a62bfb90d76c6f1535f697121383",
   "reward_contract": "qflex_full_pick_place_reward_v2",
-  "readiness": "actor_development_and_software_validation",
+  "readiness": "cold_pilot_launch_prepared",
   "pending": [
+    "Pilot assessment of learning and simulator throughput",
     "Representative native positive placement verification",
-    "Final experiment budgets and externally produced warm actor acceptance"
+    "Externally produced warm actor acceptance for the comparison"
   ],
   "case_assets": "Bundled tree scenes, robot and apple assets, admission records, and reset scenarios",
   "verification": {
-    "software_tests_passed": 68,
+    "software_tests_passed": 72,
     "upstream_source_hashes": true,
     "reset_bank_hash": true,
     "physical_reset_source_hashes": true,
@@ -27,7 +28,10 @@
     "native_placements": 0,
     "native_updates": 0,
     "collector_sha256": "79370c34126bc094cc1e63da552d3ef618d1e4ebe2edf75599f22cbff9d46b0a",
-    "source_file_checksums_verified": 247
+    "source_file_checksums_verified": 247,
+    "paired_experiment_preflight": true,
+    "numerical_recipe_updates": 3,
+    "experiment_actor_compatibility": true
   },
   "task": "Target apple pick and place into a mounted basket",
   "observation_dimension": 86,
@@ -35,5 +39,6 @@
   "initialization_modes": [
     "cold",
     "actor_warm_start"
-  ]
+  ],
+  "experiment_configuration": "configs/harvest_training/comparison_v1.json"
 }

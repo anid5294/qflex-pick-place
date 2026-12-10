@@ -1,0 +1,109 @@
+{
+  "schema": "qflex_experiment_v1",
+  "experiment": "cold_vs_ik_actor_initialization_v1",
+  "worlds": 1,
+  "selection_policy": "fixed_budget_final",
+  "seed_pairs": [
+    {
+      "learner_seed": 0,
+      "schedule_seed": 1000
+    },
+    {
+      "learner_seed": 1,
+      "schedule_seed": 1001
+    },
+    {
+      "learner_seed": 2,
+      "schedule_seed": 1002
+    }
+  ],
+  "learner": {
+    "obs_dim": 86,
+    "hidden_sizes": [
+      64,
+      64
+    ],
+    "flow_steps": 4,
+    "gradient_steps": 2,
+    "capacity": 16384,
+    "gamma": 0.999,
+    "contract_name": "qflex_full_pick_place_86_v1"
+  },
+  "training": {
+    "update_interval": 1,
+    "learning_starts": 256,
+    "episode_limit_controls": 900,
+    "failure_policy": "task_failures_within_budget_v1"
+  },
+  "profiles": {
+    "pilot": {
+      "learner_seeds": [
+        0
+      ],
+      "transition_budget": 2048,
+      "episodes": 2048,
+      "wall_seconds": 21600,
+      "checkpoint_every": 512,
+      "validation_transitions": [
+        0,
+        2048
+      ],
+      "final_test": false
+    },
+    "comparison": {
+      "learner_seeds": [
+        0,
+        1,
+        2
+      ],
+      "transition_budget": 16384,
+      "episodes": 16384,
+      "wall_seconds": 172800,
+      "checkpoint_every": 2048,
+      "validation_transitions": [
+        0,
+        4096,
+        8192,
+        16384
+      ],
+      "final_test": true
+    }
+  },
+  "evaluation": {
+    "wall_seconds": 7200,
+    "policy": "deterministic",
+    "validation_scenarios": 9,
+    "test_scenarios": 21,
+    "primary_metric": "equal_weight_mean_of_per_tree_placement_success_rates",
+    "comparison": "paired_differences_by_learner_seed",
+    "checkpoint_selection": "completed_final_transition_budget",
+    "incomplete_runs": "report_separately_without_final_test_scoring",
+    "costs": [
+      "online_transitions",
+      "learner_updates",
+      "elapsed_seconds",
+      "teacher_collection",
+      "teacher_fitting"
+    ]
+  },
+  "rationale": {
+    "scope": "Compute-bounded initial comparison requiring pilot assessment of learning and throughput.",
+    "seeds": "Three paired runs provide an initial estimate of variability; statistical power depends on observed effects.",
+    "budget": "Review the pilot before freezing the scored comparison. Changes apply to a new shared experiment version.",
+    "updates": "One learner update per control after 256 samples supports learning between expensive resets.",
+    "architecture": "Preserves the established teacher actor interface. Replay can retain the complete comparison run.",
+    "evaluation": "Validation monitors training. Final test uses the endpoint fixed by equal online transition budgets.",
+    "limits": "These settings are a starting protocol; task convergence and optimality require empirical evidence.",
+    "worlds": "The native full-inventory telemetry and reset path supports one world per worker."
+  },
+  "sources": [
+    "https://github.com/LNSGroup/Qflex/blob/a028cfa76525a62bfb90d76c6f1535f697121383/scripts/train.py",
+    "https://arxiv.org/abs/2601.19707",
+    "https://arxiv.org/abs/1709.06560"
+  ],
+  "optimizer": {
+    "algorithm": "adam",
+    "learning_rate": 0.0003,
+    "batch_size": 32
+  }
+}

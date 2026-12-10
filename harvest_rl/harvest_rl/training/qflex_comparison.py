@@ -15,7 +15,7 @@ from pathlib import Path
 SCHEMA = "qflex_pick_place_comparison_v1"
 SPLITS = ("train", "validation", "test")
 INIT_MODES = ("cold", "actor_warm_start")
-SELECTION_POLICIES = ("validation_best", "fixed_final")
+SELECTION_POLICIES = ("validation_best", "fixed_final", "fixed_budget_final")
 
 
 def canonical_sha256(value):
