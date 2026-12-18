@@ -159,16 +159,3 @@ and physically supported and settled inside the basket. Evaluation reports
 placement success, episode return, and failure reasons. Compare paired seeds
 at equal online transition budgets and include teacher collection and fitting
 in warm-start compute costs.
-
-## Verification and licenses
-
-Software tests cover reward accounting, replay, checkpoint handling, scene
-integrity, reset bounds, and placement verification. Recorded native checks
-cover scene loading, reward logging, collision termination, and terminal replay.
-A positive native placement check is required before interpreting success rates.
-Reward weights require validation for the selected training budget.
-
-`PACKAGE_STATUS.json` lists supported interfaces and verification coverage.
-`SOURCE_SHA256SUMS` records packaged file hashes. Bundled evidence is stored in
-`cases/source` and `verification`. Source and license files accompany assets.
-The Qflex implementation and Apache-2.0 license are in `third_party/qflex`.
