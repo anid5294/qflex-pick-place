@@ -3,15 +3,14 @@
 A batched port of ``update_metrics`` (orchard_pick/mdp.py), ``HarvestEvidence``
 (orchard_pick/interaction.py), ``opposing_contact`` (orchard_pick/contact.py) and
 ``settled_in_basket`` (orchard_pick/layout.py), for the OrchardBench ("measured") task.
-Pure torch, no simulator imports, so it can be tested against the original code
-(tests/test_task_logic.py).
+The mounted task uses direction-independent carry. Other tasks retain the original lift rule.
 
 Per control step it decides:
 
 * failure ``detached_without_sustained_grasp``: the stem broke while there was no recent
   sustained opposing (thumb vs finger) grip;
-* ``carried``: detached, gripped, lifted 6 cm above its tree position with the palm within
-  18 cm, for 10 consecutive steps;
+* ``carried``: detached, gripped, moved 6 cm from detachment with stable palm-relative
+  position for 10 consecutive qualifying steps (mounted task);
 * ``released``: carried, then hand open, no finger contact and palm > 18 cm away;
 * ``success``: carried + released + basket floor bears >= 40 % of the apple's weight + the
   apple rests inside the walls on the floor, held for 30 consecutive steps;
@@ -54,6 +53,9 @@ class HarvestParams:
     success_hold_steps: int = 30
     drop_height: float = 0.40
     gravity: float = 9.81
+    mounted_carry: bool = False
+    carry_distance: float = .06
+    max_pocket_drift: float = .018
 
 
 class HarvestTracker:
@@ -65,7 +67,11 @@ class HarvestTracker:
         self.contact_steps = torch.zeros(n, dtype=torch.long, device=device)
         self.contact_age = torch.full((n,), 1_000_000, dtype=torch.long, device=device)
         self.detached_seen = torch.zeros(n, dtype=torch.bool, device=device)
-        self.lift_steps = torch.zeros(n, dtype=torch.long, device=device)
+        self.carry_streak = torch.zeros(n, dtype=torch.long, device=device)
+        self.detach_position = torch.zeros(n, 3, device=device)
+        self.grip_origin = torch.zeros_like(self.detach_position)
+        self.pocket = torch.zeros_like(self.detach_position)
+        self.tracking_grip = torch.zeros(n, dtype=torch.bool, device=device)
         self.carried = torch.zeros(n, dtype=torch.bool, device=device)
         self.released = torch.zeros(n, dtype=torch.bool, device=device)
         self.hold_steps = torch.zeros(n, dtype=torch.long, device=device)
@@ -83,12 +89,34 @@ class HarvestTracker:
     def reset(self, env_ids):
         for buf, value in (
             (self.contact_steps, 0), (self.contact_age, 1_000_000), (self.detached_seen, False),
-            (self.lift_steps, 0), (self.carried, False), (self.released, False), (self.hold_steps, 0),
+            (self.detach_position, 0.), (self.grip_origin, 0.), (self.pocket, 0.), (self.tracking_grip, False),
+            (self.carry_streak, 0), (self.carried, False), (self.released, False), (self.hold_steps, 0),
             (self.evidence_failure, False), (self.failure, NO_FAILURE), (self.success, False), (self.opposing_contact, False),
             (self.grasp_contact, False), (self.supported, False), (self.settled, False),
             (self.opened, False), (self.hand_distance, 0.0),
         ):
             buf[env_ids] = value
+
+    def _controlled_transport(self, first_detach, apple, palm, quat, held):
+        """Count net displacement while the same grip transports the fruit."""
+        if quat is None:
+            raise ValueError("Mounted carry requires measured palm orientation")
+        # Rotate apple minus palm into the palm frame using inverse xyzw.
+        q = -quat[:, :3]
+        offset = apple - palm
+        twice = 2 * torch.linalg.cross(q, offset)
+        local = offset + quat[:, 3:] * twice + torch.linalg.cross(q, twice)
+        held = held & ((torch.linalg.vector_norm(quat, dim=1) - 1).abs() < .001)
+        self.detach_position = torch.where(first_detach[:, None], apple, self.detach_position)
+        slip = torch.linalg.vector_norm(local - self.pocket, dim=1) > self.p.max_pocket_drift
+        start = held & (~self.tracking_grip | slip | first_detach)
+        self.tracking_grip = held
+        self.pocket = torch.where(start[:, None], local, self.pocket)
+        self.grip_origin = torch.where(start[:, None], apple, self.grip_origin)
+        # Regrasp is allowed, but motion during free fall never counts.
+        moved = torch.linalg.vector_norm(apple - self.detach_position, dim=1)
+        controlled = torch.linalg.vector_norm(apple - self.grip_origin, dim=1)
+        return held & (moved >= self.p.carry_distance) & (controlled >= self.p.carry_distance)
 
     def update(
         self,
@@ -101,13 +129,12 @@ class HarvestTracker:
         finger_forces: torch.Tensor,  # (n, j) per opposing finger link [N]
         basket_normal_force_z: torch.Tensor,  # (n,) basket floor force on apple, world z [N]
         hand_joint_pos: torch.Tensor,  # (n, h) grasping hand joints [rad]
+        palm_quat_xyzw: torch.Tensor | None = None,
         finite: torch.Tensor,  # (n,) bool, robot + apple state finite
     ) -> None:
         p = self.p
         hand_distance = torch.linalg.norm(palm_pos - apple_pos, dim=-1)
-        lifted = detached & (apple_pos[:, 2] > p.apple_rest_height + p.lift_height) & (
-            hand_distance < p.lift_hand_distance
-        )
+        near = hand_distance < p.lift_hand_distance
 
         contact = (thumb_forces.max(-1).values >= p.contact_threshold) & (
             finger_forces.max(-1).values >= p.contact_threshold
@@ -121,8 +148,13 @@ class HarvestTracker:
         first_detach = detached & ~self.detached_seen
         self.evidence_failure |= first_detach & ~recent
         self.detached_seen |= detached
-        self.lift_steps = torch.where(detached & lifted & recent, self.lift_steps + 1, torch.zeros_like(self.lift_steps))
-        self.carried |= (self.lift_steps >= p.carry_steps) & ~self.evidence_failure
+        if p.mounted_carry:
+            qualifies = self._controlled_transport(first_detach, apple_pos, palm_pos, palm_quat_xyzw,
+                                                   finite & detached & near & grasp_contact)
+        else:
+            qualifies = detached & recent & near & (apple_pos[:, 2] > p.apple_rest_height + p.lift_height)
+        self.carry_streak = torch.where(qualifies, self.carry_streak + 1, 0)
+        self.carried |= (self.carry_streak >= p.carry_steps) & ~self.evidence_failure
 
         supported = basket_normal_force_z > p.apple_mass * p.gravity * p.support_fraction
         opened = hand_joint_pos.abs().max(-1).values < p.hand_open_threshold

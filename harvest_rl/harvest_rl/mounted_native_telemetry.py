@@ -14,7 +14,7 @@ import math
 import re
 from pathlib import Path
 
-from .mounted_basket_verifier import (BasketFrame, ContactObservation, FruitObservation,
+from .mounted_basket_verifier import (BasketFrame, ContactObservation, FloorContact, FruitObservation,
                                      ReleaseObservation, rotate)
 from .mounted_contact_reports import ContactReportBuffer, NativePhysxReportSource
 
@@ -70,7 +70,7 @@ def separation_lower_bound(box0, box1):
 
 
 def contacts_from_window(window, *, fruit_actor, basket_actor, basket_colliders,
-                         collider_owners, impulse_on_actor0_sign):
+                         collider_owners, impulse_on_actor0_sign, floor_contact_id):
     """Impulse sum / ACTUAL full control interval, retaining floor/wall identity.
 
     The sign and world-frame convention require external physical calibration;
@@ -82,6 +82,9 @@ def contacts_from_window(window, *, fruit_actor, basket_actor, basket_colliders,
         raise ValueError("Incomplete native report interval")
     if type(window.physics_steps) is not int or window.physics_steps < 1:
         raise ValueError("Missing actual physics-step count")
+    if floor_contact_id not in basket_colliders or collider_owners.get(floor_contact_id) != basket_actor:
+        raise ValueError("Unknown basket floor collider")
+    floor_steps, floor_gaps = set(), []
     total, step_contact_strength = {}, {}
     for row in window.contacts:
         if (collider_owners.get(row.collider0) != row.actor0
@@ -93,6 +96,9 @@ def contacts_from_window(window, *, fruit_actor, basket_actor, basket_colliders,
         actor = row.actor1 if fruit_is_zero else row.actor0
         collider = row.collider1 if fruit_is_zero else row.collider0
         endpoint = collider if actor == basket_actor else actor
+        if actor == basket_actor and collider == floor_contact_id:
+            floor_steps.add(row.physics_step)
+            floor_gaps.append(row.separation_m)
         if actor == basket_actor and collider not in basket_colliders:
             raise ValueError("Unclassified compound basket contact; do not guess floor")
         sign = impulse_on_actor0_sign*(1 if fruit_is_zero else -1)
@@ -105,8 +111,14 @@ def contacts_from_window(window, *, fruit_actor, basket_actor, basket_colliders,
     hand_peak = {}
     for (actor, _), strength in step_contact_strength.items():
         hand_peak[actor] = max(hand_peak.get(actor, 0.), strength/(window.duration_s/window.physics_steps))
+    floor = None
+    if floor_steps:
+        continuous = (len(floor_steps) == window.physics_steps
+                      and max(floor_steps)-min(floor_steps)+1 == window.physics_steps)
+        floor = FloorContact(min(floor_gaps), max(floor_gaps), continuous)
     return tuple(ContactObservation(window.time_s, fruit_actor, endpoint,
-                 tuple(x/window.duration_s for x in impulse)) for endpoint, impulse in sorted(total.items())), hand_peak
+                 tuple(x/window.duration_s for x in impulse), floor if endpoint == floor_contact_id else None)
+                 for endpoint, impulse in sorted(total.items())), hand_peak
 
 
 def compare_raw_contact_direction(window, *, fruit_actor, sensor_forces, last_physics_step,
@@ -161,7 +173,7 @@ class SafetyPolicy:
 
 def measured_safety(window, *, robot_actors, hand_actors, fruit_actor, basket_actor,
                     root_position_w_m, root_orientation_xyzw, expected_root_height_m, policy, fruit_actors=(),
-                    collider_owners=None, branch_colliders=(), target_stem_colliders=()):
+                    collider_owners=None, branch_colliders=(), target_stem_colliders=(), brush_budget=None):
     position = vector(root_position_w_m)
     up = rotate(root_orientation_xyzw, (0., 0., 1.))
     tilt = math.acos(max(-1., min(1., up[2])))
@@ -170,6 +182,10 @@ def measured_safety(window, *, robot_actors, hand_actors, fruit_actor, basket_ac
     unexpected, accepted_branches = [], []
     branch_colliders, target_stem_colliders = set(branch_colliders), set(target_stem_colliders)
     allowlisted_wood = branch_colliders | target_stem_colliders
+    if brush_budget is not None:
+        from .training.finger_clearance import FINGERS, within_budget
+        fingers = {x for x in hand_actors if x.rsplit('/',1)[-1] in FINGERS}
+        loads = {}
     for row in window.contacts:
         pair = frozenset((row.actor0, row.actor1))
         intentional_fruit = ((fruit_actor in pair and bool(pair & set(hand_actors)))
@@ -178,6 +194,10 @@ def measured_safety(window, *, robot_actors, hand_actors, fruit_actor, basket_ac
         peak = math.sqrt(sum(x*x for x in row.impulse_w_ns))/(window.duration_s/window.physics_steps)
         branch_contact = (is_exact_branch_contact(row, collider_owners, robot_actors, allowlisted_wood)
                           if collider_owners is not None and allowlisted_wood else False)
+        if branch_contact and brush_budget is not None:
+            branch_contact = bool(pair & fingers)
+            if branch_contact:
+                loads[row.physics_step] = loads.get(row.physics_step, 0.) + peak
         if branch_contact:
             contact_kind = ('target_stem' if row.collider0 in target_stem_colliders
                             or row.collider1 in target_stem_colliders else 'branch')
@@ -189,7 +209,19 @@ def measured_safety(window, *, robot_actors, hand_actors, fruit_actor, basket_ac
         if monitored and not intentional_fruit and pair not in allowed and not branch_contact and peak > policy.unapproved_contact_force_n:
             unexpected.append(dict(actor0=row.actor0, actor1=row.actor1, collider0=row.collider0,
                                    collider1=row.collider1, peak_force_n=peak, physics_step=row.physics_step))
+    brush = False
+    if brush_budget is not None:
+        hits = [v for v in loads.values() if v > policy.unapproved_contact_force_n]
+        if hits:
+            brush_budget['steps'] += len(hits)
+            brush_budget['impulse'] += sum(hits) * (window.duration_s / window.physics_steps)
+            if within_budget(max(hits), brush_budget['impulse'], brush_budget['steps']):
+                brush = not unexpected
+            else:
+                unexpected.extend(accepted_branches)
+                accepted_branches = []
     return dict(sample=window.sample, time_s=window.time_s, fallen=bool(fallen),
+                **({"finger_brush":brush} if brush_budget is not None else {}),
                 unsafe_collision=bool(unexpected), unexpected_contacts=unexpected,
                 accepted_branch_contacts=accepted_branches,
                 root_tilt_rad=tilt, root_height_m=position[2])
@@ -480,6 +512,7 @@ class NativeMountedTelemetryReader:
         for record in records:
             actor, target, data = record['body_id'], record['target_id'], record['object'].data
             contacts, peaks = contacts_from_window(self.window, fruit_actor=actor,
+                floor_contact_id=env._mounted_plan['contact_ids']['floor_contact_id'],
                 basket_actor=self.basket_actor, basket_colliders={s['path'] for s in env._mounted_plan['shapes']},
                 collider_owners=self.geometry['collider_owners'], impulse_on_actor0_sign=self.impulse_sign)
             fruit_motion = motion_at_frame_origin(time_s=time_s, position_w_m=_row(data.root_pos_w),
@@ -505,21 +538,28 @@ class NativeMountedTelemetryReader:
         return BasketFrame(sample, time_s, self.basket_actor, basket_motion,
             tuple(observations), tuple(releases), tuple(all_contacts.values()), self.contact_mapping_verified, self.calibration_reference, True)
 
+    def enable_finger_brushes(self):
+        if self.allow_robot_branch_contact or hasattr(self, "brush_budget"):
+            raise ValueError("Require a fresh strict native episode")
+        self.brush_budget = dict(steps=0, impulse=0.)
+
     def safety(self, env, sample, time_s):
         self._fresh(env, sample, time_s)
         from .compat import as_torch, canonical_quat
         from .orchard_mounted_env import _row
         origin = _row(env.scene.env_origins)
         expected_height = env.cfg.scene.robot.init_state.pos[2]+origin[2]
+        budget = getattr(self, "brush_budget", None)
+        wood = self.allow_robot_branch_contact or budget is not None
         result = measured_safety(self.window, robot_actors=self.robot_actors, hand_actors=self.hand_actor_ids,
             fruit_actor=next(r['body_id'] for r in native_fruit_records(env) if r['target_id'] == active_fruit_id(env)),
             fruit_actors=self.fruit_actors, basket_actor=self.basket_actor,
             root_position_w_m=_row(env._robot.data.root_pos_w),
             root_orientation_xyzw=_row(canonical_quat(as_torch(env._robot.data.root_quat_w))),
-            expected_root_height_m=expected_height, policy=self.safety_policy,
-            collider_owners=self.geometry['collider_owners'] if self.allow_robot_branch_contact else None,
-            branch_colliders=self.branch_colliders if self.allow_robot_branch_contact else (),
+            expected_root_height_m=expected_height, policy=self.safety_policy, brush_budget=budget,
+            collider_owners=self.geometry['collider_owners'] if wood else None,
+            branch_colliders=self.branch_colliders if wood else (),
             target_stem_colliders=(inspected_target_stem_colliders(
-                self.geometry, active_fruit_id(env)) if self.allow_robot_branch_contact else ()))
+                self.geometry, active_fruit_id(env)) if wood else ()))
         result['source_reference'] = self.calibration_reference
         return result

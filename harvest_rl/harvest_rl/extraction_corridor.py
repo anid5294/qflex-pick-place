@@ -24,8 +24,10 @@ def _distance(point, a, b):
 
 
 def select_corridor(start, basket, root, branches, radius, lift_z, palm_offset=None, sample_step=.005):
-    """Return a deterministic 3-leg route, or fail closed with ``ValueError``.
+    """Return a deterministic route, or fail closed with ``ValueError``.
 
+    With lift_z=None screen the segment from extraction directly to the
+    supplied release waypoint, with no intervening lift.
     All inputs are world-frame metres. ``root`` is the arm reach-sphere centre;
     ``palm_offset`` is the fixed world-frame vector from fruit to palm. Sampling
     is at most 5 mm, with a half-step clearance allowance between samples.
@@ -35,7 +37,9 @@ def select_corridor(start, basket, root, branches, radius, lift_z, palm_offset=N
     start, basket, root = (_point(v, n) for v, n in
                            ((start, "start"), (basket, "basket"), (root, "root")))
     offset = _point(palm_offset, "palm_offset") if palm_offset is not None else None
-    radius, lift_z = float(radius), float(lift_z)
+    radius = float(radius)
+    direct = lift_z is None
+    lift_z = start[2] if direct else float(lift_z)
     if not math.isfinite(sample_step) or not 0 < sample_step <= .005:
         raise ValueError("sample_step must be finite and at most5mm")
     if not math.isfinite(radius) or radius <= 0 or not math.isfinite(lift_z) or lift_z < start[2]:
@@ -56,7 +60,7 @@ def select_corridor(start, basket, root, branches, radius, lift_z, palm_offset=N
             evaluated += 1
             extract = (start[0]+length*math.cos(angle), start[1]+length*math.sin(angle), start[2])
             lift = (extract[0], extract[1], lift_z)
-            route = (start, extract, lift, (basket[0], basket[1], lift_z))
+            route = (start, extract, basket) if direct else (start, extract, lift, (basket[0], basket[1], lift_z))
             # Reject sphere intersections continuously, including inner sphere.
             if any(max(math.dist(a, root), math.dist(b, root)) > .65 or
                    _distance(root, a, b) < .20 for a, b in zip(route, route[1:])):
@@ -98,7 +102,7 @@ def select_corridor(start, basket, root, branches, radius, lift_z, palm_offset=N
                 distance = sum(math.dist(a, b) for a, b in zip(route, route[1:]))
                 # Quantized score avoids floating round-off changing symmetric ties.
                 score = (round(distance-.1*min(clearance, .05), 12), direction, length)
-                result = dict(extraction_goal=extract, lift_goal=lift,
+                result = dict(extraction_goal=extract, lift_goal=None if direct else lift,
                               clearance_m=clearance, palm_clearance_m=palm_clearance,
                               path_length_m=distance)
                 if best is None or score < best[0]:

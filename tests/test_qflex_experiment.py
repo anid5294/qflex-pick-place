@@ -111,6 +111,11 @@ class ExperimentTests(unittest.TestCase):
             binding = dict(manifest_sha256=canonical_sha256(manifest),
                 runner_sha256=file_sha256(ROOT / "scripts/train_qflex_full_task.py"),
                 reward_sha256=file_sha256(ROOT / "harvest_rl/harvest_rl/training/qflex_full_task.py"),
+                carry_rule="controlled_displacement_v1",
+                carry_sources={name: file_sha256(ROOT / "harvest_rl/harvest_rl" / name)
+                               for name in ("task_logic.py", "orchard_env.py")},
+                basket_verifier_sha256=file_sha256(ROOT / "harvest_rl/harvest_rl/mounted_basket_verifier.py"),
+                native_telemetry_sha256=file_sha256(ROOT / "harvest_rl/harvest_rl/mounted_native_telemetry.py"),
                 selection_policy="fixed_budget_final", experiment_profile="comparison",
                 transition_budget=100,
                 test_case_ids=[case["case_id"] for case in manifest["cases"] if case["split"]=="test"],
@@ -120,6 +125,15 @@ class ExperimentTests(unittest.TestCase):
             with patch("train_qflex_full_task.verify_native_case"), \
                  patch("qflex_reset_variation.load_bank", return_value=None):
                 evaluator.preflight(manifest_path, binding_path, checkpoint, split="validation")
+                for key, reason in (("carry_rule", "carry rule"), ("carry_sources", "carry rule"),
+                                    ("basket_verifier_sha256", "basket verifier"),
+                                    ("native_telemetry_sha256", "contact telemetry")):
+                    changed = dict(binding)
+                    changed[key] = "0"*64
+                    binding_path.write_text(json.dumps(changed))
+                    with self.assertRaisesRegex(ValueError, reason):
+                        evaluator.preflight(manifest_path, binding_path, checkpoint, split="validation")
+                binding_path.write_text(json.dumps(binding))
                 with self.assertRaisesRegex(ValueError, "completed training result"):
                     evaluator.preflight(manifest_path, binding_path, checkpoint, split="test")
                 result = dict(status="wall_time_budget", transitions=50,

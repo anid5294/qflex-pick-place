@@ -22,8 +22,8 @@ def encoded(value):
     return (json.dumps(value, indent=2, allow_nan=False) + "\n").encode()
 
 
-def relocate(output, *, selection_policy=None):
-    """Copy assets and derive path-bound documents from checksum-verified originals."""
+def derive(output, *, selection_policy=None):
+    """Derive path-bound documents from checksum-verified originals."""
     source = ROOT / "cases/source"
     expected = json.loads((ROOT / "cases/SOURCE_HASHES.json").read_text())
     original = {}
@@ -87,6 +87,21 @@ def relocate(output, *, selection_policy=None):
         previous = serialized
     else:
         raise ValueError("Relocation digests did not converge")
+    return original, serialized
+
+
+def verify_curriculum_relocation(manifest, bank):
+    """Only translate native screen parents for an exact v5 relocation."""
+    root = Path(manifest["reset_variation"]["path"]).parents[2]
+    _, documents = derive(root, selection_policy="fixed_budget_final")
+    if manifest != json.loads(documents[MANIFEST]) or bank != json.loads(documents[BANK]):
+        raise ValueError("Expected an exact fixed-budget relocation of the bundled scenes")
+
+
+def relocate(output, *, selection_policy=None):
+    original, serialized = derive(output, selection_policy=selection_policy)
+    expected = json.loads((ROOT / "cases/SOURCE_HASHES.json").read_text())
+    source_manifest = json.loads(original[MANIFEST])
     for name, data in original.items():
         target = output / name
         target.parent.mkdir(parents=True, exist_ok=True)

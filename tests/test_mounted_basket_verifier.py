@@ -59,6 +59,74 @@ def settle(v, make_frame=frame, start=0, count=3):
     return results[-1]
 
 
+class FloorMeasurementTests(unittest.TestCase):
+    def rotated(self, i, *, gap=(0., 0.), continuous=True, z=.02, x=0., load=1.6):
+        t = i/30
+        q = (math.sin(math.pi/8), 0., 0., math.cos(math.pi/8))
+        apple = M.FruitObservation("A", "appleA", M.PoseTwist(t, (x, 0., z), q))
+        bounds = None if gap is None else M.FloorContact(*gap, continuous)
+        contact = M.ContactObservation(t, "appleA", "floor", (0., 0., load), bounds)
+        return frame(i, fruits=(apple,), contacts=(contact,))
+
+    def test_rotated_box_requires_loaded_direct_floor_measurement(self):
+        self.assertFalse(settle(verifier(), lambda i: self.rotated(i, gap=None)).fruits[0].inside_basket)
+        self.assertTrue(settle(verifier(), self.rotated).fruits[0].physical_deposit_verified)
+        for change in (dict(continuous=False), dict(gap=(-.0021, 0.)), dict(gap=(0., .0041)),
+                       dict(load=-2.), dict(load=.1), dict(z=-.01), dict(z=.06),
+                       dict(z=.14), dict(x=.175)):
+            with self.subTest(change=change):
+                result = settle(verifier(), lambda i: self.rotated(i, **change))
+                self.assertTrue(result.valid)
+                self.assertFalse(result.fruits[0].physical_deposit_verified)
+
+    def test_bad_measurements_cannot_fall_back_to_passing_box(self):
+        for bounds in (M.FloorContact(-.003, 0., True), M.FloorContact(0., .005, True),
+                       M.FloorContact(0., 0., False)):
+            def make(i):
+                f = frame(i)
+                return replace(f, contacts=(replace(f.contacts[0], floor=bounds),))
+            self.assertFalse(settle(verifier(), make).fruits[0].physical_deposit_verified)
+
+    def test_wrong_collider_or_malformed_bounds_invalid(self):
+        f = self.rotated(1)
+        for bad in (replace(f.contacts[0], body_b="wall0"), self.rotated(1, gap=(.002, .001)).contacts[0],
+                    self.rotated(1, gap=(math.nan, 0.)).contacts[0]):
+            self.assertFalse(observe(verifier(), replace(f, contacts=(bad,))).valid)
+
+    def test_interrupted_contact_restarts_settle_clock(self):
+        v = verifier()
+        settle(v, self.rotated, count=2)
+        observe(v, self.rotated(2, continuous=False))
+        self.assertFalse(settle(v, self.rotated, start=3, count=2).fruits[0].physical_deposit_verified)
+        self.assertTrue(observe(v, self.rotated(5)).fruits[0].physical_deposit_verified)
+
+    def test_native_decoder_separates_walls_and_preserves_worst_gap(self):
+        telemetry = load("mounted_native_telemetry")
+        from importlib import import_module
+        raw = import_module(PKG + ".mounted_contact_reports")
+        def row(i, actor_first, face, gap):
+            actors = ("/apple", "/basket")
+            colliders = ("/apple/mesh", face)
+            sign = 1 if actor_first else -1
+            return raw.RawContact(i, *actors[::sign], *colliders[::sign],
+                                  (0., 0., sign*.01), (0., 0., 0.), gap)
+        rows = [row(10, True, "/floor", -.0005), row(11, False, "/floor", .0001),
+                row(11, True, "/wall", -.01)]
+        def decode(records):
+            contacts, _ = telemetry.contacts_from_window(
+                raw.ContactWindow(1, .02, .02, 2, tuple(records)), fruit_actor="/apple",
+                basket_actor="/basket", basket_colliders={"/floor", "/wall"}, floor_contact_id="/floor",
+                collider_owners={"/apple/mesh": "/apple", "/floor": "/basket", "/wall": "/basket"},
+                impulse_on_actor0_sign=1)
+            return {c.body_b: c for c in contacts}
+        decoded = decode(rows)
+        self.assertEqual(decoded["/floor"].force_on_a_w_n[2], 1.)
+        self.assertEqual(decoded["/floor"].floor, M.FloorContact(-.0005, .0001, True))
+        self.assertIsNone(decoded["/wall"].floor)
+        self.assertFalse(decode(rows[1:])["/floor"].floor.continuous)
+        self.assertFalse(decode([rows[0], rows[0]])["/floor"].floor.continuous)
+
+
 class MovingFrameTests(unittest.TestCase):
     def test_default_requires_samples_and_elapsed_contiguous_time(self):
         v = verifier(policy=M.VerificationPolicy())

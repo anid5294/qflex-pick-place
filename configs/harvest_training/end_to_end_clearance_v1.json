@@ -1,0 +1,121 @@
+{
+  "schema": "qflex_experiment_v1",
+  "experiment": "end_to_end_clearance_v1",
+  "worlds": 1,
+  "selection_policy": "fixed_budget_final",
+  "seed_pairs": [
+    {
+      "learner_seed": 0,
+      "schedule_seed": 1000
+    },
+    {
+      "learner_seed": 1,
+      "schedule_seed": 1001
+    },
+    {
+      "learner_seed": 2,
+      "schedule_seed": 1002
+    }
+  ],
+  "learner": {
+    "obs_dim": 106,
+    "hidden_sizes": [
+      64,
+      64
+    ],
+    "flow_steps": 4,
+    "gradient_steps": 2,
+    "capacity": 16384,
+    "gamma": 0.999,
+    "contract_name": "harvest_clearance_106_v1"
+  },
+  "training": {
+    "update_interval": 1,
+    "learning_starts": 256,
+    "episode_limit_controls": 900,
+    "failure_policy": "task_failures_within_budget_v1",
+    "curriculum": "end_to_end_v3",
+    "objective": "full_task",
+    "reward_version": "v3"
+  },
+  "profiles": {
+    "comparison": {
+      "learner_seeds": [
+        0,
+        1,
+        2
+      ],
+      "transition_budget": 65536,
+      "episodes": 65536,
+      "wall_seconds": 172800,
+      "checkpoint_every": 4096,
+      "validation_transitions": [
+        0,
+        16384,
+        32768,
+        49152,
+        65536
+      ],
+      "final_test": true
+    }
+  },
+  "evaluation": {
+    "wall_seconds": 7200,
+    "policy": "deterministic",
+    "validation_scenarios": 9,
+    "test_scenarios": 21,
+    "primary_metric": "equal_weight_mean_of_per_tree_placement_success_rates",
+    "comparison": "paired_differences_by_learner_seed",
+    "checkpoint_selection": "completed_final_transition_budget",
+    "incomplete_runs": "report_separately_without_final_test_scoring",
+    "costs": [
+      "online_transitions",
+      "learner_updates",
+      "elapsed_seconds",
+      "teacher_collection",
+      "teacher_fitting"
+    ]
+  },
+  "rationale": {
+    "scope": "16,384 controls of unchanged V4 acquisition, then 16,384 of controlled detachment (300 control deadline), then 32,768 of full task (900). V5 after acquisition retains touch and opposition shaping, splits detachment 0.5 + 1.5 after five more controls with continuous verified opposition, charges 0.01 per nonterminal control and 1 per native unsafe collision. Refill replay on both objective switches.",
+    "budget": "Stop at 16384 without acquisition, 32768 without controlled detachment or after reaching 49152 without full-task verified grasp or placement. No test scoring on incomplete runs.",
+    "evaluation": "Deterministic unmodified scenarios, fixed final checkpoint. Account for external teacher fitting separately.",
+    "extraction": "V5 plus potential credit for finger clearance under verified opposition through the controlled hold. The shared finger_brush_v1 rule allows up to 2 N aggregate, 1/60 N s impulse and two physics samples per episode on the target stem or non-trunk branches only. Experimental thresholds."
+  },
+  "sources": [
+    "https://github.com/LNSGroup/Qflex/blob/a028cfa76525a62bfb90d76c6f1535f697121383/scripts/train.py",
+    "https://arxiv.org/abs/2601.19707",
+    "https://arxiv.org/abs/1709.06560"
+  ],
+  "optimizer": {
+    "algorithm": "adam",
+    "learning_rate": 0.0003,
+    "batch_size": 32
+  },
+  "reset_percentages_formation_approach_reach_nominal": [
+    [
+      100,
+      0,
+      0,
+      0
+    ],
+    [
+      90,
+      10,
+      0,
+      0
+    ],
+    [
+      60,
+      20,
+      10,
+      10
+    ],
+    [
+      20,
+      10,
+      10,
+      60
+    ]
+  ]
+}

@@ -121,18 +121,27 @@ def episode_schedule(manifest, split, episode_count, *, schedule_seed):
 
 
 def run_binding(manifest, *, mode, schedule_seed, episode_count, observation_contract,
-                action_dim, reward_sha256, qflex_config_sha256, runner_sha256,
+                action_dim, reward_sha256, qflex_config_sha256=None, runner_sha256,
                 transition_budget, update_interval, episode_limit_controls,
-                wall_seconds, checkpoint_every, failure_policy="stop_after_three_v1"):
-    """The cold and warm arms must have the same binding except initialization."""
+                wall_seconds, checkpoint_every, failure_policy="stop_after_three_v1",
+                algorithm="qflex", ppo_config_sha256=None):
+    """Bind the shared environment and the condition's learning configuration."""
     if mode not in INIT_MODES or action_dim != 14 or not observation_contract:
         raise ValueError("Invalid full-task Qflex run binding")
+    if algorithm == "qflex" and ppo_config_sha256 is None:
+        learner = dict(qflex_config_sha256=qflex_config_sha256)
+        config_hash = qflex_config_sha256
+    elif algorithm == "ppo" and qflex_config_sha256 is None:
+        learner = dict(algorithm=algorithm, ppo_config_sha256=ppo_config_sha256)
+        config_hash = ppo_config_sha256
+    else:
+        raise ValueError("Invalid learner binding")
     if failure_policy not in ("stop_after_three_v1", "task_failures_within_budget_v1"):
         raise ValueError("Unknown Qflex failure policy")
     if not isinstance(reward_sha256, str) or len(reward_sha256) != 64:
         raise ValueError("Frozen reward hash required")
     if any(not isinstance(value, str) or len(value) != 64
-           for value in (qflex_config_sha256, runner_sha256)):
+           for value in (config_hash, runner_sha256)):
         raise ValueError("Frozen learner and runner hashes required")
     if any(type(value) is not int or value < 1 for value in
            (transition_budget, update_interval, episode_limit_controls, wall_seconds,
@@ -144,19 +153,20 @@ def run_binding(manifest, *, mode, schedule_seed, episode_count, observation_con
                 task_sha256=manifest["task_sha256"], reward_sha256=reward_sha256,
                 selection_policy=manifest.get("selection_policy", "validation_best"),
                 observation_contract=observation_contract, action_dim=action_dim,
-                qflex_config_sha256=qflex_config_sha256, runner_sha256=runner_sha256,
+                runner_sha256=runner_sha256,
                 transition_budget=transition_budget, update_interval=update_interval,
                 episode_limit_controls=episode_limit_controls, wall_seconds=wall_seconds,
                 checkpoint_every=checkpoint_every,
                 failure_policy=failure_policy, episode_budget=episode_count,
                 schedule_seed=schedule_seed, training_case_ids=schedule,
                 validation_case_ids=[c["case_id"] for c in admitted_cases(manifest, "validation")],
-                test_case_ids=[c["case_id"] for c in admitted_cases(manifest, "test")])
+                test_case_ids=[c["case_id"] for c in admitted_cases(manifest, "test")],
+                **learner)
 
 
 def assert_matched_runs(cold, warm):
     if cold.get("mode") != "cold" or warm.get("mode") != "actor_warm_start":
-        raise ValueError("Expected cold and actor-warm Qflex runs")
+        raise ValueError("Expected cold and actor-warm runs")
     differing = {key for key in set(cold) | set(warm) if cold.get(key) != warm.get(key)}
     if differing != {"mode"}:
-        raise ValueError("Qflex study contracts differ beyond actor initialization: " + ", ".join(sorted(differing)))
+        raise ValueError("Study contracts differ beyond actor initialization: " + ", ".join(sorted(differing)))

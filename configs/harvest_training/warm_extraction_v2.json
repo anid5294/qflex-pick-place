@@ -1,0 +1,20 @@
+{
+  "scope": "Fit-only warm extraction feasibility. No placement RL or final evaluation.",
+  "contract": "harvest_stability_121_v1",
+  "action_dim": 14,
+  "seed": 0,
+  "schedule_seed": 1000,
+  "reward": "recoverable_extraction_v1",
+  "episode_limit": 300,
+  "handoff": "Freeze the method's imported actor until the first verified attached grasp. Learn from the next control.",
+  "fit": {"eligibility":"placement_success","steps":1000,"batch_size":256,"learning_rate":0.001,"reference":"calibrated"},
+  "minimum_teacher_trees": 2,
+  "ppo": {"epochs":2,"learning_rate":0.0001},
+  "qflex": {"learning_starts":256,"batch_size":32,"update_to_data":1.0,"random_steps":0},
+  "worlds": 8,
+  "blocks": 1,
+  "ticks": 320,
+  "training_tick_ceiling": 15360,
+  "assessment": "Six nonreserved training targets, two deterministic lanes each, before and after. At least 10 grasps, controlled holds on two trees, fewer than nine collisions.",
+  "assessment_tick_ceiling": 7224
+}

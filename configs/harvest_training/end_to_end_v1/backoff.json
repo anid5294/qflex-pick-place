@@ -1,0 +1,2114 @@
+{
+  "schema": "grasp_reset_screen_v1",
+  "reference_trace": "7fe38d37bc4a923c58fddc30df738fcb9c3e047c8cc7e64d6f12e120166d1e2e",
+  "source": "01d720786f16c522b9b9be9830b09672e38689d196bb8e57ab9233dedd286e81",
+  "manifest": "4749c1a31e22c896797ac710b52cfd88f591ff5d714692e1a70a791aaf628c26",
+  "rows": [
+    {
+      "case_id": "qf_train_seed21_fruit15_v1",
+      "tree": "seed21",
+      "fruit": "15",
+      "scenario": "qf_train_seed21_fruit15_v1__r00",
+      "parent": "416d8a79b8012356d5fe7ebfa6aea6d379d063739f35fee208292ca70820ba26",
+      "stage": "approach",
+      "index": 0,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -1.072367265869838,
+        "left_shoulder_roll_joint": 0.5807138859629581,
+        "left_shoulder_yaw_joint": -0.07673388615500853,
+        "left_elbow_joint": 0.5903914969704211,
+        "left_wrist_roll_joint": -1.3127966995525866,
+        "left_wrist_pitch_joint": 0.4123257637007687,
+        "left_wrist_yaw_joint": 0.09810792762641364,
+        "left_hand_thumb_0_joint": 0.08622638254974405,
+        "left_hand_thumb_1_joint": 0.9647720807721163,
+        "left_hand_thumb_2_joint": 0.12606283384725067,
+        "left_hand_middle_0_joint": -0.0849076242498072,
+        "left_hand_middle_1_joint": -0.09581474404264256,
+        "left_hand_index_0_joint": -0.17342621559790894,
+        "left_hand_index_1_joint": -0.2892714170354056
+      },
+      "gap_mm": {
+        "thumb": 39.61777823241552,
+        "index": 55.31024323972066,
+        "middle": 86.97319911988576
+      },
+      "cosines": {
+        "index": 0.61614990234375,
+        "middle": 0.8436835408210754
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.930880695581436,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed21_fruit15_v1",
+      "tree": "seed21",
+      "fruit": "15",
+      "scenario": "qf_train_seed21_fruit15_v1__r00",
+      "parent": "416d8a79b8012356d5fe7ebfa6aea6d379d063739f35fee208292ca70820ba26",
+      "stage": "reach",
+      "index": 1,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.816111633332274,
+        "left_shoulder_roll_joint": 0.5544914780289819,
+        "left_shoulder_yaw_joint": -0.13286038735989408,
+        "left_elbow_joint": 0.46954531190596505,
+        "left_wrist_roll_joint": -1.123245428889062,
+        "left_wrist_pitch_joint": 0.33597497546881905,
+        "left_wrist_yaw_joint": 0.07597239608605938,
+        "left_hand_thumb_0_joint": 0.08622638254974405,
+        "left_hand_thumb_1_joint": 0.9647720807721163,
+        "left_hand_thumb_2_joint": 0.12606283384725067,
+        "left_hand_middle_0_joint": -0.0849076242498072,
+        "left_hand_middle_1_joint": -0.09581474404264256,
+        "left_hand_index_0_joint": -0.17342621559790894,
+        "left_hand_index_1_joint": -0.2892714170354056
+      },
+      "gap_mm": {
+        "thumb": 136.36333631547294,
+        "index": 137.37184690507254,
+        "middle": 183.25548755200705
+      },
+      "cosines": {
+        "index": 0.8985455632209778,
+        "middle": 0.9578679203987122
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.876602828502655,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed21_fruit15_v1",
+      "tree": "seed21",
+      "fruit": "15",
+      "scenario": "qf_train_seed21_fruit15_v1__r01",
+      "parent": "954780ad1486489e4e7cc980cae834279bea921e540a9d68c1fef6a10e70d8d5",
+      "stage": "approach",
+      "index": 2,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -1.1001209133034164,
+        "left_shoulder_roll_joint": 0.5884582989501319,
+        "left_shoulder_yaw_joint": -0.07896291053063417,
+        "left_elbow_joint": 0.657452290391347,
+        "left_wrist_roll_joint": -1.2925612799049386,
+        "left_wrist_pitch_joint": 0.41381099111377034,
+        "left_wrist_yaw_joint": 0.049374802449165145,
+        "left_hand_thumb_0_joint": 0.08076525287798489,
+        "left_hand_thumb_1_joint": 0.9570009912207993,
+        "left_hand_thumb_2_joint": 0.12447455442541877,
+        "left_hand_middle_0_joint": -0.0849183571643342,
+        "left_hand_middle_1_joint": -0.09557604173562663,
+        "left_hand_index_0_joint": -0.17415183400956608,
+        "left_hand_index_1_joint": -0.286929212749292
+      },
+      "gap_mm": {
+        "thumb": 39.571472874005636,
+        "index": 54.939204325993856,
+        "middle": 87.12628619941076
+      },
+      "cosines": {
+        "index": 0.6077563762664795,
+        "middle": 0.8378672003746033
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.919909715652466,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed21_fruit15_v1",
+      "tree": "seed21",
+      "fruit": "15",
+      "scenario": "qf_train_seed21_fruit15_v1__r01",
+      "parent": "954780ad1486489e4e7cc980cae834279bea921e540a9d68c1fef6a10e70d8d5",
+      "stage": "reach",
+      "index": 3,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.8384589222495331,
+        "left_shoulder_roll_joint": 0.5592055725487985,
+        "left_shoulder_yaw_joint": -0.1347492588360173,
+        "left_elbow_joint": 0.5212573299757624,
+        "left_wrist_roll_joint": -1.1053205638974715,
+        "left_wrist_pitch_joint": 0.3305880154859768,
+        "left_wrist_yaw_joint": 0.03712029361298974,
+        "left_hand_thumb_0_joint": 0.08076525287798489,
+        "left_hand_thumb_1_joint": 0.9570009912207993,
+        "left_hand_thumb_2_joint": 0.12447455442541877,
+        "left_hand_middle_0_joint": -0.0849183571643342,
+        "left_hand_middle_1_joint": -0.09557604173562663,
+        "left_hand_index_0_joint": -0.17415183400956608,
+        "left_hand_index_1_joint": -0.286929212749292
+      },
+      "gap_mm": {
+        "thumb": 136.5097253230413,
+        "index": 136.53504239590964,
+        "middle": 183.0817251113256
+      },
+      "cosines": {
+        "index": 0.89764404296875,
+        "middle": 0.9557700753211975
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.84057927131653,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed21_fruit15_v1",
+      "tree": "seed21",
+      "fruit": "15",
+      "scenario": "qf_train_seed21_fruit15_v1__r02",
+      "parent": "1f2449e2997514890020246c68199752ed243c97613ffb71b8bd3b8dd8328574",
+      "stage": "approach",
+      "index": 4,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -1.0654706721911724,
+        "left_shoulder_roll_joint": 0.5667908423106292,
+        "left_shoulder_yaw_joint": -0.07874230993666248,
+        "left_elbow_joint": 0.5671470921918378,
+        "left_wrist_roll_joint": -1.3169579263746916,
+        "left_wrist_pitch_joint": 0.4003050921162851,
+        "left_wrist_yaw_joint": 0.12179581502078526,
+        "left_hand_thumb_0_joint": 0.0865196351732866,
+        "left_hand_thumb_1_joint": 0.9589730733050228,
+        "left_hand_thumb_2_joint": 0.12008318058412401,
+        "left_hand_middle_0_joint": -0.08023560865257795,
+        "left_hand_middle_1_joint": -0.09551688859444392,
+        "left_hand_index_0_joint": -0.17420988580035177,
+        "left_hand_index_1_joint": -0.2861276443076869
+      },
+      "gap_mm": {
+        "thumb": 38.93838959010442,
+        "index": 55.74742095740636,
+        "middle": 86.98348837169011
+      },
+      "cosines": {
+        "index": 0.607966959476471,
+        "middle": 0.8371691703796387
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.93227618932724,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed21_fruit15_v1",
+      "tree": "seed21",
+      "fruit": "15",
+      "scenario": "qf_train_seed21_fruit15_v1__r02",
+      "parent": "1f2449e2997514890020246c68199752ed243c97613ffb71b8bd3b8dd8328574",
+      "stage": "reach",
+      "index": 5,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.809979967857261,
+        "left_shoulder_roll_joint": 0.5409037861460055,
+        "left_shoulder_yaw_joint": -0.13346189373682224,
+        "left_elbow_joint": 0.4528516624016883,
+        "left_wrist_roll_joint": -1.1287834477212466,
+        "left_wrist_pitch_joint": 0.3215566611794365,
+        "left_wrist_yaw_joint": 0.09718742283364737,
+        "left_hand_thumb_0_joint": 0.0865196351732866,
+        "left_hand_thumb_1_joint": 0.9589730733050228,
+        "left_hand_thumb_2_joint": 0.12008318058412401,
+        "left_hand_middle_0_joint": -0.08023560865257795,
+        "left_hand_middle_1_joint": -0.09551688859444392,
+        "left_hand_index_0_joint": -0.17420988580035177,
+        "left_hand_index_1_joint": -0.2861276443076869
+      },
+      "gap_mm": {
+        "thumb": 134.62447511227927,
+        "index": 137.18334721597037,
+        "middle": 182.59380148919425
+      },
+      "cosines": {
+        "index": 0.8952094912528992,
+        "middle": 0.9571961760520935
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.832587778568268,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit30_v1",
+      "tree": "seed42",
+      "fruit": "30",
+      "scenario": "qf_train_seed42_fruit30_v1__r00",
+      "parent": "cf346e862fcaa673a2a23ee4fd0cc2bb0ce406011bc88637d198746141dc55ef",
+      "stage": "approach",
+      "index": 6,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.05861479467284064,
+        "left_shoulder_roll_joint": 0.9867686177897715,
+        "left_shoulder_yaw_joint": 0.44296918152944,
+        "left_elbow_joint": 0.36501598685511694,
+        "left_wrist_roll_joint": -1.4495795358052752,
+        "left_wrist_pitch_joint": 0.6452557418207863,
+        "left_wrist_yaw_joint": -0.5138031809349682,
+        "left_hand_thumb_0_joint": 0.08574529651582044,
+        "left_hand_thumb_1_joint": 0.969299940860916,
+        "left_hand_thumb_2_joint": 0.11961835700954074,
+        "left_hand_middle_0_joint": -0.08827576122310166,
+        "left_hand_middle_1_joint": -0.09632333477396134,
+        "left_hand_index_0_joint": -0.16794802795043343,
+        "left_hand_index_1_joint": -0.2870002251667201
+      },
+      "gap_mm": {
+        "thumb": 38.246066739877065,
+        "index": 60.328343382199606,
+        "middle": 92.82516824277242
+      },
+      "cosines": {
+        "index": 0.6706288456916809,
+        "middle": 0.8885384798049927
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.671669036149979,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit30_v1",
+      "tree": "seed42",
+      "fruit": "30",
+      "scenario": "qf_train_seed42_fruit30_v1__r00",
+      "parent": "cf346e862fcaa673a2a23ee4fd0cc2bb0ce406011bc88637d198746141dc55ef",
+      "stage": "reach",
+      "index": 7,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": 0.01758462137503039,
+        "left_shoulder_roll_joint": 0.8514786711669575,
+        "left_shoulder_yaw_joint": 0.2454253472333055,
+        "left_elbow_joint": 0.2672979277218173,
+        "left_wrist_roll_joint": -1.1820356577146551,
+        "left_wrist_pitch_joint": 0.4909427713747166,
+        "left_wrist_yaw_joint": -0.39091501451306476,
+        "left_hand_thumb_0_joint": 0.08574529651582044,
+        "left_hand_thumb_1_joint": 0.969299940860916,
+        "left_hand_thumb_2_joint": 0.11961835700954074,
+        "left_hand_middle_0_joint": -0.08827576122310166,
+        "left_hand_middle_1_joint": -0.09632333477396134,
+        "left_hand_index_0_joint": -0.16794802795043343,
+        "left_hand_index_1_joint": -0.2870002251667201
+      },
+      "gap_mm": {
+        "thumb": 139.9829326775869,
+        "index": 149.19237183602652,
+        "middle": 194.5595084336599
+      },
+      "cosines": {
+        "index": 0.9148228764533997,
+        "middle": 0.9698458909988403
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.95709592103958,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit30_v1",
+      "tree": "seed42",
+      "fruit": "30",
+      "scenario": "qf_train_seed42_fruit30_v1__r01",
+      "parent": "67204980e0c9c5c7b116e4561c2036ae56e6779d103aa75045f519e55d949e43",
+      "stage": "approach",
+      "index": 8,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.005687088570293472,
+        "left_shoulder_roll_joint": 1.0061882957574817,
+        "left_shoulder_yaw_joint": 0.4916233634427474,
+        "left_elbow_joint": 0.3828189494504408,
+        "left_wrist_roll_joint": -1.438911946613026,
+        "left_wrist_pitch_joint": 0.6707460748604323,
+        "left_wrist_yaw_joint": -0.5627644033774064,
+        "left_hand_thumb_0_joint": 0.09089388500152171,
+        "left_hand_thumb_1_joint": 0.9611780554517761,
+        "left_hand_thumb_2_joint": 0.12074932323930936,
+        "left_hand_middle_0_joint": -0.08773305570852216,
+        "left_hand_middle_1_joint": -0.09456927724036042,
+        "left_hand_index_0_joint": -0.16604961709818578,
+        "left_hand_index_1_joint": -0.2813857905322619
+      },
+      "gap_mm": {
+        "thumb": 39.59015893014272,
+        "index": 63.87996809752783,
+        "middle": 95.50783919366201
+      },
+      "cosines": {
+        "index": 0.6924242377281189,
+        "middle": 0.8972630500793457
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.884432286024094,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit30_v1",
+      "tree": "seed42",
+      "fruit": "30",
+      "scenario": "qf_train_seed42_fruit30_v1__r01",
+      "parent": "67204980e0c9c5c7b116e4561c2036ae56e6779d103aa75045f519e55d949e43",
+      "stage": "reach",
+      "index": 9,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": 0.05824459032118303,
+        "left_shoulder_roll_joint": 0.8766773765626809,
+        "left_shoulder_yaw_joint": 0.28960792583521694,
+        "left_elbow_joint": 0.2861405436089651,
+        "left_wrist_roll_joint": -1.183496431679227,
+        "left_wrist_pitch_joint": 0.5126814426715423,
+        "left_wrist_yaw_joint": -0.43465477140019226,
+        "left_hand_thumb_0_joint": 0.09089388500152171,
+        "left_hand_thumb_1_joint": 0.9611780554517761,
+        "left_hand_thumb_2_joint": 0.12074932323930936,
+        "left_hand_middle_0_joint": -0.08773305570852216,
+        "left_hand_middle_1_joint": -0.09456927724036042,
+        "left_hand_index_0_joint": -0.16604961709818578,
+        "left_hand_index_1_joint": -0.2813857905322619
+      },
+      "gap_mm": {
+        "thumb": 138.72166859181723,
+        "index": 151.005783548673,
+        "middle": 195.05662607224784
+      },
+      "cosines": {
+        "index": 0.9153078198432922,
+        "middle": 0.97076016664505
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.97531408071518,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit30_v1",
+      "tree": "seed42",
+      "fruit": "30",
+      "scenario": "qf_train_seed42_fruit30_v1__r02",
+      "parent": "53338e9deffaf02973b512d5d9532f786d87e1ddcb344a769b0008db1c181035",
+      "stage": "approach",
+      "index": 10,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.01310247816323181,
+        "left_shoulder_roll_joint": 0.9477295000245927,
+        "left_shoulder_yaw_joint": 0.4754828364122238,
+        "left_elbow_joint": 0.283264660409704,
+        "left_wrist_roll_joint": -1.4568878750949237,
+        "left_wrist_pitch_joint": 0.6414370047470919,
+        "left_wrist_yaw_joint": -0.45721095407173096,
+        "left_hand_thumb_0_joint": 0.09176209007197444,
+        "left_hand_thumb_1_joint": 0.9664197852911905,
+        "left_hand_thumb_2_joint": 0.12524483410556203,
+        "left_hand_middle_0_joint": -0.0829284431216336,
+        "left_hand_middle_1_joint": -0.09229661959441533,
+        "left_hand_index_0_joint": -0.17187671237038712,
+        "left_hand_index_1_joint": -0.2851585245065707
+      },
+      "gap_mm": {
+        "thumb": 41.29742967160543,
+        "index": 64.60487978728612,
+        "middle": 97.26544605763753
+      },
+      "cosines": {
+        "index": 0.7039412260055542,
+        "middle": 0.9035285711288452
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 12.016147375106812,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit30_v1",
+      "tree": "seed42",
+      "fruit": "30",
+      "scenario": "qf_train_seed42_fruit30_v1__r02",
+      "parent": "53338e9deffaf02973b512d5d9532f786d87e1ddcb344a769b0008db1c181035",
+      "stage": "reach",
+      "index": 11,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": 0.0458580295988018,
+        "left_shoulder_roll_joint": 0.8228699696150628,
+        "left_shoulder_yaw_joint": 0.2733308261599798,
+        "left_elbow_joint": 0.20886150431047443,
+        "left_wrist_roll_joint": -1.1957550641004848,
+        "left_wrist_pitch_joint": 0.4876528755128047,
+        "left_wrist_yaw_joint": -0.34764142756985794,
+        "left_hand_thumb_0_joint": 0.09176209007197444,
+        "left_hand_thumb_1_joint": 0.9664197852911905,
+        "left_hand_thumb_2_joint": 0.12524483410556203,
+        "left_hand_middle_0_joint": -0.0829284431216336,
+        "left_hand_middle_1_joint": -0.09229661959441533,
+        "left_hand_index_0_joint": -0.17187671237038712,
+        "left_hand_index_1_joint": -0.2851585245065707
+      },
+      "gap_mm": {
+        "thumb": 135.62723385365805,
+        "index": 146.19087564023337,
+        "middle": 190.97312675984702
+      },
+      "cosines": {
+        "index": 0.9096822738647461,
+        "middle": 0.9694820046424866
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.590656995773315,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_v1",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_v1__r00",
+      "parent": "f55db94cbbf3dbc88b5e4761658817895e0efcf338c6b2b6e19ff457321673c6",
+      "stage": "approach",
+      "index": 12,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.5473311966433886,
+        "left_shoulder_roll_joint": -0.0697033064853328,
+        "left_shoulder_yaw_joint": -0.3700729178969697,
+        "left_elbow_joint": 0.7375802483466586,
+        "left_wrist_roll_joint": -0.8642150356520187,
+        "left_wrist_pitch_joint": -0.39971205422654266,
+        "left_wrist_yaw_joint": -0.11938917714635668,
+        "left_hand_thumb_0_joint": 0.08126551742580652,
+        "left_hand_thumb_1_joint": 0.9589738530895341,
+        "left_hand_thumb_2_joint": 0.12748914372018144,
+        "left_hand_middle_0_joint": -0.082109265358465,
+        "left_hand_middle_1_joint": -0.09072682781645522,
+        "left_hand_index_0_joint": -0.17371491962678964,
+        "left_hand_index_1_joint": -0.2832905204049572
+      },
+      "gap_mm": {
+        "thumb": 42.40210490496953,
+        "index": 46.10890286238988,
+        "middle": 64.06550245555242
+      },
+      "cosines": {
+        "index": 0.5384677052497864,
+        "middle": 0.5802639722824097
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.751051247119904,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_v1",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_v1__r00",
+      "parent": "f55db94cbbf3dbc88b5e4761658817895e0efcf338c6b2b6e19ff457321673c6",
+      "stage": "reach",
+      "index": 13,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.2431289515999877,
+        "left_shoulder_roll_joint": 0.12436402652735101,
+        "left_shoulder_yaw_joint": -0.3726300517422104,
+        "left_elbow_joint": 0.43719388824490385,
+        "left_wrist_roll_joint": -0.6567806655675408,
+        "left_wrist_pitch_joint": -0.23868951935222715,
+        "left_wrist_yaw_joint": -0.06958396900977902,
+        "left_hand_thumb_0_joint": 0.08126551742580652,
+        "left_hand_thumb_1_joint": 0.9589738530895341,
+        "left_hand_thumb_2_joint": 0.12748914372018144,
+        "left_hand_middle_0_joint": -0.082109265358465,
+        "left_hand_middle_1_joint": -0.09072682781645522,
+        "left_hand_index_0_joint": -0.17371491962678964,
+        "left_hand_index_1_joint": -0.2832905204049572
+      },
+      "gap_mm": {
+        "thumb": 130.05168127091727,
+        "index": 116.47056924374898,
+        "middle": 152.91036056550345
+      },
+      "cosines": {
+        "index": 0.8682817220687866,
+        "middle": 0.8814800977706909
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.45218199491501,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_v1",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_v1__r01",
+      "parent": "b4624a9440d26f7117191eb0ab82e675eda044b9071ed1a2ee920ab886f24324",
+      "stage": "approach",
+      "index": 14,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.4831576920392129,
+        "left_shoulder_roll_joint": -0.016007575261139148,
+        "left_shoulder_yaw_joint": -0.39068310195308814,
+        "left_elbow_joint": 0.6126834418810554,
+        "left_wrist_roll_joint": -0.8711356166262092,
+        "left_wrist_pitch_joint": -0.3576095326744504,
+        "left_wrist_yaw_joint": -0.08634949440935913,
+        "left_hand_thumb_0_joint": 0.08454681869271988,
+        "left_hand_thumb_1_joint": 0.9705195737085215,
+        "left_hand_thumb_2_joint": 0.12275692541149538,
+        "left_hand_middle_0_joint": -0.08062488240998703,
+        "left_hand_middle_1_joint": -0.09247998331570481,
+        "left_hand_index_0_joint": -0.17460344873529687,
+        "left_hand_index_1_joint": -0.27968212854219326
+      },
+      "gap_mm": {
+        "thumb": 41.12580554755529,
+        "index": 42.09226506026586,
+        "middle": 61.132894327958425
+      },
+      "cosines": {
+        "index": 0.5231346487998962,
+        "middle": 0.5703052282333374
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.491122096776962,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_v1",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_v1__r01",
+      "parent": "b4624a9440d26f7117191eb0ab82e675eda044b9071ed1a2ee920ab886f24324",
+      "stage": "reach",
+      "index": 15,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.17921067988629047,
+        "left_shoulder_roll_joint": 0.1737004006203207,
+        "left_shoulder_yaw_joint": -0.38273621847472217,
+        "left_elbow_joint": 0.3476987115691287,
+        "left_wrist_roll_joint": -0.6568915941093774,
+        "left_wrist_pitch_joint": -0.2169361877515999,
+        "left_wrist_yaw_joint": -0.049938180528528435,
+        "left_hand_thumb_0_joint": 0.08454681869271988,
+        "left_hand_thumb_1_joint": 0.9705195737085215,
+        "left_hand_thumb_2_joint": 0.12275692541149538,
+        "left_hand_middle_0_joint": -0.08062488240998703,
+        "left_hand_middle_1_joint": -0.09247998331570481,
+        "left_hand_index_0_joint": -0.17460344873529687,
+        "left_hand_index_1_joint": -0.27968212854219326
+      },
+      "gap_mm": {
+        "thumb": 133.41615485223136,
+        "index": 116.06928097279867,
+        "middle": 154.68523787530265
+      },
+      "cosines": {
+        "index": 0.8731917142868042,
+        "middle": 0.8855257034301758
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.60835361480713,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_v1",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_v1__r02",
+      "parent": "4e470bd34ef6f297315d8a75a88a99c82066fd69871e1a3b3f1ee7dbd0582010",
+      "stage": "approach",
+      "index": 16,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.46877341052788024,
+        "left_shoulder_roll_joint": -0.04517697917372514,
+        "left_shoulder_yaw_joint": -0.4089140549891375,
+        "left_elbow_joint": 0.604849398783702,
+        "left_wrist_roll_joint": -0.8414035389985945,
+        "left_wrist_pitch_joint": -0.3822136388746248,
+        "left_wrist_yaw_joint": -0.062187752603870744,
+        "left_hand_thumb_0_joint": 0.08084961193588018,
+        "left_hand_thumb_1_joint": 0.953690061265093,
+        "left_hand_thumb_2_joint": 0.12224589534377413,
+        "left_hand_middle_0_joint": -0.08509324553832776,
+        "left_hand_middle_1_joint": -0.08801607523349539,
+        "left_hand_index_0_joint": -0.17023472547275845,
+        "left_hand_index_1_joint": -0.2877208007870621
+      },
+      "gap_mm": {
+        "thumb": 42.30746763022741,
+        "index": 46.09304802687963,
+        "middle": 62.97692047627768
+      },
+      "cosines": {
+        "index": 0.5395126938819885,
+        "middle": 0.5756700038909912
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.715570837259293,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_v1",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_v1__r02",
+      "parent": "4e470bd34ef6f297315d8a75a88a99c82066fd69871e1a3b3f1ee7dbd0582010",
+      "stage": "reach",
+      "index": 17,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.17762038478014963,
+        "left_shoulder_roll_joint": 0.15088750397012132,
+        "left_shoulder_yaw_joint": -0.38809987167074333,
+        "left_elbow_joint": 0.3377369520006276,
+        "left_wrist_roll_joint": -0.640954283199316,
+        "left_wrist_pitch_joint": -0.2346214201454528,
+        "left_wrist_yaw_joint": -0.04167767166697726,
+        "left_hand_thumb_0_joint": 0.08084961193588018,
+        "left_hand_thumb_1_joint": 0.953690061265093,
+        "left_hand_thumb_2_joint": 0.12224589534377413,
+        "left_hand_middle_0_joint": -0.08509324553832776,
+        "left_hand_middle_1_joint": -0.08801607523349539,
+        "left_hand_index_0_joint": -0.17023472547275845,
+        "left_hand_index_1_joint": -0.2877208007870621
+      },
+      "gap_mm": {
+        "thumb": 129.46470963033042,
+        "index": 116.36053906949361,
+        "middle": 151.39813112290702
+      },
+      "cosines": {
+        "index": 0.8651785850524902,
+        "middle": 0.877939760684967
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.420224964618683,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed21_fruit29_expand2_1",
+      "tree": "seed21",
+      "fruit": "29",
+      "scenario": "qf_train_seed21_fruit29_expand2_1__r00",
+      "parent": "12086d55b485ec2ff7b7e758fc5159827e9de21571caca69d3c97749a1a86138",
+      "stage": "approach",
+      "index": 18,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.44022007317105255,
+        "left_shoulder_roll_joint": 0.10319470992676344,
+        "left_shoulder_yaw_joint": -0.3063597390237339,
+        "left_elbow_joint": 0.6656593723194422,
+        "left_wrist_roll_joint": -0.9141044147229748,
+        "left_wrist_pitch_joint": -0.28821001050058725,
+        "left_wrist_yaw_joint": -0.26816569711072913,
+        "left_hand_thumb_0_joint": 0.08969115677614026,
+        "left_hand_thumb_1_joint": 0.9527303079117457,
+        "left_hand_thumb_2_joint": 0.11879872579301802,
+        "left_hand_middle_0_joint": -0.0822930269280695,
+        "left_hand_middle_1_joint": -0.09330980219445266,
+        "left_hand_index_0_joint": -0.169969331349942,
+        "left_hand_index_1_joint": -0.2866284611815036
+      },
+      "gap_mm": {
+        "thumb": 51.41656981976827,
+        "index": 31.45948188575109,
+        "middle": 61.03467332394918
+      },
+      "cosines": {
+        "index": 0.4988985061645508,
+        "middle": 0.5704282522201538
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.703450977802277,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed21_fruit29_expand2_1",
+      "tree": "seed21",
+      "fruit": "29",
+      "scenario": "qf_train_seed21_fruit29_expand2_1__r00",
+      "parent": "12086d55b485ec2ff7b7e758fc5159827e9de21571caca69d3c97749a1a86138",
+      "stage": "reach",
+      "index": 19,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.09355624063459267,
+        "left_shoulder_roll_joint": 0.25493095882610917,
+        "left_shoulder_yaw_joint": -0.3431033150005419,
+        "left_elbow_joint": 0.318210568883426,
+        "left_wrist_roll_joint": -0.6353585095140172,
+        "left_wrist_pitch_joint": -0.15328678224092204,
+        "left_wrist_yaw_joint": -0.1395021130448675,
+        "left_hand_thumb_0_joint": 0.08969115677614026,
+        "left_hand_thumb_1_joint": 0.9527303079117457,
+        "left_hand_thumb_2_joint": 0.11879872579301802,
+        "left_hand_middle_0_joint": -0.0822930269280695,
+        "left_hand_middle_1_joint": -0.09330980219445266,
+        "left_hand_index_0_joint": -0.169969331349942,
+        "left_hand_index_1_joint": -0.2866284611815036
+      },
+      "gap_mm": {
+        "thumb": 147.5352733043035,
+        "index": 105.0458042529424,
+        "middle": 153.67869423898063
+      },
+      "cosines": {
+        "index": 0.8934164047241211,
+        "middle": 0.88237464427948
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.603173971176147,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed21_fruit29_expand2_1",
+      "tree": "seed21",
+      "fruit": "29",
+      "scenario": "qf_train_seed21_fruit29_expand2_1__r01",
+      "parent": "78c16c578ab62abce66d5cbb9596314ebeabf459b4a3db68a2d62c784e116281",
+      "stage": "approach",
+      "index": 20,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.4329360714662463,
+        "left_shoulder_roll_joint": 0.12778812846803472,
+        "left_shoulder_yaw_joint": -0.3019772907359256,
+        "left_elbow_joint": 0.6447768690412655,
+        "left_wrist_roll_joint": -0.9161646285278064,
+        "left_wrist_pitch_joint": -0.2674643605866125,
+        "left_wrist_yaw_joint": -0.2749227512880709,
+        "left_hand_thumb_0_joint": 0.08641335150471283,
+        "left_hand_thumb_1_joint": 0.9527955447112074,
+        "left_hand_thumb_2_joint": 0.12276867030331368,
+        "left_hand_middle_0_joint": -0.08539790640291632,
+        "left_hand_middle_1_joint": -0.09284171794549416,
+        "left_hand_index_0_joint": -0.1675568921875092,
+        "left_hand_index_1_joint": -0.2859761401565543
+      },
+      "gap_mm": {
+        "thumb": 51.181496551354726,
+        "index": 29.453591873963674,
+        "middle": 59.67766182692846
+      },
+      "cosines": {
+        "index": 0.48679524660110474,
+        "middle": 0.5655252933502197
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.586746573448181,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed21_fruit29_expand2_1",
+      "tree": "seed21",
+      "fruit": "29",
+      "scenario": "qf_train_seed21_fruit29_expand2_1__r01",
+      "parent": "78c16c578ab62abce66d5cbb9596314ebeabf459b4a3db68a2d62c784e116281",
+      "stage": "reach",
+      "index": 21,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.08518563717949912,
+        "left_shoulder_roll_joint": 0.28676740367588205,
+        "left_shoulder_yaw_joint": -0.33964069129469915,
+        "left_elbow_joint": 0.2921497728347193,
+        "left_wrist_roll_joint": -0.6216652988764035,
+        "left_wrist_pitch_joint": -0.12691995294298247,
+        "left_wrist_yaw_joint": -0.1473911241882174,
+        "left_hand_thumb_0_joint": 0.08641335150471283,
+        "left_hand_thumb_1_joint": 0.9527955447112074,
+        "left_hand_thumb_2_joint": 0.12276867030331368,
+        "left_hand_middle_0_joint": -0.08539790640291632,
+        "left_hand_middle_1_joint": -0.09284171794549416,
+        "left_hand_index_0_joint": -0.1675568921875092,
+        "left_hand_index_1_joint": -0.2859761401565543
+      },
+      "gap_mm": {
+        "thumb": 150.2896337416967,
+        "index": 104.89887880357107,
+        "middle": 154.83442830117545
+      },
+      "cosines": {
+        "index": 0.9001932740211487,
+        "middle": 0.8842825293540955
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.660752058029175,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed21_fruit29_expand2_1",
+      "tree": "seed21",
+      "fruit": "29",
+      "scenario": "qf_train_seed21_fruit29_expand2_1__r02",
+      "parent": "a7b631bb9299b212ffc5c7935ea9738ad5caf55ad90910650e18a62d6b73f87e",
+      "stage": "approach",
+      "index": 22,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.4585240652383874,
+        "left_shoulder_roll_joint": 0.11095395805491118,
+        "left_shoulder_yaw_joint": -0.2955443648483654,
+        "left_elbow_joint": 0.696358078425697,
+        "left_wrist_roll_joint": -0.9249430818211195,
+        "left_wrist_pitch_joint": -0.2864935064648121,
+        "left_wrist_yaw_joint": -0.28563396072178227,
+        "left_hand_thumb_0_joint": 0.08408078268231334,
+        "left_hand_thumb_1_joint": 0.9544851944432833,
+        "left_hand_thumb_2_joint": 0.12055820952564004,
+        "left_hand_middle_0_joint": -0.08205153201617249,
+        "left_hand_middle_1_joint": -0.08938018655042933,
+        "left_hand_index_0_joint": -0.16638430470038812,
+        "left_hand_index_1_joint": -0.28402245505620505
+      },
+      "gap_mm": {
+        "thumb": 50.388285389264425,
+        "index": 32.71292286189397,
+        "middle": 62.057891359647115
+      },
+      "cosines": {
+        "index": 0.49515801668167114,
+        "middle": 0.5722951889038086
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.699765175580978,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed21_fruit29_expand2_1",
+      "tree": "seed21",
+      "fruit": "29",
+      "scenario": "qf_train_seed21_fruit29_expand2_1__r02",
+      "parent": "a7b631bb9299b212ffc5c7935ea9738ad5caf55ad90910650e18a62d6b73f87e",
+      "stage": "reach",
+      "index": 23,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.12588823155490536,
+        "left_shoulder_roll_joint": 0.25782451967070164,
+        "left_shoulder_yaw_joint": -0.3325747501656167,
+        "left_elbow_joint": 0.3686881026027192,
+        "left_wrist_roll_joint": -0.6537835499166628,
+        "left_wrist_pitch_joint": -0.1623842404007665,
+        "left_wrist_yaw_joint": -0.15655883559223088,
+        "left_hand_thumb_0_joint": 0.08408078268231334,
+        "left_hand_thumb_1_joint": 0.9544851944432833,
+        "left_hand_thumb_2_joint": 0.12055820952564004,
+        "left_hand_middle_0_joint": -0.08205153201617249,
+        "left_hand_middle_1_joint": -0.08938018655042933,
+        "left_hand_index_0_joint": -0.16638430470038812,
+        "left_hand_index_1_joint": -0.28402245505620505
+      },
+      "gap_mm": {
+        "thumb": 144.51512085469565,
+        "index": 105.27498411210378,
+        "middle": 153.8780717757543
+      },
+      "cosines": {
+        "index": 0.890559732913971,
+        "middle": 0.8832205533981323
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.461131632328033,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed21_fruit15_expand2_2",
+      "tree": "seed21",
+      "fruit": "15",
+      "scenario": "qf_train_seed21_fruit15_expand2_2__r00",
+      "parent": "ec8461c1856837820b19955ae8c98cff88f429987729a49aaaf21922172176a5",
+      "stage": "approach",
+      "index": 24,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -1.1048668987966621,
+        "left_shoulder_roll_joint": 0.5513653665020197,
+        "left_shoulder_yaw_joint": -0.0863063703778389,
+        "left_elbow_joint": 0.6391438919194726,
+        "left_wrist_roll_joint": -1.2878880383178282,
+        "left_wrist_pitch_joint": 0.3907824653154896,
+        "left_wrist_yaw_joint": 0.08096217407244446,
+        "left_hand_thumb_0_joint": 0.09654338299874388,
+        "left_hand_thumb_1_joint": 0.9716343180051956,
+        "left_hand_thumb_2_joint": 0.12230667643776873,
+        "left_hand_middle_0_joint": -0.0825157271894511,
+        "left_hand_middle_1_joint": -0.08900166489941912,
+        "left_hand_index_0_joint": -0.16650467008247646,
+        "left_hand_index_1_joint": -0.28428151218755576
+      },
+      "gap_mm": {
+        "thumb": 39.72280906709035,
+        "index": 54.55522375377019,
+        "middle": 85.80678837569555
+      },
+      "cosines": {
+        "index": 0.6039537191390991,
+        "middle": 0.837752640247345
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.868174374103546,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed21_fruit15_expand2_2",
+      "tree": "seed21",
+      "fruit": "15",
+      "scenario": "qf_train_seed21_fruit15_expand2_2__r00",
+      "parent": "ec8461c1856837820b19955ae8c98cff88f429987729a49aaaf21922172176a5",
+      "stage": "reach",
+      "index": 25,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.8282547010228267,
+        "left_shoulder_roll_joint": 0.5238614688147334,
+        "left_shoulder_yaw_joint": -0.1409775436253241,
+        "left_elbow_joint": 0.4952936346177466,
+        "left_wrist_roll_joint": -1.0951837503942092,
+        "left_wrist_pitch_joint": 0.3117012209999692,
+        "left_wrist_yaw_joint": 0.0665073145295921,
+        "left_hand_thumb_0_joint": 0.09654338299874388,
+        "left_hand_thumb_1_joint": 0.9716343180051956,
+        "left_hand_thumb_2_joint": 0.12230667643776873,
+        "left_hand_middle_0_joint": -0.0825157271894511,
+        "left_hand_middle_1_joint": -0.08900166489941912,
+        "left_hand_index_0_joint": -0.16650467008247646,
+        "left_hand_index_1_joint": -0.28428151218755576
+      },
+      "gap_mm": {
+        "thumb": 140.26790248425803,
+        "index": 139.00771128209433,
+        "middle": 185.25507437260947
+      },
+      "cosines": {
+        "index": 0.8990556001663208,
+        "middle": 0.9573946595191956
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 21.152396500110626,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed21_fruit15_expand2_2",
+      "tree": "seed21",
+      "fruit": "15",
+      "scenario": "qf_train_seed21_fruit15_expand2_2__r01",
+      "parent": "7723fbddd99fb79e2101d5b611a4ee6130228dae987baea6092c7678673d5143",
+      "stage": "approach",
+      "index": 26,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -1.1028491465450057,
+        "left_shoulder_roll_joint": 0.5469445122236625,
+        "left_shoulder_yaw_joint": -0.08858323912375048,
+        "left_elbow_joint": 0.638944294366053,
+        "left_wrist_roll_joint": -1.2835221678569642,
+        "left_wrist_pitch_joint": 0.38754661640957266,
+        "left_wrist_yaw_joint": 0.08520194206849796,
+        "left_hand_thumb_0_joint": 0.0808916273587451,
+        "left_hand_thumb_1_joint": 0.9672156514055796,
+        "left_hand_thumb_2_joint": 0.12353480985625469,
+        "left_hand_middle_0_joint": -0.08204149252563177,
+        "left_hand_middle_1_joint": -0.09448747005320905,
+        "left_hand_index_0_joint": -0.17108289844880106,
+        "left_hand_index_1_joint": -0.28090903877874873
+      },
+      "gap_mm": {
+        "thumb": 40.73979841740926,
+        "index": 56.88197301896413,
+        "middle": 88.28664707215627
+      },
+      "cosines": {
+        "index": 0.6265251636505127,
+        "middle": 0.8467286229133606
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 12.08140254020691,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed21_fruit15_expand2_2",
+      "tree": "seed21",
+      "fruit": "15",
+      "scenario": "qf_train_seed21_fruit15_expand2_2__r01",
+      "parent": "7723fbddd99fb79e2101d5b611a4ee6130228dae987baea6092c7678673d5143",
+      "stage": "reach",
+      "index": 27,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.838776341944947,
+        "left_shoulder_roll_joint": 0.5240033592370709,
+        "left_shoulder_yaw_joint": -0.1410780201099006,
+        "left_elbow_joint": 0.509545763744855,
+        "left_wrist_roll_joint": -1.0967223997227675,
+        "left_wrist_pitch_joint": 0.3150461072937052,
+        "left_wrist_yaw_joint": 0.06834561994964655,
+        "left_hand_thumb_0_joint": 0.0808916273587451,
+        "left_hand_thumb_1_joint": 0.9672156514055796,
+        "left_hand_thumb_2_joint": 0.12353480985625469,
+        "left_hand_middle_0_joint": -0.08204149252563177,
+        "left_hand_middle_1_joint": -0.09448747005320905,
+        "left_hand_index_0_joint": -0.17108289844880106,
+        "left_hand_index_1_joint": -0.28090903877874873
+      },
+      "gap_mm": {
+        "thumb": 138.77567039998374,
+        "index": 140.31123506100974,
+        "middle": 185.9701959994634
+      },
+      "cosines": {
+        "index": 0.9000681042671204,
+        "middle": 0.9588568806648254
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 21.180573105812073,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed21_fruit15_expand2_2",
+      "tree": "seed21",
+      "fruit": "15",
+      "scenario": "qf_train_seed21_fruit15_expand2_2__r02",
+      "parent": "4d7af5e32c94e7d9ffa9b5476d36cc33e212376b31ccbb9c3044133e82e69a89",
+      "stage": "approach",
+      "index": 28,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -1.0936840889805675,
+        "left_shoulder_roll_joint": 0.5696740149550145,
+        "left_shoulder_yaw_joint": -0.08155142396099857,
+        "left_elbow_joint": 0.6266360752706885,
+        "left_wrist_roll_joint": -1.298935974996129,
+        "left_wrist_pitch_joint": 0.4012571420950375,
+        "left_wrist_yaw_joint": 0.08223743291232366,
+        "left_hand_thumb_0_joint": 0.08256656043424615,
+        "left_hand_thumb_1_joint": 0.9566173734175147,
+        "left_hand_thumb_2_joint": 0.11963388192465582,
+        "left_hand_middle_0_joint": -0.0821243582922119,
+        "left_hand_middle_1_joint": -0.08754880132287864,
+        "left_hand_index_0_joint": -0.16851781308007407,
+        "left_hand_index_1_joint": -0.28921570284598064
+      },
+      "gap_mm": {
+        "thumb": 38.59242933066686,
+        "index": 55.191972723325094,
+        "middle": 86.43745767148336
+      },
+      "cosines": {
+        "index": 0.6001269221305847,
+        "middle": 0.8318411111831665
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.883150786161423,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed21_fruit15_expand2_2",
+      "tree": "seed21",
+      "fruit": "15",
+      "scenario": "qf_train_seed21_fruit15_expand2_2__r02",
+      "parent": "4d7af5e32c94e7d9ffa9b5476d36cc33e212376b31ccbb9c3044133e82e69a89",
+      "stage": "reach",
+      "index": 29,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.82115315827921,
+        "left_shoulder_roll_joint": 0.5433640403142851,
+        "left_shoulder_yaw_joint": -0.13864228090596326,
+        "left_elbow_joint": 0.49191544480742555,
+        "left_wrist_roll_joint": -1.1042819062582205,
+        "left_wrist_pitch_joint": 0.31775799608516103,
+        "left_wrist_yaw_joint": 0.06544656058470932,
+        "left_hand_thumb_0_joint": 0.08256656043424615,
+        "left_hand_thumb_1_joint": 0.9566173734175147,
+        "left_hand_thumb_2_joint": 0.11963388192465582,
+        "left_hand_middle_0_joint": -0.0821243582922119,
+        "left_hand_middle_1_joint": -0.08754880132287864,
+        "left_hand_index_0_joint": -0.16851781308007407,
+        "left_hand_index_1_joint": -0.28921570284598064
+      },
+      "gap_mm": {
+        "thumb": 139.22702657254538,
+        "index": 140.3236924317678,
+        "middle": 186.4609508422216
+      },
+      "cosines": {
+        "index": 0.8981401324272156,
+        "middle": 0.9568746089935303
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 21.200712025165558,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit39_expand2_1",
+      "tree": "seed42",
+      "fruit": "39",
+      "scenario": "qf_train_seed42_fruit39_expand2_1__r00",
+      "parent": "9e0ae2938b51e3f111d413efefb34063cee91a989168facbaa6d8c73d0643684",
+      "stage": "approach",
+      "index": 30,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.35634084732521876,
+        "left_shoulder_roll_joint": 0.27964364051053603,
+        "left_shoulder_yaw_joint": -0.2611285107193119,
+        "left_elbow_joint": 0.436256630026198,
+        "left_wrist_roll_joint": -0.9718257733034489,
+        "left_wrist_pitch_joint": -0.11775573540060873,
+        "left_wrist_yaw_joint": -0.22450648086226282,
+        "left_hand_thumb_0_joint": 0.0874274388632157,
+        "left_hand_thumb_1_joint": 0.970233758423126,
+        "left_hand_thumb_2_joint": 0.12454678135677573,
+        "left_hand_middle_0_joint": -0.08421956158359034,
+        "left_hand_middle_1_joint": -0.0880830677267134,
+        "left_hand_index_0_joint": -0.16971317670259897,
+        "left_hand_index_1_joint": -0.2878977781221375
+      },
+      "gap_mm": {
+        "thumb": 54.0741993692716,
+        "index": 26.273490360101064,
+        "middle": 67.23917411835988
+      },
+      "cosines": {
+        "index": 0.5034258365631104,
+        "middle": 0.6294609308242798
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.635465174913406,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit39_expand2_1",
+      "tree": "seed42",
+      "fruit": "39",
+      "scenario": "qf_train_seed42_fruit39_expand2_1__r00",
+      "parent": "9e0ae2938b51e3f111d413efefb34063cee91a989168facbaa6d8c73d0643684",
+      "stage": "reach",
+      "index": 31,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.05262464881248052,
+        "left_shoulder_roll_joint": 0.3499516538233993,
+        "left_shoulder_yaw_joint": -0.3047367596814599,
+        "left_elbow_joint": 0.21110916623007703,
+        "left_wrist_roll_joint": -0.6527893683555485,
+        "left_wrist_pitch_joint": -0.06350291615591629,
+        "left_wrist_yaw_joint": -0.11397042616197475,
+        "left_hand_thumb_0_joint": 0.0874274388632157,
+        "left_hand_thumb_1_joint": 0.970233758423126,
+        "left_hand_thumb_2_joint": 0.12454678135677573,
+        "left_hand_middle_0_joint": -0.08421956158359034,
+        "left_hand_middle_1_joint": -0.0880830677267134,
+        "left_hand_index_0_joint": -0.16971317670259897,
+        "left_hand_index_1_joint": -0.2878977781221375
+      },
+      "gap_mm": {
+        "thumb": 154.58499776395163,
+        "index": 108.04485665829976,
+        "middle": 163.32560168774924
+      },
+      "cosines": {
+        "index": 0.9115474820137024,
+        "middle": 0.8991601467132568
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.629453659057617,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit39_expand2_1",
+      "tree": "seed42",
+      "fruit": "39",
+      "scenario": "qf_train_seed42_fruit39_expand2_1__r01",
+      "parent": "d328bd08c5fe73a1abd8eb5453fe2f6ba61abd42d13d6531bb856f9a5606310d",
+      "stage": "approach",
+      "index": 32,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.37577586625918624,
+        "left_shoulder_roll_joint": 0.31868779627892885,
+        "left_shoulder_yaw_joint": -0.236135152283197,
+        "left_elbow_joint": 0.48123221780450987,
+        "left_wrist_roll_joint": -0.9912090624883669,
+        "left_wrist_pitch_joint": -0.0843605333753675,
+        "left_wrist_yaw_joint": -0.27378884820248284,
+        "left_hand_thumb_0_joint": 0.09802529101926788,
+        "left_hand_thumb_1_joint": 0.9654570779348164,
+        "left_hand_thumb_2_joint": 0.12425526198390284,
+        "left_hand_middle_0_joint": -0.08448316723412208,
+        "left_hand_middle_1_joint": -0.0885493459608484,
+        "left_hand_index_0_joint": -0.17236033867781161,
+        "left_hand_index_1_joint": -0.2889781029269629
+      },
+      "gap_mm": {
+        "thumb": 58.07266520531972,
+        "index": 24.731447419246038,
+        "middle": 70.11778043778737
+      },
+      "cosines": {
+        "index": 0.528394341468811,
+        "middle": 0.6564725637435913
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.725817620754242,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit39_expand2_1",
+      "tree": "seed42",
+      "fruit": "39",
+      "scenario": "qf_train_seed42_fruit39_expand2_1__r01",
+      "parent": "d328bd08c5fe73a1abd8eb5453fe2f6ba61abd42d13d6531bb856f9a5606310d",
+      "stage": "reach",
+      "index": 33,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.06686235315598388,
+        "left_shoulder_roll_joint": 0.3769863416975161,
+        "left_shoulder_yaw_joint": -0.2996548759446356,
+        "left_elbow_joint": 0.22179909650275015,
+        "left_wrist_roll_joint": -0.671361247875592,
+        "left_wrist_pitch_joint": -0.03794989898835409,
+        "left_wrist_yaw_joint": -0.13289822125243236,
+        "left_hand_thumb_0_joint": 0.09802529101926788,
+        "left_hand_thumb_1_joint": 0.9654570779348164,
+        "left_hand_thumb_2_joint": 0.12425526198390284,
+        "left_hand_middle_0_joint": -0.08448316723412208,
+        "left_hand_middle_1_joint": -0.0885493459608484,
+        "left_hand_index_0_joint": -0.17236033867781161,
+        "left_hand_index_1_joint": -0.2889781029269629
+      },
+      "gap_mm": {
+        "thumb": 159.42461179765067,
+        "index": 108.29549418958028,
+        "middle": 164.83046995671592
+      },
+      "cosines": {
+        "index": 0.9210623502731323,
+        "middle": 0.9015191793441772
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.62326967716217,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit39_expand2_1",
+      "tree": "seed42",
+      "fruit": "39",
+      "scenario": "qf_train_seed42_fruit39_expand2_1__r02",
+      "parent": "a8f9cde804285c5f585c7ecf5d30a4d16af107ab831ba1ee8123b5645d73a117",
+      "stage": "approach",
+      "index": 34,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.35659078593739185,
+        "left_shoulder_roll_joint": 0.30945369644122467,
+        "left_shoulder_yaw_joint": -0.24658458158146646,
+        "left_elbow_joint": 0.44657854333664093,
+        "left_wrist_roll_joint": -0.9785842573413144,
+        "left_wrist_pitch_joint": -0.09671560461939736,
+        "left_wrist_yaw_joint": -0.2514104849903237,
+        "left_hand_thumb_0_joint": 0.08416387859729524,
+        "left_hand_thumb_1_joint": 0.9597784373798366,
+        "left_hand_thumb_2_joint": 0.12722486804284514,
+        "left_hand_middle_0_joint": -0.08826976592435881,
+        "left_hand_middle_1_joint": -0.09311349491313171,
+        "left_hand_index_0_joint": -0.1667597635256926,
+        "left_hand_index_1_joint": -0.28578646538148494
+      },
+      "gap_mm": {
+        "thumb": 56.730756035168966,
+        "index": 24.501995613892873,
+        "middle": 68.37185608418783
+      },
+      "cosines": {
+        "index": 0.5086683630943298,
+        "middle": 0.6436998844146729
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.647015810012817,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit39_expand2_1",
+      "tree": "seed42",
+      "fruit": "39",
+      "scenario": "qf_train_seed42_fruit39_expand2_1__r02",
+      "parent": "a8f9cde804285c5f585c7ecf5d30a4d16af107ab831ba1ee8123b5645d73a117",
+      "stage": "reach",
+      "index": 35,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.04642527955534925,
+        "left_shoulder_roll_joint": 0.3696758613508274,
+        "left_shoulder_yaw_joint": -0.3074535702582779,
+        "left_elbow_joint": 0.19952210641060725,
+        "left_wrist_roll_joint": -0.6418729695159403,
+        "left_wrist_pitch_joint": -0.055092783869923445,
+        "left_wrist_yaw_joint": -0.12012133375935463,
+        "left_hand_thumb_0_joint": 0.08416387859729524,
+        "left_hand_thumb_1_joint": 0.9597784373798366,
+        "left_hand_thumb_2_joint": 0.12722486804284514,
+        "left_hand_middle_0_joint": -0.08826976592435881,
+        "left_hand_middle_1_joint": -0.09311349491313171,
+        "left_hand_index_0_joint": -0.1667597635256926,
+        "left_hand_index_1_joint": -0.28578646538148494
+      },
+      "gap_mm": {
+        "thumb": 158.97271918328605,
+        "index": 107.52640055688222,
+        "middle": 163.50967573197684
+      },
+      "cosines": {
+        "index": 0.9180881977081299,
+        "middle": 0.9000728726387024
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.607759058475494,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit28_expand2_2",
+      "tree": "seed42",
+      "fruit": "28",
+      "scenario": "qf_train_seed42_fruit28_expand2_2__r00",
+      "parent": "02311dc7166444ce198ba9cec6f036982517573accaafedbe7f7277fed7073e7",
+      "stage": "approach",
+      "index": 36,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.46096776820840946,
+        "left_shoulder_roll_joint": 0.010858955528117803,
+        "left_shoulder_yaw_joint": -0.5027791809957782,
+        "left_elbow_joint": 0.13576875105036829,
+        "left_wrist_roll_joint": -0.8112039185284523,
+        "left_wrist_pitch_joint": -0.16669266067868388,
+        "left_wrist_yaw_joint": 0.33538172343729467,
+        "left_hand_thumb_0_joint": 0.08344441146095953,
+        "left_hand_thumb_1_joint": 0.9543718320031629,
+        "left_hand_thumb_2_joint": 0.12017463438216056,
+        "left_hand_middle_0_joint": -0.07842136272944653,
+        "left_hand_middle_1_joint": -0.09589553686500019,
+        "left_hand_index_0_joint": -0.16744284942779367,
+        "left_hand_index_1_joint": -0.28878537990446196
+      },
+      "gap_mm": {
+        "thumb": 35.19926356347402,
+        "index": 51.487983634789785,
+        "middle": 70.44896619590124
+      },
+      "cosines": {
+        "index": 0.5547618269920349,
+        "middle": 0.6433608531951904
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.571349203586578,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit28_expand2_2",
+      "tree": "seed42",
+      "fruit": "28",
+      "scenario": "qf_train_seed42_fruit28_expand2_2__r00",
+      "parent": "02311dc7166444ce198ba9cec6f036982517573accaafedbe7f7277fed7073e7",
+      "stage": "reach",
+      "index": 37,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.21391202391405123,
+        "left_shoulder_roll_joint": 0.15655485774121503,
+        "left_shoulder_yaw_joint": -0.4546987494850978,
+        "left_elbow_joint": 0.07143005899052064,
+        "left_wrist_roll_joint": -0.6559992041053746,
+        "left_wrist_pitch_joint": -0.10481191839348902,
+        "left_wrist_yaw_joint": 0.22066564537901542,
+        "left_hand_thumb_0_joint": 0.08344441146095953,
+        "left_hand_thumb_1_joint": 0.9543718320031629,
+        "left_hand_thumb_2_joint": 0.12017463438216056,
+        "left_hand_middle_0_joint": -0.07842136272944653,
+        "left_hand_middle_1_joint": -0.09589553686500019,
+        "left_hand_index_0_joint": -0.16744284942779367,
+        "left_hand_index_1_joint": -0.28878537990446196
+      },
+      "gap_mm": {
+        "thumb": 125.74602054627736,
+        "index": 128.51236151727042,
+        "middle": 165.5937074330648
+      },
+      "cosines": {
+        "index": 0.874059796333313,
+        "middle": 0.910744309425354
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.60524672269821,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit28_expand2_2",
+      "tree": "seed42",
+      "fruit": "28",
+      "scenario": "qf_train_seed42_fruit28_expand2_2__r01",
+      "parent": "2e4807912151a8a9c6515c9df1f453e797a9b1b98c207dc0971057547e799966",
+      "stage": "approach",
+      "index": 38,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.4530222649240805,
+        "left_shoulder_roll_joint": 0.011777864326557627,
+        "left_shoulder_yaw_joint": -0.5098838071606847,
+        "left_elbow_joint": 0.13048770564890969,
+        "left_wrist_roll_joint": -0.7988981047919664,
+        "left_wrist_pitch_joint": -0.169002401294838,
+        "left_wrist_yaw_joint": 0.3346035499134692,
+        "left_hand_thumb_0_joint": 0.08875971207467674,
+        "left_hand_thumb_1_joint": 0.9535047565310083,
+        "left_hand_thumb_2_joint": 0.123089767347654,
+        "left_hand_middle_0_joint": -0.08002417224143675,
+        "left_hand_middle_1_joint": -0.08903894790296471,
+        "left_hand_index_0_joint": -0.1676699772454215,
+        "left_hand_index_1_joint": -0.285787561001536
+      },
+      "gap_mm": {
+        "thumb": 36.765502264817556,
+        "index": 51.66144060166677,
+        "middle": 71.28884034427007
+      },
+      "cosines": {
+        "index": 0.555773138999939,
+        "middle": 0.6508985757827759
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.678208410739899,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit28_expand2_2",
+      "tree": "seed42",
+      "fruit": "28",
+      "scenario": "qf_train_seed42_fruit28_expand2_2__r01",
+      "parent": "2e4807912151a8a9c6515c9df1f453e797a9b1b98c207dc0971057547e799966",
+      "stage": "reach",
+      "index": 39,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.203081130160081,
+        "left_shoulder_roll_joint": 0.1633050855821142,
+        "left_shoulder_yaw_joint": -0.46543557015542353,
+        "left_elbow_joint": 0.06364982291661578,
+        "left_wrist_roll_joint": -0.6364100822447538,
+        "left_wrist_pitch_joint": -0.10837352621716884,
+        "left_wrist_yaw_joint": 0.21181277085807365,
+        "left_hand_thumb_0_joint": 0.08875971207467674,
+        "left_hand_thumb_1_joint": 0.9535047565310083,
+        "left_hand_thumb_2_joint": 0.123089767347654,
+        "left_hand_middle_0_joint": -0.08002417224143675,
+        "left_hand_middle_1_joint": -0.08903894790296471,
+        "left_hand_index_0_joint": -0.1676699772454215,
+        "left_hand_index_1_joint": -0.285787561001536
+      },
+      "gap_mm": {
+        "thumb": 128.31124054463706,
+        "index": 127.18451904328664,
+        "middle": 165.6643985417684
+      },
+      "cosines": {
+        "index": 0.8728408813476562,
+        "middle": 0.9067556858062744
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.690645277500153,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit28_expand2_2",
+      "tree": "seed42",
+      "fruit": "28",
+      "scenario": "qf_train_seed42_fruit28_expand2_2__r02",
+      "parent": "303e358429be6ad54a6921c56a9d7790ac097b798ec0167eacedd800305c87d8",
+      "stage": "approach",
+      "index": 40,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.4766048101429952,
+        "left_shoulder_roll_joint": 0.00029813951939113015,
+        "left_shoulder_yaw_joint": -0.49810532199352686,
+        "left_elbow_joint": 0.1715578854013201,
+        "left_wrist_roll_joint": -0.8028850626661884,
+        "left_wrist_pitch_joint": -0.17354960934503072,
+        "left_wrist_yaw_joint": 0.31936487977348255,
+        "left_hand_thumb_0_joint": 0.08266854755715183,
+        "left_hand_thumb_1_joint": 0.9610310924054724,
+        "left_hand_thumb_2_joint": 0.1279057009490226,
+        "left_hand_middle_0_joint": -0.0846864448390119,
+        "left_hand_middle_1_joint": -0.09662044763990427,
+        "left_hand_index_0_joint": -0.16935064555495882,
+        "left_hand_index_1_joint": -0.2814301454496292
+      },
+      "gap_mm": {
+        "thumb": 37.21448170216878,
+        "index": 51.949427893479665,
+        "middle": 71.15963982613881
+      },
+      "cosines": {
+        "index": 0.5708503723144531,
+        "middle": 0.6597949266433716
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.71908900141716,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed42_fruit28_expand2_2",
+      "tree": "seed42",
+      "fruit": "28",
+      "scenario": "qf_train_seed42_fruit28_expand2_2__r02",
+      "parent": "303e358429be6ad54a6921c56a9d7790ac097b798ec0167eacedd800305c87d8",
+      "stage": "reach",
+      "index": 41,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.2332154315789448,
+        "left_shoulder_roll_joint": 0.1457216866914019,
+        "left_shoulder_yaw_joint": -0.457176651920227,
+        "left_elbow_joint": 0.09930061662729797,
+        "left_wrist_roll_joint": -0.6435530448837827,
+        "left_wrist_pitch_joint": -0.1078573633894995,
+        "left_wrist_yaw_joint": 0.20708076847339138,
+        "left_hand_thumb_0_joint": 0.08266854755715183,
+        "left_hand_thumb_1_joint": 0.9610310924054724,
+        "left_hand_thumb_2_joint": 0.1279057009490226,
+        "left_hand_middle_0_joint": -0.0846864448390119,
+        "left_hand_middle_1_joint": -0.09662044763990427,
+        "left_hand_index_0_joint": -0.16935064555495882,
+        "left_hand_index_1_joint": -0.2814301454496292
+      },
+      "gap_mm": {
+        "thumb": 126.40176104577382,
+        "index": 126.04030357869466,
+        "middle": 163.56050359280906
+      },
+      "cosines": {
+        "index": 0.8733632564544678,
+        "middle": 0.9065341949462891
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.519568026065826,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_expand2_1",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_expand2_1__r00",
+      "parent": "0dbb663cd433e444dd3e6d73c3d0be315f212783381981eb1e5947c181e06f06",
+      "stage": "approach",
+      "index": 42,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.4636536757614049,
+        "left_shoulder_roll_joint": -0.05409750011160733,
+        "left_shoulder_yaw_joint": -0.4226149312588733,
+        "left_elbow_joint": 0.599233307408653,
+        "left_wrist_roll_joint": -0.8291904811808679,
+        "left_wrist_pitch_joint": -0.3867972023775444,
+        "left_wrist_yaw_joint": -0.046475156854696456,
+        "left_hand_thumb_0_joint": 0.09059416067011127,
+        "left_hand_thumb_1_joint": 0.9546475087947592,
+        "left_hand_thumb_2_joint": 0.12074923262870406,
+        "left_hand_middle_0_joint": -0.08717790213885213,
+        "left_hand_middle_1_joint": -0.09312657385697459,
+        "left_hand_index_0_joint": -0.16727353271929005,
+        "left_hand_index_1_joint": -0.28651424525933233
+      },
+      "gap_mm": {
+        "thumb": 41.71812670501073,
+        "index": 46.4096828010877,
+        "middle": 63.10545044215521
+      },
+      "cosines": {
+        "index": 0.5216452479362488,
+        "middle": 0.5684172511100769
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.685368418693542,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_expand2_1",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_expand2_1__r00",
+      "parent": "0dbb663cd433e444dd3e6d73c3d0be315f212783381981eb1e5947c181e06f06",
+      "stage": "reach",
+      "index": 43,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.18128839408099173,
+        "left_shoulder_roll_joint": 0.1479549655025799,
+        "left_shoulder_yaw_joint": -0.40114777093896786,
+        "left_elbow_joint": 0.3392015203056298,
+        "left_wrist_roll_joint": -0.6294408690605515,
+        "left_wrist_pitch_joint": -0.22960408534118804,
+        "left_wrist_yaw_joint": -0.028776323208300696,
+        "left_hand_thumb_0_joint": 0.09059416067011127,
+        "left_hand_thumb_1_joint": 0.9546475087947592,
+        "left_hand_thumb_2_joint": 0.12074923262870406,
+        "left_hand_middle_0_joint": -0.08717790213885213,
+        "left_hand_middle_1_joint": -0.09312657385697459,
+        "left_hand_index_0_joint": -0.16727353271929005,
+        "left_hand_index_1_joint": -0.28651424525933233
+      },
+      "gap_mm": {
+        "thumb": 129.70800088914237,
+        "index": 117.2436265853246,
+        "middle": 152.75383876832328
+      },
+      "cosines": {
+        "index": 0.8640310168266296,
+        "middle": 0.8812888860702515
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.43842226266861,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_expand2_1",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_expand2_1__r01",
+      "parent": "89ecca63b0c2f2bef7c531d4ae33fe4f530461229c99109f99827b0c5ffdfbee",
+      "stage": "approach",
+      "index": 44,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.46466285343228,
+        "left_shoulder_roll_joint": -0.09081941478007559,
+        "left_shoulder_yaw_joint": -0.43811404967361006,
+        "left_elbow_joint": 0.6199067867112804,
+        "left_wrist_roll_joint": -0.8164167775902489,
+        "left_wrist_pitch_joint": -0.4181824756641198,
+        "left_wrist_yaw_joint": -0.030660538010216832,
+        "left_hand_thumb_0_joint": 0.0933564443959597,
+        "left_hand_thumb_1_joint": 0.9697441605474968,
+        "left_hand_thumb_2_joint": 0.1276340711784655,
+        "left_hand_middle_0_joint": -0.08082147428115458,
+        "left_hand_middle_1_joint": -0.0921934557715688,
+        "left_hand_index_0_joint": -0.1684752343886298,
+        "left_hand_index_1_joint": -0.28079274133561194
+      },
+      "gap_mm": {
+        "thumb": 40.268169215043386,
+        "index": 47.60998623641332,
+        "middle": 63.693338504155484
+      },
+      "cosines": {
+        "index": 0.5471827387809753,
+        "middle": 0.5883469581604004
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.644890904426575,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_expand2_1",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_expand2_1__r01",
+      "parent": "89ecca63b0c2f2bef7c531d4ae33fe4f530461229c99109f99827b0c5ffdfbee",
+      "stage": "reach",
+      "index": 45,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.18150194350458876,
+        "left_shoulder_roll_joint": 0.11125604353981153,
+        "left_shoulder_yaw_joint": -0.4117601301528393,
+        "left_elbow_joint": 0.3625107775694701,
+        "left_wrist_roll_joint": -0.625411124507943,
+        "left_wrist_pitch_joint": -0.26093277694382194,
+        "left_wrist_yaw_joint": -0.020409478275199178,
+        "left_hand_thumb_0_joint": 0.0933564443959597,
+        "left_hand_thumb_1_joint": 0.9697441605474968,
+        "left_hand_thumb_2_joint": 0.1276340711784655,
+        "left_hand_middle_0_joint": -0.08082147428115458,
+        "left_hand_middle_1_joint": -0.0921934557715688,
+        "left_hand_index_0_joint": -0.1684752343886298,
+        "left_hand_index_1_joint": -0.28079274133561194
+      },
+      "gap_mm": {
+        "thumb": 128.60109793217978,
+        "index": 119.72507225545247,
+        "middle": 153.72995423348746
+      },
+      "cosines": {
+        "index": 0.86886066198349,
+        "middle": 0.8860480189323425
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.47317624092102,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_expand2_1",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_expand2_1__r02",
+      "parent": "298983d520a84131271863065ad8fceec21484e2e2b3f460aa12f3a335cf458a",
+      "stage": "approach",
+      "index": 46,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.46609748941249735,
+        "left_shoulder_roll_joint": -0.09319804966805653,
+        "left_shoulder_yaw_joint": -0.4385825369767921,
+        "left_elbow_joint": 0.6212923839887037,
+        "left_wrist_roll_joint": -0.8156172478320145,
+        "left_wrist_pitch_joint": -0.4197113665608496,
+        "left_wrist_yaw_joint": -0.03017283728630591,
+        "left_hand_thumb_0_joint": 0.09780361493880636,
+        "left_hand_thumb_1_joint": 0.96004306459701,
+        "left_hand_thumb_2_joint": 0.11989790744617419,
+        "left_hand_middle_0_joint": -0.08116386369081871,
+        "left_hand_middle_1_joint": -0.09635673539978355,
+        "left_hand_index_0_joint": -0.16910853801992298,
+        "left_hand_index_1_joint": -0.28318025399718605
+      },
+      "gap_mm": {
+        "thumb": 39.991938939412435,
+        "index": 47.820204367955526,
+        "middle": 63.42598187001547
+      },
+      "cosines": {
+        "index": 0.5347850322723389,
+        "middle": 0.575592041015625
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.625168472528458,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_expand2_1",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_expand2_1__r02",
+      "parent": "298983d520a84131271863065ad8fceec21484e2e2b3f460aa12f3a335cf458a",
+      "stage": "reach",
+      "index": 47,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.17697301204904475,
+        "left_shoulder_roll_joint": 0.11841791380844927,
+        "left_shoulder_yaw_joint": -0.408248909318537,
+        "left_elbow_joint": 0.35491633515397897,
+        "left_wrist_roll_joint": -0.6214971601666632,
+        "left_wrist_pitch_joint": -0.25389938319848665,
+        "left_wrist_yaw_joint": -0.023209554728005243,
+        "left_hand_thumb_0_joint": 0.09780361493880636,
+        "left_hand_thumb_1_joint": 0.96004306459701,
+        "left_hand_thumb_2_joint": 0.11989790744617419,
+        "left_hand_middle_0_joint": -0.08116386369081871,
+        "left_hand_middle_1_joint": -0.09635673539978355,
+        "left_hand_index_0_joint": -0.16910853801992298,
+        "left_hand_index_1_joint": -0.28318025399718605
+      },
+      "gap_mm": {
+        "thumb": 130.7329474595388,
+        "index": 122.15633081467946,
+        "middle": 156.0816405919393
+      },
+      "cosines": {
+        "index": 0.8692531585693359,
+        "middle": 0.8865454196929932
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.71111649274826,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_expand2_2",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_expand2_2__r00",
+      "parent": "93383b1772032d7a8c7511fe7f84af2d0e724bfc6a0603d27a5ffa23de7641b1",
+      "stage": "approach",
+      "index": 48,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.5647683147987304,
+        "left_shoulder_roll_joint": -0.06837813798983719,
+        "left_shoulder_yaw_joint": -0.36186481694359135,
+        "left_elbow_joint": 0.7618976547492364,
+        "left_wrist_roll_joint": -0.8748369348196001,
+        "left_wrist_pitch_joint": -0.40879600151959067,
+        "left_wrist_yaw_joint": -0.13364470112489626,
+        "left_hand_thumb_0_joint": 0.09335337532755368,
+        "left_hand_thumb_1_joint": 0.9562501207210138,
+        "left_hand_thumb_2_joint": 0.12346768373760848,
+        "left_hand_middle_0_joint": -0.08031411605238895,
+        "left_hand_middle_1_joint": -0.09032478542245721,
+        "left_hand_index_0_joint": -0.16932647386359895,
+        "left_hand_index_1_joint": -0.2887234463704363
+      },
+      "gap_mm": {
+        "thumb": 41.26322405608495,
+        "index": 45.53108053477605,
+        "middle": 62.56184118064245
+      },
+      "cosines": {
+        "index": 0.5203807353973389,
+        "middle": 0.5688480138778687
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.619008332490921,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_expand2_2",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_expand2_2__r00",
+      "parent": "93383b1772032d7a8c7511fe7f84af2d0e724bfc6a0603d27a5ffa23de7641b1",
+      "stage": "reach",
+      "index": 49,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.25278504655409195,
+        "left_shoulder_roll_joint": 0.129968037093031,
+        "left_shoulder_yaw_joint": -0.3685782579042594,
+        "left_elbow_joint": 0.45566701397789516,
+        "left_wrist_roll_joint": -0.6601759774076176,
+        "left_wrist_pitch_joint": -0.259236765725683,
+        "left_wrist_yaw_joint": -0.07943278912490657,
+        "left_hand_thumb_0_joint": 0.09335337532755368,
+        "left_hand_thumb_1_joint": 0.9562501207210138,
+        "left_hand_thumb_2_joint": 0.12346768373760848,
+        "left_hand_middle_0_joint": -0.08031411605238895,
+        "left_hand_middle_1_joint": -0.09032478542245721,
+        "left_hand_index_0_joint": -0.16932647386359895,
+        "left_hand_index_1_joint": -0.2887234463704363
+      },
+      "gap_mm": {
+        "thumb": 130.2943019774755,
+        "index": 116.35337161095937,
+        "middle": 152.0806937125524
+      },
+      "cosines": {
+        "index": 0.865750789642334,
+        "middle": 0.8796593546867371
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.450134575366974,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_expand2_2",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_expand2_2__r01",
+      "parent": "ba9dc74e141e78178ff6ffed735debef7de0ca7c63223f8bdd0225c602bd70e7",
+      "stage": "approach",
+      "index": 50,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.5685528419519376,
+        "left_shoulder_roll_joint": -0.04888589289220115,
+        "left_shoulder_yaw_joint": -0.34856375491600416,
+        "left_elbow_joint": 0.7629998699507203,
+        "left_wrist_roll_joint": -0.8932931787058502,
+        "left_wrist_pitch_joint": -0.3893917246360202,
+        "left_wrist_yaw_joint": -0.15305241724431023,
+        "left_hand_thumb_0_joint": 0.09040241625445716,
+        "left_hand_thumb_1_joint": 0.9674587308402621,
+        "left_hand_thumb_2_joint": 0.1217329627500272,
+        "left_hand_middle_0_joint": -0.08419763415061238,
+        "left_hand_middle_1_joint": -0.08972750328523392,
+        "left_hand_index_0_joint": -0.17246982919249376,
+        "left_hand_index_1_joint": -0.28649071870829595
+      },
+      "gap_mm": {
+        "thumb": 42.021357884724935,
+        "index": 43.935948481877645,
+        "middle": 61.80223958762487
+      },
+      "cosines": {
+        "index": 0.5286296606063843,
+        "middle": 0.5703414678573608
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.617694050073624,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_expand2_2",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_expand2_2__r01",
+      "parent": "ba9dc74e141e78178ff6ffed735debef7de0ca7c63223f8bdd0225c602bd70e7",
+      "stage": "reach",
+      "index": 51,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.23671366674418304,
+        "left_shoulder_roll_joint": 0.14640011273555248,
+        "left_shoulder_yaw_joint": -0.361618933537888,
+        "left_elbow_joint": 0.43747490504160913,
+        "left_wrist_roll_joint": -0.6750979170826391,
+        "left_wrist_pitch_joint": -0.23740523840509195,
+        "left_wrist_yaw_joint": -0.08890693366271246,
+        "left_hand_thumb_0_joint": 0.09040241625445716,
+        "left_hand_thumb_1_joint": 0.9674587308402621,
+        "left_hand_thumb_2_joint": 0.1217329627500272,
+        "left_hand_middle_0_joint": -0.08419763415061238,
+        "left_hand_middle_1_joint": -0.08972750328523392,
+        "left_hand_index_0_joint": -0.17246982919249376,
+        "left_hand_index_1_joint": -0.28649071870829595
+      },
+      "gap_mm": {
+        "thumb": 134.42515718015036,
+        "index": 117.09460007222494,
+        "middle": 154.09369157822928
+      },
+      "cosines": {
+        "index": 0.8747652173042297,
+        "middle": 0.8825971484184265
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.722921192646027,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_expand2_2",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_expand2_2__r02",
+      "parent": "988f23d0f8a331e372bfb40d38bc15688870500e8f2cf533776a6d4f58b27e96",
+      "stage": "approach",
+      "index": 52,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.5077482511738995,
+        "left_shoulder_roll_joint": -0.07022614086632285,
+        "left_shoulder_yaw_joint": -0.40229324516583936,
+        "left_elbow_joint": 0.6716444513074491,
+        "left_wrist_roll_joint": -0.8533812543757556,
+        "left_wrist_pitch_joint": -0.4007413303072438,
+        "left_wrist_yaw_joint": -0.07908361903991773,
+        "left_hand_thumb_0_joint": 0.09659781032837111,
+        "left_hand_thumb_1_joint": 0.9628953972273326,
+        "left_hand_thumb_2_joint": 0.12276452300135351,
+        "left_hand_middle_0_joint": -0.08669195791522587,
+        "left_hand_middle_1_joint": -0.09301457504183225,
+        "left_hand_index_0_joint": -0.16785297906276508,
+        "left_hand_index_1_joint": -0.28093313281103044
+      },
+      "gap_mm": {
+        "thumb": 40.72495686086019,
+        "index": 45.53205656083425,
+        "middle": 61.907628050168356
+      },
+      "cosines": {
+        "index": 0.5156709551811218,
+        "middle": 0.5706247091293335
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 11.570067703723907,
+      "touch": false
+    },
+    {
+      "case_id": "qf_train_seed7_fruit3_expand2_2",
+      "tree": "seed7",
+      "fruit": "3",
+      "scenario": "qf_train_seed7_fruit3_expand2_2__r02",
+      "parent": "988f23d0f8a331e372bfb40d38bc15688870500e8f2cf533776a6d4f58b27e96",
+      "stage": "reach",
+      "index": 53,
+      "passed": true,
+      "joints": {
+        "left_shoulder_pitch_joint": -0.20501216081848694,
+        "left_shoulder_roll_joint": 0.132923678599531,
+        "left_shoulder_yaw_joint": -0.3954431378681251,
+        "left_elbow_joint": 0.38794185962384536,
+        "left_wrist_roll_joint": -0.6529264742883318,
+        "left_wrist_pitch_joint": -0.24053007701312357,
+        "left_wrist_yaw_joint": -0.047378289762520905,
+        "left_hand_thumb_0_joint": 0.09659781032837111,
+        "left_hand_thumb_1_joint": 0.9628953972273326,
+        "left_hand_thumb_2_joint": 0.12276452300135351,
+        "left_hand_middle_0_joint": -0.08669195791522587,
+        "left_hand_middle_1_joint": -0.09301457504183225,
+        "left_hand_index_0_joint": -0.16785297906276508,
+        "left_hand_index_1_joint": -0.28093313281103044
+      },
+      "gap_mm": {
+        "thumb": 131.69791685612998,
+        "index": 118.60733615430196,
+        "middle": 154.0088741687139
+      },
+      "cosines": {
+        "index": 0.8682950139045715,
+        "middle": 0.8855153322219849
+      },
+      "attached": true,
+      "grasp": false,
+      "closest_proxy_cm": 20.59847116470337,
+      "touch": false
+    }
+  ]
+}

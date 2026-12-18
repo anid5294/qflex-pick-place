@@ -1,0 +1,24 @@
+{
+  "palm_minus_apple_m": [
+    -0.06476330757141113,
+    -0.10702455043792725,
+    -0.07143545150756836
+  ],
+  "palm_quaternion_xyzw": [
+    -0.20973458886146545,
+    -0.34882649779319763,
+    0.5223753452301025,
+    0.7493032813072205
+  ],
+  "case": "qf_train_seed42_fruit28_expand2_2",
+  "scenario": "qf_train_seed42_fruit28_expand2_2__r00",
+  "fingers": {
+    "left_hand_thumb_0_joint": 0.0900196060538292,
+    "left_hand_thumb_1_joint": 0.9625523686408997,
+    "left_hand_thumb_2_joint": 0.11803380399942398,
+    "left_hand_middle_0_joint": -0.07632908970117569,
+    "left_hand_middle_1_joint": -0.08663023263216019,
+    "left_hand_index_0_joint": -0.16548092663288116,
+    "left_hand_index_1_joint": -0.27943748235702515
+  }
+}

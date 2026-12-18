@@ -8,9 +8,9 @@ different inputs).
 
 Task outcome
 ------------
-Success and failure follow harvest_isaac exactly (see :mod:`harvest_rl.task_logic`, which is
-tested step-for-step against the original code): the stem must break during a sustained
-opposing grip, the apple must be carried (lifted 6 cm, 10 steps), released (hand open, no
+The stem must break during a sustained opposing grip. Carry requires 6 cm of controlled
+displacement in mounted scenes or a 6 cm lift in legacy scenes, for 10 qualifying steps.
+The apple must then be released (hand open, no
 contact, palm > 18 cm away) and rest in the basket for 30 steps. Breaking the stem without a
 grip, dropping the apple below 0.40 m, or a non-finite state is a failure.
 
@@ -143,6 +143,7 @@ class OrchardEnv(DirectRLEnv):
                 apple_radius=self.cfg.fruit.radius,
                 apple_mass=self.cfg.fruit.mass,
                 apple_rest_height=self.cfg.fruit.center[2],
+                mounted_carry=getattr(self.cfg, "mounted_spec", None) is not None,
                 basket_center=self.cfg.basket_position,
                 basket_half_inner=(BASKET_INNER_SIZE[0] / 2 - 0.01, BASKET_INNER_SIZE[1] / 2 - 0.01),
                 gravity=-self.cfg.sim.gravity[2],
@@ -250,6 +251,7 @@ class OrchardEnv(DirectRLEnv):
             apple_pos=as_torch(apple.root_pos_w) - origins,
             apple_speed=torch.linalg.norm(as_torch(apple.root_lin_vel_w), dim=-1),
             palm_pos=as_torch(robot.body_pos_w)[:, self._grasp_palm_id] - origins,
+            palm_quat_xyzw=canonical_quat(as_torch(robot.body_quat_w)[:, self._grasp_palm_id]),
             thumb_forces=magnitudes[:, self._thumb_cols],
             finger_forces=magnitudes[:, self._finger_cols],
             basket_normal_force_z=forces[:, 0, 2],
