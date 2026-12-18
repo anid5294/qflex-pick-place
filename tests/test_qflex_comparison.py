@@ -172,9 +172,9 @@ class ComparisonManifestTests(unittest.TestCase):
                 update_interval=32, episode_limit_controls=90,
                 wall_seconds=600, checkpoint_every=1024)
             self.assertEqual(cold["training_case_ids"], ["train"] * 3)
-            self.assertEqual(cold["reward_contract"], "qflex_full_pick_place_reward_v2")
+            self.assertEqual(cold["reward_contract"], "qflex_full_pick_place_reward_v3")
             self.assertEqual(cold["task_sha256"], comparison.canonical_sha256(
-                dict(task, reward=cold["reward_contract"])))
+                dict(task, reward=cold["reward_contract"], carry="controlled_displacement_v1")))
             fixed_manifest = json.loads(manifest.read_text())
             fixed_manifest["selection_policy"] = "fixed_final"
             fixed_manifest["cases"][1]["split"] = "test"

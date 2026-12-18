@@ -38,8 +38,22 @@ class AcquisitionQflex:
     def __init__(self, *, obs_dim=72, seed=0, hidden_sizes=(256,256,256),
                  flow_steps=20, gradient_steps=20, capacity=4096, gamma=0.99,
                  contract_name='qflex_policy_physical_v1'):
-        if obs_dim not in (72,82,86) or capacity < 2 or flow_steps < 2 or gradient_steps < 1 or not 0 < gamma <= 1:
+        if obs_dim not in (72,82,86,88,89,92,94,106,114,121) or capacity < 2 or flow_steps < 2 or gradient_steps < 1 or not 0 < gamma <= 1:
             raise ValueError('Invalid Qflex configuration')
+        if (contract_name == 'harvest_stability_121_v1') != (obs_dim == 121):
+            raise ValueError('Post-break stability requires 121 inputs')
+        if (contract_name == 'harvest_grip_114_v1') != (obs_dim == 114):
+            raise ValueError('Grip force feedback requires 114 inputs')
+        if (contract_name == 'harvest_clearance_106_v1') != (obs_dim == 106):
+            raise ValueError('Finger clearance requires 106 inputs')
+        if (contract_name == 'harvest_stem_92_v1') != (obs_dim == 92):
+            raise ValueError('Stem geometry requires 92 inputs')
+        if (contract_name == 'harvest_release_94_v1') != (obs_dim == 94):
+            raise ValueError('Learned release requires 94 inputs')
+        if (contract_name == 'harvest_objective_88_v1') != (obs_dim == 88):
+            raise ValueError('Rehearsal requires 88 inputs')
+        if (contract_name == 'qflex_grasp_progress_89_v1') != (obs_dim == 89):
+            raise ValueError('Grasp progress contract requires exactly 89 inputs')
         if (contract_name == 'qflex_full_pick_place_86_v1') != (obs_dim == 86):
             raise ValueError('Full-task observation contract must use exactly 86 inputs')
         self.config = dict(obs_dim=obs_dim, seed=seed, hidden_sizes=tuple(hidden_sizes),
@@ -51,7 +65,7 @@ class AcquisitionQflex:
         self.algorithm = FlowExp(net, params, grad_step_num=gradient_steps, gamma=gamma)
         self.observation_contract=dict(name=contract_name,policy_dim=obs_dim,
             action_dim=14,critic_input='same_as_policy',normalization='upstream_batch_renorm_only',
-            input_scaling='existing_environment_physical_scaling',geometry10=obs_dim in (82,86),
+            input_scaling='existing_environment_physical_scaling',geometry10=obs_dim in (82,86,88,89,92,94,106,114,121),
             replay_action='bounded_pre_governor_command',asymmetric_ppo_critic=False)
         self.replay=[]
         self.cursor=0
@@ -108,6 +122,27 @@ class AcquisitionQflex:
             raise RuntimeError('Nonfinite metrics or unchanged parameters')
         self.updates+=1
         return {**metrics,'max_parameter_change':delta,'parameter_changes':changes,'updates':self.updates}
+
+    def terminal_calibration(self):
+        """Score replay terminals with exact one-step targets, without updating BN or RNG."""
+        rows = [row for row in self.replay if row[3]]
+        if not rows:
+            return dict(terminals=0)
+        obs, actions, targets = (jnp.asarray(np.stack(values)) for values in list(zip(*rows))[:3])
+        actor = self.algorithm
+        p = actor.state.params
+        predictions = [actor.agent.q(w, h, obs, actions, is_training=False)[0]
+                       for w, h in ((p.q1, p.q1_state), (p.q2, p.q2_state))]
+        low = np.asarray(jnp.minimum(*predictions)).reshape(-1)
+        y = np.asarray(targets).reshape(-1)
+        if low.shape != y.shape or not np.isfinite(low).all():
+            raise ValueError("Invalid replay critic predictions")
+        result = dict(terminals=len(rows))
+        for name, mask in (("penalty", y == -10), ("other", y != -10)):
+            if mask.any():
+                result[name] = dict(count=int(mask.sum()), median=float(np.median(low[mask])),
+                                    mae=float(np.mean(np.abs(low[mask] - y[mask]))))
+        return result
 
     def save(self,path):
         # Trusted local checkpoint only; pickle must never load untrusted files.

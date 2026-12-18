@@ -1,0 +1,5 @@
+# Install with --no-deps into an isolated overlay for the existing Isaac environment.
+rsl-rl-lib==2.3.3
+GitPython==3.1.45
+gitdb==4.0.12
+smmap==5.0.3

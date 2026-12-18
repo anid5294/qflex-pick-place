@@ -1,4 +1,4 @@
-"""Frozen paired-case evaluation for the shared end-to-end Qflex task."""
+"""Frozen Qflex and PPO evaluation on the shared full pick-and-place task."""
 from __future__ import annotations
 
 import argparse
@@ -24,6 +24,12 @@ def preflight(manifest_path, binding_path, checkpoint, *, split):
         raise ValueError("Evaluation split must be validation or test")
     manifest = load_manifest(manifest_path)
     binding = json.loads(Path(binding_path).read_text())
+    algorithm = binding.get("algorithm", "qflex")
+    if algorithm not in ("qflex", "ppo"):
+        raise ValueError("Unknown full-task evaluation algorithm")
+    if algorithm == "ppo" and binding.get("ppo_source_sha256") != file_sha256(
+            ROOT / "harvest_rl/harvest_rl/training/full_task_ppo.py"):
+        raise ValueError("PPO learner source changed before evaluation")
     if split == "test" and binding.get("experiment_profile") == "pilot":
         raise ValueError("Pilot runs use validation cases only")
     if binding["manifest_sha256"] != canonical_sha256(manifest):
@@ -32,12 +38,18 @@ def preflight(manifest_path, binding_path, checkpoint, *, split):
         raise ValueError("Training runner changed before evaluation")
     if binding["reward_sha256"] != file_sha256(ROOT / "harvest_rl/harvest_rl/training/qflex_full_task.py"):
         raise ValueError("Reward and physical collector changed before evaluation")
-    if binding.get("native_telemetry_sha256") is not None and (
-            binding["native_telemetry_sha256"]
-            != file_sha256(ROOT / "harvest_rl/harvest_rl/mounted_native_telemetry.py")):
+    if (binding.get("carry_rule") != "controlled_displacement_v1" or binding.get("carry_sources") != {
+            name: file_sha256(ROOT / "harvest_rl/harvest_rl" / name)
+            for name in ("task_logic.py", "orchard_env.py")}):
+        raise ValueError("Missing or changed carry rule since training")
+    if binding.get("basket_verifier_sha256") != file_sha256(
+            ROOT / "harvest_rl/harvest_rl/mounted_basket_verifier.py"):
+        raise ValueError("Missing or changed mounted basket verifier since training")
+    if binding.get("native_telemetry_sha256") != file_sha256(
+            ROOT / "harvest_rl/harvest_rl/mounted_native_telemetry.py"):
         raise ValueError("Native contact telemetry changed before evaluation")
     if not Path(checkpoint).is_file():
-        raise ValueError("Missing frozen Qflex checkpoint")
+        raise ValueError("Missing frozen learner checkpoint")
     if binding.get("selection_policy") in ("fixed_final", "fixed_budget_final") and split == "test":
         result_path = Path(binding_path).parent / "RESULT.json"
         if not result_path.is_file():
@@ -74,10 +86,22 @@ def evaluation_metrics(outcomes):
                 tree_balanced_success_rate=sum(row["success_rate"] for row in per_tree.values()) / len(per_tree))
 
 
+def evaluation_result_present(output, checkpoint, binding):
+    from train_qflex_full_task import file_sha256
+    try:
+        result = json.loads((output / "RESULT.json").read_text())
+        algorithm = binding.get("algorithm", "qflex")
+        return (result["schema"] == f"{algorithm}_full_task_evaluation_v1"
+                and result["manifest_sha256"] == binding["manifest_sha256"]
+                and result["checkpoint_sha256"] == file_sha256(checkpoint)
+                and result["cases"] == len(result["outcomes"]) > 0)
+    except (KeyError, TypeError, ValueError, OSError):
+        return False
+
+
 def execute(manifest, binding, ids, checkpoint, output):
     import torch
     from isaaclab.app import AppLauncher
-    from harvest_rl.training.acquisition_qflex import AcquisitionQflex
     from harvest_rl.training.dense_acquisition_env import open_dense_episode
     from harvest_rl.training.qflex_full_task import collect_episode
     from qflex_comparison import canonical_sha256
@@ -86,10 +110,23 @@ def execute(manifest, binding, ids, checkpoint, output):
 
     output = Path(output)
     output.mkdir(parents=True, exist_ok=False)
-    learner = AcquisitionQflex.load(checkpoint)
-    if canonical_sha256(learner.config) != binding["qflex_config_sha256"]:
-        raise ValueError("Evaluator loaded a different Qflex configuration")
-    updates, replay_rows = learner.updates, len(learner.replay)
+    algorithm = binding.get("algorithm", "qflex")
+    if algorithm == "ppo":
+        from harvest_rl.training.full_task_ppo import FullTaskPPO
+        learner = FullTaskPPO.load(checkpoint)
+    else:
+        from harvest_rl.training.acquisition_qflex import AcquisitionQflex
+        learner = AcquisitionQflex.load(checkpoint)
+    if canonical_sha256(learner.config) != binding[f"{algorithm}_config_sha256"]:
+        raise ValueError("Evaluator loaded a different learner configuration")
+
+    def frozen_counters():
+        if algorithm == "ppo":
+            return dict(frozen_updates=learner.updates, frozen_rollout_rows=learner.rollout_rows,
+                        frozen_transitions=learner.transitions)
+        return dict(frozen_updates=learner.updates, frozen_replay_rows=len(learner.replay))
+
+    counters = frozen_counters()
     checkpoint_sha = file_sha256(checkpoint)
     torch.set_num_threads(1)
     app = AppLauncher(headless=True, device="cpu", enable_cameras=False,
@@ -97,6 +134,8 @@ def execute(manifest, binding, ids, checkpoint, output):
     by_id = {c["case_id"]: c for c in manifest["cases"]}
     bank=load_bank(manifest)
     requests=[(cid,scenario) for cid in ids for scenario in (bank["cases"][cid] if bank is not None else [None])]
+    # A formation-only training deadline never shortens the full-task evaluation.
+    physical_limit = binding.get("physical_limit_controls", binding["episode_limit_controls"])
     outcomes = []
     try:
         for index, (cid,scenario) in enumerate(requests):
@@ -105,30 +144,30 @@ def execute(manifest, binding, ids, checkpoint, output):
             review,asset,reset_seed=resolve_inputs(case,scenario)
             (output/f"case{index:04d}_request.json").write_text(json.dumps(dict(case_id=cid,
                 reset_seed=reset_seed,scenario=scenario),indent=2)+'\n')
-            if review["bounds"]["per_pick_steps"] < binding["episode_limit_controls"]:
+            if review["bounds"]["per_pick_steps"] < physical_limit:
                 raise ValueError("Evaluation case has a shorter task clock")
             handle = open_dense_episode(review, asset, output, index,
                 case["admission"]["receipt_sha256"],
                 initial_case=review["initial_case"], reset_seed=reset_seed,
-                max_task_seconds=binding["episode_limit_controls"] / 30.)
+                max_task_seconds=physical_limit / 30.)
             try:
                 if str(handle.env.active_target_id) != case["target_id"]:
                     raise ValueError("Evaluator substituted target")
                 result = collect_episode(handle, learner, review, asset,
-                    output / f"case{index:04d}_qflex.jsonl", deterministic=True,
-                    task_limit_controls=binding["episode_limit_controls"])
+                    output / f"case{index:04d}_{algorithm}.jsonl", deterministic=True,
+                    task_limit_controls=physical_limit)
                 outcomes.append(dict(case_id=cid, tree_id=case["tree_id"],
                     scenario_id=scenario["scenario_id"] if scenario else None, **result))
             finally:
                 handle.close()
-        if (learner.updates != updates or len(learner.replay) != replay_rows
-                or file_sha256(checkpoint) != checkpoint_sha):
-            raise RuntimeError("Frozen evaluation changed Qflex training state")
-        summary = dict(schema="qflex_full_task_evaluation_v1", mode=binding["mode"],
+        if frozen_counters() != counters or file_sha256(checkpoint) != checkpoint_sha:
+            raise RuntimeError("Frozen evaluation changed learner training state")
+        summary = dict(schema=f"{algorithm}_full_task_evaluation_v1", mode=binding["mode"],
+            training_reward_contract=binding.get("reward_contract"), evaluation_reward_version="v3",
             checkpoint_sha256=checkpoint_sha, manifest_sha256=binding["manifest_sha256"],
             cases=len(requests), parent_cases=len(ids),
-            frozen_updates=updates, frozen_replay_rows=replay_rows,
             successes=sum(row["success"] for row in outcomes), outcomes=outcomes,
+            **counters,
             **evaluation_metrics(outcomes))
         (output / "RESULT.json").write_text(json.dumps(summary, indent=2, allow_nan=False) + "\n")
         return summary
@@ -163,7 +202,7 @@ def main(argv=None):
     claim_path = args.output.with_name(args.output.name + ".claim.json")
     log_path = args.output.with_name(args.output.name + ".supervisor.log")
     if args.output.exists() or claim_path.exists() or log_path.exists():
-        raise FileExistsError("Qflex evaluation output or claim already exists")
+        raise FileExistsError("Evaluation output or claim already exists")
     with lock_path.open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         if competing_trials():
@@ -192,12 +231,14 @@ def main(argv=None):
                     os.killpg(child.pid, signal.SIGKILL)
                     child.wait()
                 exit_code = child.returncode
-        claim_path.write_text(json.dumps(dict(status="completed" if exit_code == 0 and not timed_out
-            else "stopped_no_retry", exit_code=exit_code, wall_limit=timed_out,
+        valid_result = evaluation_result_present(args.output, args.checkpoint, binding)
+        completed = exit_code == 0 and not timed_out and valid_result
+        claim_path.write_text(json.dumps(dict(status="completed" if completed else "stopped_no_retry",
+            exit_code=exit_code, wall_limit=timed_out, valid_result=valid_result,
             elapsed_seconds=time.monotonic()-start, split=args.split,
             checkpoint=str(args.checkpoint), binding=binding),
             indent=2, allow_nan=False) + "\n")
-        return 0 if exit_code == 0 and not timed_out else 1
+        return 0 if completed else 1
 
 
 if __name__ == "__main__":

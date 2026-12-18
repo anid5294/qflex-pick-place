@@ -1,0 +1,88 @@
+{
+  "schema": "qflex_experiment_v1",
+  "experiment": "stage1_cadence_v1",
+  "worlds": 1,
+  "selection_policy": "fixed_budget_final",
+  "seed_pairs": [
+    {
+      "learner_seed": 0,
+      "schedule_seed": 1000
+    }
+  ],
+  "learner": {
+    "obs_dim": 89,
+    "hidden_sizes": [
+      64,
+      64
+    ],
+    "flow_steps": 4,
+    "gradient_steps": 2,
+    "capacity": 16384,
+    "gamma": 0.999,
+    "contract_name": "qflex_grasp_progress_89_v1"
+  },
+  "training": {
+    "update_interval": 4,
+    "learning_starts": 256,
+    "episode_limit_controls": 180,
+    "failure_policy": "task_failures_within_budget_v1",
+    "objective": "acquisition_v1",
+    "reward_version": "v4"
+  },
+  "profiles": {
+    "pilot": {
+      "learner_seeds": [
+        0
+      ],
+      "transition_budget": 8192,
+      "episodes": 8192,
+      "wall_seconds": 21600,
+      "checkpoint_every": 2048,
+      "validation_transitions": [
+        2048,
+        4096,
+        8192
+      ],
+      "final_test": false
+    }
+  },
+  "evaluation": {
+    "wall_seconds": 7200,
+    "policy": "deterministic",
+    "validation_scenarios": 9,
+    "test_scenarios": 21,
+    "primary_metric": "equal_weight_mean_of_per_tree_placement_success_rates",
+    "comparison": "paired_differences_by_learner_seed",
+    "checkpoint_selection": "completed_final_transition_budget",
+    "incomplete_runs": "report_separately_without_final_test_scoring",
+    "costs": [
+      "online_transitions",
+      "learner_updates",
+      "elapsed_seconds",
+      "teacher_collection",
+      "teacher_fitting"
+    ]
+  },
+  "rationale": {
+    "scope": "Cold development only. Both policies observe touch history and opposing streaks. Train for up to 180 decisions per reset and probe six reserved training starts.",
+    "seeds": "One paired seed for diagnosis only.",
+    "budget": "Review the pilot before freezing the scored comparison. Changes apply to a new shared experiment version.",
+    "updates": "Qflex updates every fourth control from 256. PPO retains its 256-control rollouts. Same task, reward, schedule and interaction budget.",
+    "architecture": "Original learner settings. Qflex retains the latest 16,384 transitions in its circular replay.",
+    "evaluation": "Reserved formation probes only for complete runs. No scored comparison or final test.",
+    "limits": "These settings are a starting protocol; task convergence and optimality require empirical evidence.",
+    "worlds": "The native full-inventory telemetry and reset path supports one world per worker.",
+    "guard": "For development only. Stop after the current episode when Qflex checkpoint mean absolute error on at least 16 terminal penalties reaches 10. Record the run as stopped for inspection even at the endpoint."
+  },
+  "sources": [
+    "https://github.com/LNSGroup/Qflex/blob/a028cfa76525a62bfb90d76c6f1535f697121383/scripts/train.py",
+    "https://arxiv.org/abs/2601.19707",
+    "https://arxiv.org/abs/1709.06560"
+  ],
+  "optimizer": {
+    "algorithm": "adam",
+    "learning_rate": 0.0003,
+    "batch_size": 32
+  },
+  "qflex_critic_guard": "terminal_mae_v1"
+}

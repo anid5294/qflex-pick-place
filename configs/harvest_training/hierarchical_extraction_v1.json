@@ -1,0 +1,26 @@
+{
+  "scope": "Training-only hierarchical controlled extraction feasibility. Placement is outside this endpoint.",
+  "interface": {"observations":121,"commands":14,"governor":"unchanged","handoff":"next control after first verified attached opposing grasp","episode_limit":300,"reward":"V5 with clearance and stability","retention":"uninterrupted five controls after break","loss_termination":"unchanged"},
+  "comparison": {
+    "methods":["cold PPO","IK actor warm PPO","cold Qflex","IK actor warm Qflex"],
+    "initialization":"Each method freezes its own qualified acquisition actor, copies only its actor into extraction and starts fresh critics, optimizers and replay.",
+    "qualification":"For a future matched study assess every 16384 acquisition controls on the fixed six formation targets twice each. Use first checkpoint with at least ten verified grasps and one or more on each tree. Count unqualified seeds as failures at budget.",
+    "budget":"Use equal predeclared total interaction ceilings per seed including acquisition learning and execution, failures and bank generation. Charge setup and evaluation separately and equally. Report demonstration and fitting costs separately.",
+    "assistance":"Natural handoffs only. No teacher actions, stage resets or bank during RL.",
+    "selection":"Training cases only for development. Lock the shared evaluation and budget before any comparison. Exclude the historical development checkpoint from definitive comparisons."
+  },
+  "development": {
+    "parent_sha256":"f726121174cd13c0e8e8f824a4947d77e6b4799286bdf0d9fbb3e0758b66736c",
+    "parent_controls":66407,
+    "panel_seed":1000,
+    "workers":3,
+    "worlds":32,
+    "ticks":40,
+    "training_ceiling_including_primes":76800,
+    "all_new_world_ticks_ceiling":94860,
+    "assess_after":[5,10,20],
+    "minimum_extraction_rows":64,
+    "stop":"Stop for a frozen actor mismatch, fewer than ten grasps, at least eleven collisions, insufficient extraction rows, or budget. At first passing panel repeat immediately and stop.",
+    "gate":"At least ten grasps, controlled extractions on two or more trees and fewer than nine collisions on both the panel and independent rerun. A repeat checks reproducibility on the same fit scenes, not generalization."
+  }
+}

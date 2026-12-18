@@ -1,0 +1,44 @@
+{
+  "scope": "Training-only hierarchical controlled extraction feasibility. Placement is outside this endpoint.",
+  "interface": {
+    "observations": 121,
+    "commands": 14,
+    "governor": "unchanged",
+    "handoff": "next control after first verified attached opposing grasp",
+    "episode_limit": 300,
+    "reward": "V5 plus opposition_load_v1 during extraction",
+    "retention": "uninterrupted five controls after break",
+    "loss_termination": "unchanged"
+  },
+  "comparison": {
+    "methods": [
+      "cold PPO",
+      "IK actor warm PPO",
+      "cold Qflex",
+      "IK actor warm Qflex"
+    ],
+    "initialization": "Each method freezes its own qualified acquisition actor, copies only its actor into extraction and starts fresh critics, optimizers and replay.",
+    "qualification": "For a future matched study assess every 16384 acquisition controls on the fixed six formation targets twice each. Use first checkpoint with at least ten verified grasps and one or more on each tree. Count unqualified seeds as failures at budget.",
+    "budget": "Use equal predeclared total interaction ceilings per seed including acquisition learning and execution, failures and bank generation. Charge setup and evaluation separately and equally. Report demonstration and fitting costs separately.",
+    "assistance": "Natural handoffs only. No teacher actions, stage resets or bank during RL.",
+    "selection": "Training cases only for development. Lock the shared evaluation and budget before any comparison. Exclude the historical development checkpoint from definitive comparisons."
+  },
+  "development": {
+    "parent_sha256": "f726121174cd13c0e8e8f824a4947d77e6b4799286bdf0d9fbb3e0758b66736c",
+    "parent_controls": 66407,
+    "panel_seed": 1000,
+    "workers": 3,
+    "worlds": 32,
+    "ticks": 40,
+    "training_ceiling_including_primes": 19200,
+    "all_new_world_ticks_ceiling": 26424,
+    "assess_after": [
+      5
+    ],
+    "minimum_extraction_rows": 64,
+    "stop": "One five-update screen against V5 update 5. Stop on safety, sparse samples or budget. No automatic continuation or promotion.",
+    "gate": "Require no fewer grasps, higher opposition fraction, more handoffs with sustained 30% loading, no additional collisions. Further qualification still requires controlled extractions on two trees and replication.",
+    "reward_version": "opposition_load_v1",
+    "reference_sha256": "097d41ea30cfed4e3320425c3feec0b3c2660939388a4f9232d20ab5d8f3942e"
+  }
+}

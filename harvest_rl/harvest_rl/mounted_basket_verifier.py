@@ -118,11 +118,20 @@ class ReleaseObservation:
 
 
 @dataclass(frozen=True)
+class FloorContact:
+    """Signed native floor gaps across one complete control window, in metres."""
+    minimum_m: float
+    maximum_m: float
+    continuous: bool
+
+
+@dataclass(frozen=True)
 class ContactObservation:
     time_s: float
     body_a: str
     body_b: str
     force_on_a_w_n: tuple[float, float, float]
+    floor: FloorContact | None = None
 
 
 @dataclass(frozen=True)
@@ -281,6 +290,14 @@ class MountedBasketVerifier:
             pair = frozenset((c.body_a, c.body_b))
             if (len(pair) != 2 or not pair <= self.body_ids or pair in pairs):
                 raise ValueError("Unknown/self/duplicate contact pair (aggregate each pair once)")
+            if c.floor is not None:
+                bounds = c.floor
+                if (self.basket.floor_contact_id not in pair or not pair.intersection(self.by_body)
+                        or type(bounds.continuous) is not bool
+                        or not all(type(x) in (int, float) and math.isfinite(x)
+                                   for x in (bounds.minimum_m, bounds.maximum_m))
+                        or bounds.minimum_m > bounds.maximum_m):
+                    raise ValueError("Invalid fruit/floor contact evidence")
             pairs.add(pair)
         if (len(set(frame.deposited_target_ids)) != len(frame.deposited_target_ids)
                 or not set(frame.deposited_target_ids) <= self._ever_verified):
@@ -313,7 +330,11 @@ class MountedBasketVerifier:
         g = _norm(p.gravity_w_m_s2)
         up_w = tuple(-x/g for x in p.gravity_w_m_s2)
         contacts = {}
+        floors = {}
         for c in frame.contacts:
+            if c.floor is not None:
+                fruit_body = c.body_b if c.body_a == self.basket.floor_contact_id else c.body_a
+                floors[fruit_body] = c.floor
             contacts[(c.body_a, c.body_b)] = c.force_on_a_w_n
             contacts[(c.body_b, c.body_a)] = tuple(-x for x in c.force_on_a_w_n)
         local = {}
@@ -330,8 +351,23 @@ class MountedBasketVerifier:
                     for axis in ((1., 0., 0.), (0., 1., 0.), (0., 0., 1.))]
             extent = tuple(sum(abs(axes[j][i])*spec.half_extents_m[j] for j in range(3)) for i in range(3))
             size = self.basket.inner_size_m
+            # A rotated box corner can extend through the floor beneath a
+            # rounded apple. Use the measured collider gap only at a loaded
+            # floor pair. Preserve the box for the walls, rim and stacks.
+            box_bottom = position[2]-extent[2]
+            floor_ok = box_bottom >= -p.floor_penetration_tolerance_m-1e-12
+            close_to_floor = box_bottom <= p.support_gap_tolerance_m+1e-12
+            floor = floors.get(spec.body_id)
+            if floor is not None:
+                force = contacts[spec.body_id, self.basket.floor_contact_id]
+                loaded = _dot(force, up_b_w) > 0 and _dot(force, up_w) > 0
+                close_to_floor = (close_to_floor and loaded and floor.continuous
+                                  and floor.maximum_m <= p.support_gap_tolerance_m+1e-12)
+                # Reject measured penetration even if the box alone would pass.
+                floor_ok = (position[2] > 0 and floor.minimum_m >= -p.floor_penetration_tolerance_m-1e-12
+                            and (floor_ok or close_to_floor))
             inside = (all(abs(position[i])+extent[i] <= size[i]/2-p.containment_margin_m+1e-12 for i in (0, 1))
-                      and position[2]-extent[2] >= -p.floor_penetration_tolerance_m-1e-12
+                      and floor_ok
                       and position[2]+extent[2] <= size[2]-p.containment_margin_m+1e-12)
             hand_contact = any(_norm(contacts.get((spec.body_id, body), (0., 0., 0.))) >
                                p.hand_contact_threshold_n for body in self.hand_ids)
@@ -345,7 +381,7 @@ class MountedBasketVerifier:
             quiet = (_norm(relative) <= p.max_relative_speed_m_s
                      and _norm(angular) <= p.max_relative_angular_speed_rad_s)
             local[target] = dict(position=position, relative=relative, angular=angular,
-                                 extent=extent, inside=inside, released=released, quiet=quiet)
+                                 extent=extent, close_to_floor=close_to_floor, inside=inside, released=released, quiet=quiet)
             if target in self._ever_verified and not inside:
                 self._spilled.add(target)
 
@@ -359,7 +395,7 @@ class MountedBasketVerifier:
                 if a != spec.body_id or _dot(force, up_b_w) <= 0 or _dot(force, up_w) <= 0:
                     continue
                 if b == self.basket.floor_contact_id:
-                    if state['position'][2]-state['extent'][2] > p.support_gap_tolerance_m:
+                    if not state['close_to_floor']:
                         continue
                     child_paths = ((b,),)
                 elif b in self.by_body:

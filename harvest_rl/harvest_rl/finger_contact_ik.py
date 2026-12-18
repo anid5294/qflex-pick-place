@@ -71,7 +71,7 @@ class FingerContactIK:
             faces = torch.tensor(entry['triangles'], device=env.device, dtype=torch.long)
             self.guides.append((name, body_id, controlled, force_ids, vertices[faces]))
 
-    def update(self, state, current):
+    def update(self, state, current, *, thumb_goal_n=12.):
         env = self.env
         raw = as_torch(self.robot.root_physx_view.get_jacobians())[0]
         positions = as_torch(self.robot.data.body_pos_w)[0]-env.scene.env_origins[0]
@@ -84,7 +84,7 @@ class FingerContactIK:
             # authored dynamic friction1.1, two12N opposing contacts provide
             # about26N tangential capacity. This is pressure feedback ONLY;
             # the tracker still independently measures sustained real grasp.
-            force_goal = 12.
+            force_goal = thumb_goal_n if name.startswith('left_hand_thumb_') else 12.
             loaded = force >= force_goal
             q = quats[body]
             inverse = torch.cat((-q[:3], q[3:]))

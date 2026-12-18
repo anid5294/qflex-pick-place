@@ -1,0 +1,10 @@
+{
+  "scope": "Offline development only. Shared feedback labels on nonreserved training targets.",
+  "parent": "warm_extraction_v3.json",
+  "upstream_commit": "a028cfa76525a62bfb90d76c6f1535f697121383",
+  "qflex_architecture": {"hidden_sizes": [256, 256, 256], "flow_steps": 20, "gradient_steps": 20},
+  "shared_gamma": 0.999,
+  "holdout_fruit": "39",
+  "labels": "Measured IK on mixed trajectories through acquisition. Retain failed attempts as labeled states only.",
+  "weighting": "Uniform over the concatenated selected rows. Same seeded minibatch indices for both actors."
+}

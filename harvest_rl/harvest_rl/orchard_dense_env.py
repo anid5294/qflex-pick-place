@@ -82,7 +82,7 @@ class DenseInventoryMixin:
         self._dense_started = True
 
 
-def make_dense_orchard_env_class(base_class=None):
+def make_dense_orchard_env_class(base_class=None, *, tensor_probe=False):
     """Only call after AppLauncher; no registry/default/controller changes."""
     import torch
     from isaaclab.envs import DirectRLEnv
@@ -95,7 +95,10 @@ def make_dense_orchard_env_class(base_class=None):
 
     class DenseOrchardEnv(DenseInventoryMixin, base_class):
         def __init__(self, cfg, *args, **kwargs):
-            if not getattr(cfg, 'dense_inventory', None) or cfg.scene.num_envs != 1:
+            if tensor_probe and (cfg.sim.device != "cuda:0" or cfg.scene.num_envs not in (2, 8, 32, 64) or
+                                 getattr(cfg, "dense_integration_scope", "") != "tensor_probe_only"):
+                raise ValueError("Unsupported isolated GPU tensor configuration")
+            if not getattr(cfg, 'dense_inventory', None) or (not tensor_probe and cfg.scene.num_envs != 1):
                 raise ValueError('Explicit full dense inventory required')
             # Correct each visual/collidable stem cylinder orientation before scene spawn.
             for index,row in enumerate(cfg.dense_inventory):
@@ -185,11 +188,19 @@ def make_dense_orchard_env_class(base_class=None):
                 self._dense_in_interval = False
 
         def _reset_idx(self, env_ids):
+            if tensor_probe:
+                if self._dense_reset_count and not getattr(self, '_probe_reset', False):
+                    raise RuntimeError('Require explicit indexed probe reset')
+                self._dense_reset_count += 1
+                return self._initialize_dense_rows(env_ids)
             if self._dense_started:
                 raise RuntimeError('World reset/fruit respawn forbidden during dense harvest')
             if self._dense_reset_count:
                 raise RuntimeError('One initial dense reset only; start a new reviewed episode explicitly')
             self._dense_reset_count += 1
+            self._initialize_dense_rows(env_ids)
+
+        def _initialize_dense_rows(self, env_ids):
             # Initial-only robot reset + every physical fruit, original attachment
             # and tracker. No RandomApple relocation or basket-following writer.
             if env_ids is None:
@@ -201,7 +212,8 @@ def make_dense_orchard_env_class(base_class=None):
             initial = getattr(self.cfg,'dense_initial_joint_positions',None)
             if initial is not None:
                 from .training.dense_video_recovery import initial_reset_positions
-                q = initial_reset_positions(q,list(self._robot.joint_names),initial)
+                q = torch.cat([initial_reset_positions(x[None],list(self._robot.joint_names),initial)
+                               for x in q]) if tensor_probe else initial_reset_positions(q,list(self._robot.joint_names),initial)
             pose = default_root_pose(self._robot.data)[env_ids].clone()
             pose[:,:3] += origins
             asset_call(self._robot,'write_root_pose_to_sim',root_pose=pose,env_ids=env_ids)

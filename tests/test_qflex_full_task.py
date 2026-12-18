@@ -12,6 +12,32 @@ SPEC.loader.exec_module(task)
 
 
 class FullTaskRewardTests(unittest.TestCase):
+    def test_transport_rewards_motion_and_ignores_eligibility_changes(self):
+        def transport(distance, *, detached, grasp, released=False):
+            env = SimpleNamespace(_grasp_point=lambda: [SimpleNamespace(tolist=lambda: [0., 0., 0.])])
+            view = SimpleNamespace(basket_pos=[SimpleNamespace(tolist=lambda: [0., 0., 0.])])
+            state = {"apple_pos": [SimpleNamespace(tolist=lambda: [distance, 0., 0.])]}
+            milestones = dict(detached=detached, grasp_contact=grasp, released=released, carried=False)
+            _, potential = task.reward_proximity(env, view, state, milestones)
+            return potential
+
+        attached = transport(.10, detached=False, grasp=True)
+        first_held = transport(.10, detached=True, grasp=True)
+        unheld = transport(.10, detached=True, grasp=False)
+        regrasp = transport(.10, detached=True, grasp=True)
+        near = transport(.05, detached=True, grasp=True)
+        released = transport(.04, detached=True, grasp=False, released=True)
+
+        self.assertIsNone(attached)
+        self.assertIsNone(unheld)
+        self.assertEqual(task.transport_delta(attached, first_held), 0.)
+        self.assertEqual(task.transport_delta(first_held, unheld), 0.)
+        self.assertEqual(task.transport_delta(unheld, regrasp), 0.)
+        self.assertEqual(task.transport_delta(first_held, regrasp), 0.)
+        self.assertGreater(task.transport_delta(regrasp, near), 0.)
+        self.assertLess(task.transport_delta(near, regrasp), 0.)
+        self.assertGreater(task.transport_delta(near, released), 0.)
+
     def test_initial_uncalibrated_contact_has_no_verified_milestones(self):
         adapter = SimpleNamespace(last_decision=None,
             task=SimpleNamespace(detached_seen=False, carried_seen=False))
